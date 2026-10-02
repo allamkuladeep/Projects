@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "id": "stack-asteroid-collision",
+ "title": "Asteroid collision",
+ "track": "patterns",
+ "group": "STACK",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "STACK"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "google",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "The stack holds the survivors so far. Only a left-mover meeting a right-mover on top can collide.",
+  "While the top is moving right and smaller than |a|, pop it. Equal sizes destroy both; a bigger top destroys a."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "asteroid_collision",
+ "params": [
+  "asteroids"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "asteroids": [
+     5,
+     10,
+     -5
+    ]
+   },
+   "output": [
+    5,
+    10
+   ]
+  },
+  {
+   "input": {
+    "asteroids": [
+     8,
+     -8
+    ]
+   },
+   "output": []
+  },
+  {
+   "input": {
+    "asteroids": [
+     10,
+     2,
+     -5
+    ]
+   },
+   "output": [
+    10
+   ]
+  },
+  {
+   "input": {
+    "asteroids": [
+     -2,
+     -1,
+     1,
+     2
+    ]
+   },
+   "output": [
+    -2,
+    -1,
+    1,
+    2
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 10000
+}

@@ -1,0 +1,15 @@
+from typing import List, Optional
+from core.structures import ListNode, TreeNode
+from collections import deque
+class CyclicIterator:
+    def __init__(self, vectors: List[List[int]]):
+        self._q = deque((v, 0) for v in vectors if v)
+    def next(self) -> Optional[int]:
+        if not self._q:
+            return None
+        v, i = self._q.popleft()
+        if i + 1 < len(v):
+            self._q.append((v, i + 1))
+        return v[i]
+    def has_next(self) -> bool:
+        return bool(self._q)

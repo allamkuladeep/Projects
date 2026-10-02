@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dpdigit-digits-at-most-n",
+ "title": "Numbers at most n from a digit set",
+ "track": "patterns",
+ "group": "DPDIGIT",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPDIGIT", "MATH"],
+ "covers": ["dp.digit"],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Shorter numbers are always below n: lengths 1..D-1 give len(digits)^k each.",
+  "For length D walk n's digits while tight: count allowed digits below n's digit, and stop if n's digit is not allowed."
+ ],
+ "complexity": {"time": "O(D * k)", "space": "O(D)"},
+ "kind": "function",
+ "entry": "at_most_n_given_digit_set",
+ "params": ["digits", "n"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"digits": ["1", "3", "5", "7"], "n": 100}, "output": 20},
+  {"input": {"digits": ["1", "4", "9"], "n": 1000000000}, "output": 29523},
+  {"input": {"digits": ["7"], "n": 8}, "output": 1}
+ ],
+ "min_size": 1,
+ "max_size": 10
+}

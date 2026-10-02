@@ -1,0 +1,25 @@
+{
+ "id": 63,
+ "title": "Unique Paths II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/unique-paths-ii",
+ "topic": "Dynamic Programming",
+ "pattern": "Grid path DP",
+ "pattern_code": "DPGRID",
+ "technique": "dp[r][c] from top/left; obstacles; min path sum; falling path; maximal square",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "uniquePathsIi",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

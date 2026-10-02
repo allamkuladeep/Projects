@@ -1,0 +1,26 @@
+{
+ "id": 110,
+ "title": "Balanced Binary Tree",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/balanced-binary-tree",
+ "topic": "Trees",
+ "pattern": "Tree DFS (recursive, bottom-up)",
+ "pattern_code": "TREEDFS",
+ "technique": "Return values up the recursion: depth, diameter, balanced, max path sum, subtree props",
+ "companies": {
+  "google": 25.0,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "balancedBinaryTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

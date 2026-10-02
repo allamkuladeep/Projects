@@ -1,0 +1,25 @@
+{
+ "id": 707,
+ "title": "Design Linked List",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/design-linked-list",
+ "topic": "Linked List",
+ "pattern": "Linked List manipulation",
+ "pattern_code": "LLBASIC",
+ "technique": "Dummy head, prev/curr/next rewiring, reverse (whole/k-group/range), reorder",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "designLinkedList",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,23 @@
+{
+ "id": 701,
+ "title": "Insert into a Binary Search Tree",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/insert-into-a-binary-search-tree",
+ "topic": "Trees",
+ "pattern": "BST properties & inorder",
+ "pattern_code": "BST",
+ "technique": "Inorder is sorted: validate with bounds, kth smallest, iterator, recover swapped",
+ "companies": {
+  "google": 25.0
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "insertIntoABinarySearchTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

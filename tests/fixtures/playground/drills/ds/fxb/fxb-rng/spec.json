@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "fxb-rng",
+ "title": "Reservoir sample of k items",
+ "track": "ds",
+ "group": "FXB",
+ "topic": "Fixture",
+ "pattern_ids": ["HASH"],
+ "covers": ["fx.three"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["meta"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Keep the first k items; item i replaces slot j = rng.randint(0, i) when j < k."],
+ "complexity": {"time": "O(n)", "space": "O(k)"},
+ "kind": "function",
+ "entry": "sample_k",
+ "params": ["stream", "k"],
+ "rng_param": "rng",
+ "compare": "custom",
+ "samples": [
+  {"input": {"stream": [1, 2, 3, 4], "k": 2}, "output": [3, 1]},
+  {"input": {"stream": [5], "k": 3}, "output": [5]}
+ ],
+ "min_size": 0,
+ "max_size": 5000,
+ "timeout_s": 5
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "treebfs-vertical-order",
+ "title": "Vertical order traversal",
+ "track": "patterns",
+ "group": "TREEBFS",
+ "topic": "Trees",
+ "pattern_ids": ["TREEBFS"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["meta", "google", "amazon"],
+ "levels": ["skeleton", "template"],
+ "hints": ["BFS with (node, row, col): the root is (0, 0), a left child is (row + 1, col - 1), a right child (row + 1, col + 1).", "Group by column; inside a column sort by (row, value)."],
+ "complexity": {"time": "O(n log n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "vertical_traversal",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [3, 9, 20, null, null, 15, 7]}, "output": [[9], [3, 15], [20], [7]]},
+  {"input": {"root": [1, 2, 3, 4, 6, 5, 7]}, "output": [[4], [2], [1, 5, 6], [3], [7]]},
+  {"input": {"root": []}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

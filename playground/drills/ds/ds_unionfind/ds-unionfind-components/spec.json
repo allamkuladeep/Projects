@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "id": "ds-unionfind-components",
+ "title": "Component count and sizes with union by size",
+ "track": "ds",
+ "group": "DS_UNIONFIND",
+ "topic": "Graphs & Sets",
+ "pattern_ids": ["UNIONFIND"],
+ "covers": ["uf.component_count", "uf.component_size", "uf.union_rank_size"],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["amazon", "google", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Keep size[root] for every root. Hang the smaller tree under the larger and add the sizes.",
+  "Start with count = n and decrement it on every successful union.",
+  "Component sizes only grow, so the largest size can be kept as a running maximum."
+ ],
+ "complexity": {"time": "O(α(n)) amortised per op", "space": "O(n)"},
+ "kind": "class",
+ "entry": "ComponentTracker",
+ "methods": ["union", "count", "size_of", "largest"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["ComponentTracker", "count", "union", "union", "union", "count", "size_of", "size_of", "largest", "union", "count"],
+             "args": [[6], [], [0, 1], [2, 3], [1, 3], [], [2], [5], [], [0, 2], []]},
+   "output": [null, 6, true, true, true, 3, 4, 1, 4, false, 3]},
+  {"input": {"ops": ["ComponentTracker", "largest", "union", "largest", "size_of"],
+             "args": [[2], [], [1, 0], [], [0]]},
+   "output": [null, 1, true, 2, 2]}
+ ],
+ "min_size": 0,
+ "max_size": 1500
+}

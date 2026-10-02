@@ -1,0 +1,25 @@
+{
+ "id": 785,
+ "title": "Is Graph Bipartite?",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/is-graph-bipartite",
+ "topic": "Graphs",
+ "pattern": "Advanced graph (bipartite, MST, bridges, Euler)",
+ "pattern_code": "GRAPHADV",
+ "technique": "2-coloring, Kruskal/Prim, Tarjan low-link, Hierholzer",
+ "companies": {
+  "amazon": 12.5,
+  "apple": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "isGraphBipartite",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

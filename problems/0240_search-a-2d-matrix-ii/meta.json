@@ -1,0 +1,25 @@
+{
+ "id": 240,
+ "title": "Search a 2D Matrix II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/search-a-2d-matrix-ii",
+ "topic": "Binary Search",
+ "pattern": "Binary Search in 2D / partition",
+ "pattern_code": "BS2D",
+ "technique": "Treat matrix as flat array or staircase walk; median of two arrays partition",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "searchA2dMatrixIi",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

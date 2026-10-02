@@ -1,0 +1,163 @@
+{
+ "schema": 1,
+ "id": "orderedset-sorted-set",
+ "title": "Ordered set with floor, ceiling and rank",
+ "track": "patterns",
+ "group": "ORDEREDSET",
+ "topic": "Binary Search",
+ "pattern_ids": [
+  "ORDEREDSET",
+  "BINSEARCH"
+ ],
+ "covers": [
+  "misc.bisect_ordered_set"
+ ],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Keep the elements in one sorted Python list without duplicates. bisect_left(a, x) is the number of elements < x.",
+  "floor(x): i = bisect_right(a, x); the answer is a[i - 1] if i > 0. ceiling(x): i = bisect_left(a, x); the answer is a[i] if i < len(a).",
+  "count_range(lo, hi) = bisect_right(a, hi) - bisect_left(a, lo)."
+ ],
+ "complexity": {
+  "time": "O(log n) queries, O(n) insert/delete shift",
+  "space": "O(n)"
+ },
+ "kind": "class",
+ "entry": "SortedSet",
+ "methods": [
+  "add",
+  "discard",
+  "contains",
+  "floor",
+  "ceiling",
+  "rank",
+  "count_range"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "SortedSet",
+     "add",
+     "add",
+     "add",
+     "add",
+     "floor",
+     "ceiling",
+     "rank",
+     "count_range",
+     "discard",
+     "floor"
+    ],
+    "args": [
+     [],
+     [
+      5
+     ],
+     [
+      1
+     ],
+     [
+      9
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [
+      6
+     ],
+     [
+      9
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ]
+    ]
+   },
+   "output": [
+    null,
+    true,
+    true,
+    true,
+    false,
+    5,
+    9,
+    2,
+    2,
+    true,
+    1
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "SortedSet",
+     "floor",
+     "ceiling",
+     "discard",
+     "contains",
+     "add",
+     "contains",
+     "rank"
+    ],
+    "args": [
+     [],
+     [
+      3
+     ],
+     [
+      3
+     ],
+     [
+      3
+     ],
+     [
+      3
+     ],
+     [
+      3
+     ],
+     [
+      3
+     ],
+     [
+      3
+     ]
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    false,
+    false,
+    true,
+    true,
+    0
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

@@ -1,0 +1,26 @@
+{
+ "id": 45,
+ "title": "Jump Game II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/jump-game-ii",
+ "topic": "Arrays & Hashing",
+ "pattern": "Greedy",
+ "pattern_code": "GREEDY",
+ "technique": "Sort + local optimal choice; prove exchange argument; jump reach, gas, cookies, boats",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "jumpGameIi",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

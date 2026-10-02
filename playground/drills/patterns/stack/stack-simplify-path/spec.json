@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "id": "stack-simplify-path",
+ "title": "Simplify a Unix path",
+ "track": "patterns",
+ "group": "STACK",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "STACK"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "meta",
+  "microsoft",
+  "amazon"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Split on '/'. Empty parts and '.' change nothing.",
+  "'..' pops the last directory if there is one; any other part is a directory name to push."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "simplify_path",
+ "params": [
+  "path"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "path": "/home//foo/"
+   },
+   "output": "/home/foo"
+  },
+  {
+   "input": {
+    "path": "/a/./b/../../c/"
+   },
+   "output": "/c"
+  },
+  {
+   "input": {
+    "path": "/../"
+   },
+   "output": "/"
+  },
+  {
+   "input": {
+    "path": "/.../a/../b"
+   },
+   "output": "/.../b"
+  }
+ ],
+ "min_size": 0,
+ "max_size": 5000
+}

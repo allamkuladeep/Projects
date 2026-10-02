@@ -1,0 +1,14 @@
+{
+ "monaco-editor": {
+  "version": "0.52.2",
+  "path": "/vendor/monaco-editor-0.52.2/min/vs",
+  "source": "https://registry.npmjs.org/monaco-editor/-/monaco-editor-0.52.2.tgz",
+  "integrity": "sha512-GEQWEZmfkOGLdd3XK8ryrfWz3AIP8YymVXiPHEdewrUq7mh0qrKrfHLNCXcbB6sTnMLnOZ3ztSiKcciFUkIJwQ==",
+  "sha256_tgz": "C280CDCF0B0C13D1A2BF01AF958D4387ED06D7F6C918401D00C4ADCAE1BC72B6",
+  "license": "MIT",
+  "excluded": [
+   "min/vs/language/**",
+   "min/vs/nls.messages.*.js"
+  ]
+ }
+}

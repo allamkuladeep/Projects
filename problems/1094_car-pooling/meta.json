@@ -1,0 +1,28 @@
+{
+ "id": 1094,
+ "title": "Car Pooling",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/car-pooling",
+ "topic": "Arrays & Hashing",
+ "pattern": "Intervals / Sweep Line",
+ "pattern_code": "INTERVAL",
+ "technique": "Sort by start; merge/insert; min-heap of ends or +1/-1 diff-array for max overlap",
+ "companies": {
+  "google": 37.5,
+  "meta": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "Amazon SDE2 onsite, Feb 2026: solved with TreeMap, interviewer pushed for O(N) difference-array; then asked how to scale for distributed DB.",
+ "entry": "carPooling",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Difference array over positions 0..1000: +p at from, -p at to; prefix-sum and check <= capacity.",
+  "The general (unbounded coordinates) version = sort events / TreeMap."
+ ],
+ "complexity": "O(n + R) time where R = 1001 positions",
+ "wrapper": ""
+}

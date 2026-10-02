@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "id": "dpdigit-count-digit-one",
+ "title": "Count the digit 1 in 0..n",
+ "track": "patterns",
+ "group": "DPDIGIT",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPDIGIT", "MATH"],
+ "covers": ["dp.digit"],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Scan the digits of n from the most significant end. State: position, whether the prefix still equals n's prefix (tight), and ones used so far.",
+  "When tight, the next digit can go up to n's digit; otherwise up to 9. Memoise the state inside the call."
+ ],
+ "complexity": {"time": "O(D^2 * 10)", "space": "O(D^2)"},
+ "kind": "function",
+ "entry": "count_digit_one",
+ "params": ["n"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"n": 13}, "output": 6},
+  {"input": {"n": 0}, "output": 0},
+  {"input": {"n": 100}, "output": 21}
+ ],
+ "min_size": 0,
+ "max_size": 12,
+ "variation": {
+  "title": "Count any digit d in 1..n",
+  "hints": ["Digit 0 needs a 'started' flag: zeros before the first non-zero digit are padding and must not be counted."],
+  "complexity": {"time": "O(D^2 * 10)", "space": "O(D^2)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "count_digit",
+  "params": ["n", "d"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"n": 13, "d": 1}, "output": 6},
+   {"input": {"n": 100, "d": 0}, "output": 11},
+   {"input": {"n": 25, "d": 2}, "output": 9}
+  ],
+  "min_size": 0,
+  "max_size": 12
+ }
+}

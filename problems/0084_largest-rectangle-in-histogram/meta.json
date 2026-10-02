@@ -1,0 +1,28 @@
+{
+ "id": 84,
+ "title": "Largest Rectangle in Histogram",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/largest-rectangle-in-histogram",
+ "topic": "Stack & Queue",
+ "pattern": "Monotonic Stack",
+ "pattern_code": "MONOSTACK",
+ "technique": "Next greater/smaller; histogram area; stock span; sum of subarray minimums",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "largestRectangleArea",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Monotonic increasing stack; when a shorter bar arrives, pop and compute area with the popped height and width = i - (new top) - 1. Append a sentinel 0 to flush."
+ ],
+ "complexity": "O(n) time",
+ "wrapper": ""
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dpinterval-matrix-chain",
+ "title": "Matrix chain multiplication order",
+ "track": "patterns",
+ "group": "DPINTERVAL",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPINTERVAL"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Matrix i has shape dims[i] x dims[i+1]. cost[i][j] = cheapest way to multiply matrices i..j.",
+  "Split at k: cost[i][k] + cost[k+1][j] + dims[i] * dims[k+1] * dims[j+1]."
+ ],
+ "complexity": {"time": "O(n^3)", "space": "O(n^2)"},
+ "kind": "function",
+ "entry": "matrix_chain",
+ "params": ["dims"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"dims": [10, 30, 5, 60]}, "output": 4500},
+  {"input": {"dims": [40, 20, 30, 10, 30]}, "output": 26000},
+  {"input": {"dims": [5, 10]}, "output": 0}
+ ],
+ "min_size": 1,
+ "max_size": 50
+}

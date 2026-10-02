@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "id": "bs2d-median-two-sorted",
+ "title": "Median of two sorted arrays",
+ "track": "patterns",
+ "group": "BS2D",
+ "topic": "Binary Search",
+ "pattern_ids": [
+  "BS2D",
+  "BINSEARCH"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "apple",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Binary search how many elements i the shorter array a contributes to the left half; b then contributes j = half - i.",
+  "The cut is right when a[i-1] <= b[j] and b[j-1] <= a[i] (use -inf / +inf beyond the ends).",
+  "If a[i-1] > b[j], i is too big; otherwise it is too small. With an odd total the median is max of the left side."
+ ],
+ "complexity": {
+  "time": "O(log min(m, n))",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "find_median",
+ "params": [
+  "a",
+  "b"
+ ],
+ "compare": "float",
+ "samples": [
+  {
+   "input": {
+    "a": [
+     1,
+     3
+    ],
+    "b": [
+     2
+    ]
+   },
+   "output": 2.0
+  },
+  {
+   "input": {
+    "a": [
+     1,
+     2
+    ],
+    "b": [
+     3,
+     4
+    ]
+   },
+   "output": 2.5
+  },
+  {
+   "input": {
+    "a": [],
+    "b": [
+     7
+    ]
+   },
+   "output": 7.0
+  },
+  {
+   "input": {
+    "a": [
+     1,
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ]
+   },
+   "output": 1.0
+  }
+ ],
+ "min_size": 1,
+ "max_size": 10000
+}

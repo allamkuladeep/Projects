@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "id": "sim-game-of-life",
+ "title": "Game of Life, one step in place",
+ "track": "patterns",
+ "group": "SIM",
+ "topic": "Design & Simulation",
+ "pattern_ids": ["SIM"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Updating cells one by one would corrupt the neighbour counts of cells not yet visited.", "Encode both generations in one int: bit 0 = current state, bit 1 = next state. Count neighbours with board[r][c] & 1.", "After the full pass, shift every cell right by one (>> 1) to keep only the next state."],
+ "complexity": {"time": "O(mn)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "game_of_life",
+ "params": ["board"],
+ "output_from": "arg:board",
+ "compare": "exact",
+ "samples": [
+  {"input": {"board": [[0, 1, 0], [0, 0, 1], [1, 1, 1], [0, 0, 0]]}, "output": [[0, 0, 0], [1, 0, 1], [0, 1, 1], [0, 1, 0]]},
+  {"input": {"board": [[1, 1], [1, 0]]}, "output": [[1, 1], [1, 1]]}
+ ],
+ "min_size": 1,
+ "max_size": 40,
+ "variation": {
+  "title": "Game of Life on a torus (wrap-around edges)",
+  "hints": ["Neighbour coordinates wrap: ((r + dr) % m, (c + dc) % n).", "With m, n >= 3 the 8 wrapped neighbours are distinct cells, so the same in-place bit trick works."],
+  "complexity": {"time": "O(mn)", "space": "O(1)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "game_of_life_torus",
+  "params": ["board"],
+  "output_from": "arg:board",
+  "compare": "exact",
+  "samples": [
+   {"input": {"board": [[0, 0, 0, 0, 0], [1, 0, 0, 0, 0], [1, 0, 0, 0, 0], [1, 0, 0, 0, 0], [0, 0, 0, 0, 0]]}, "output": [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [1, 1, 0, 0, 1], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]},
+   {"input": {"board": [[0, 1, 0], [0, 1, 0], [0, 1, 0]]}, "output": [[1, 1, 1], [1, 1, 1], [1, 1, 1]]}
+  ],
+  "min_size": 3,
+  "max_size": 40
+ }
+}

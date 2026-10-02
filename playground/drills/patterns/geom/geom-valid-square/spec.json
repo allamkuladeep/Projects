@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "geom-valid-square",
+ "title": "Do four points form a square?",
+ "track": "patterns",
+ "group": "GEOM",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["GEOM"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "microsoft", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Compute all six pairwise squared distances (integers, no square roots).", "A square has four equal positive sides and two equal diagonals, each diagonal twice a side (squared)."],
+ "complexity": {"time": "O(1)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "valid_square",
+ "params": ["p1", "p2", "p3", "p4"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"p1": [0, 0], "p2": [1, 1], "p3": [1, 0], "p4": [0, 1]}, "output": true},
+  {"input": {"p1": [0, 0], "p2": [1, 1], "p3": [1, 0], "p4": [0, 12]}, "output": false},
+  {"input": {"p1": [1, 0], "p2": [-1, 0], "p3": [0, 1], "p4": [0, -1]}, "output": true},
+  {"input": {"p1": [0, 0], "p2": [0, 0], "p3": [0, 0], "p4": [0, 0]}, "output": false}
+ ],
+ "min_size": 0,
+ "max_size": 1000
+}

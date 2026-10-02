@@ -1,0 +1,21 @@
+{
+ "id": 1288,
+ "title": "Remove Covered Intervals",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/remove-covered-intervals",
+ "topic": "Arrays & Hashing",
+ "pattern": "Intervals / Sweep Line",
+ "pattern_code": "INTERVAL",
+ "technique": "Sort by start; merge/insert; min-heap of ends or +1/-1 diff-array for max overlap",
+ "companies": {},
+ "tier": 4,
+ "note": "",
+ "entry": "removeCoveredIntervals",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

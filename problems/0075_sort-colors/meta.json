@@ -1,0 +1,29 @@
+{
+ "id": 75,
+ "title": "Sort Colors",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/sort-colors",
+ "topic": "Arrays & Hashing",
+ "pattern": "Sorting & custom comparators",
+ "pattern_code": "SORTCUSTOM",
+ "technique": "Sort by key/comparator; bucket/counting sort; Dutch flag 3-way partition",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 37.5,
+  "apple": 37.5,
+  "microsoft": 62.5
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "sortColors",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Dutch national flag: pointers lo (next 0 slot), mid (scanner), hi (next 2 slot). Swap 0s to lo, 2s to hi (don't advance mid after swapping with hi)."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

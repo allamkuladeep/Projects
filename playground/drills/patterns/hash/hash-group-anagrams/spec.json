@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "id": "hash-group-anagrams",
+ "title": "Group anagrams",
+ "track": "patterns",
+ "group": "HASH",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "HASH"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "meta",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Two words are anagrams exactly when their sorted letters are equal.",
+  "Use the sorted letters (or a 26-count tuple) as a dict key and append each word to its bucket."
+ ],
+ "complexity": {
+  "time": "O(n * L log L)",
+  "space": "O(n * L)"
+ },
+ "kind": "function",
+ "entry": "group_anagrams",
+ "params": [
+  "strs"
+ ],
+ "compare": "unordered_deep",
+ "samples": [
+  {
+   "input": {
+    "strs": [
+     "eat",
+     "tea",
+     "tan",
+     "ate",
+     "nat",
+     "bat"
+    ]
+   },
+   "output": [
+    [
+     "eat",
+     "tea",
+     "ate"
+    ],
+    [
+     "tan",
+     "nat"
+    ],
+    [
+     "bat"
+    ]
+   ]
+  },
+  {
+   "input": {
+    "strs": [
+     ""
+    ]
+   },
+   "output": [
+    [
+     ""
+    ]
+   ]
+  },
+  {
+   "input": {
+    "strs": []
+   },
+   "output": []
+  }
+ ],
+ "min_size": 0,
+ "max_size": 5000
+}

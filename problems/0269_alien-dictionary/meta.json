@@ -1,0 +1,27 @@
+{
+ "id": 269,
+ "title": "Alien Dictionary",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/alien-dictionary",
+ "topic": "Graphs",
+ "pattern": "Topological Sort (Kahn / DFS colors)",
+ "pattern_code": "TOPO",
+ "technique": "Indegree queue or DFS cycle detection; alien dictionary builds graph first",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "meta": 50.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "alienOrder",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Compare adjacent words; the first differing letters give an edge. Then Kahn's algorithm over all letters that appear."
+ ],
+ "complexity": "O(total letters)",
+ "wrapper": "def _wrap(fn):\n    def inner(self, words):\n        res = fn(self, words)\n        if res == \"\": return \"\"\n        letters = {c for w in words for c in w}\n        if set(res) != letters or len(res) != len(letters): return \"INVALID\"\n        pos = {c: i for i, c in enumerate(res)}\n        for a, b in zip(words, words[1:]):\n            for x, y in zip(a, b):\n                if x != y:\n                    if pos[x] > pos[y]: return \"INVALID\"\n                    break\n        return \"VALID_ORDER\"\n    return inner\nSolution.alienOrder = _wrap(Solution.alienOrder)\n"
+}

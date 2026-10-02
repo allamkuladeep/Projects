@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "id": "majority-n3",
+ "title": "All elements appearing more than n/3 times",
+ "track": "patterns",
+ "group": "MAJORITY",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "MAJORITY"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "At most two values can appear more than n/3 times, so keep two candidates and two counters.",
+  "A value matching neither candidate (with both counters > 0) decrements both counters: it cancels a triple.",
+  "Verify both candidates with a second counting pass."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "majority_elements",
+ "params": [
+  "nums"
+ ],
+ "compare": "unordered",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     3,
+     2,
+     3
+    ]
+   },
+   "output": [
+    3
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     1,
+     3,
+     3,
+     2,
+     2,
+     2
+    ]
+   },
+   "output": [
+    1,
+    2
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2
+    ]
+   },
+   "output": [
+    1,
+    2
+   ]
+  },
+  {
+   "input": {
+    "nums": []
+   },
+   "output": []
+  }
+ ],
+ "min_size": 0,
+ "max_size": 15000,
+ "variation": {
+  "title": "All elements appearing more than n/k times",
+  "hints": [
+   "Generalise to k - 1 candidates in a dict (Misra-Gries).",
+   "A value that is not a candidate when the dict is full decrements every counter and drops zeros.",
+   "Survivors are only candidates: count them again and keep those above len(nums) // k."
+  ],
+  "complexity": {
+   "time": "O(n * k)",
+   "space": "O(k)"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "majority_k",
+  "params": [
+   "nums",
+   "k"
+  ],
+  "compare": "unordered",
+  "samples": [
+   {
+    "input": {
+     "nums": [
+      3,
+      1,
+      2,
+      2,
+      1,
+      2,
+      3,
+      3
+     ],
+     "k": 4
+    },
+    "output": [
+     2,
+     3
+    ]
+   },
+   {
+    "input": {
+     "nums": [
+      1,
+      2,
+      3
+     ],
+     "k": 2
+    },
+    "output": []
+   },
+   {
+    "input": {
+     "nums": [
+      5,
+      5
+     ],
+     "k": 3
+    },
+    "output": [
+     5
+    ]
+   }
+  ],
+  "min_size": 0,
+  "max_size": 8000
+ }
+}

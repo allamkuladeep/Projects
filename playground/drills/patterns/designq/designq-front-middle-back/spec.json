@@ -1,0 +1,144 @@
+{
+ "schema": 1,
+ "id": "designq-front-middle-back",
+ "title": "Front-middle-back queue",
+ "track": "patterns",
+ "group": "DESIGNQ",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "DESIGNQ"
+ ],
+ "covers": [],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "google",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Split the queue into two deques, left and right, with len(right) == len(left) or len(left) + 1.",
+  "Then the middle is at the seam: push_middle goes to left's end (odd size) or right's front (even size); pop_middle takes left's end (even) or right's front (odd).",
+  "After every operation rebalance by moving one element across the seam."
+ ],
+ "complexity": {
+  "time": "O(1) per op",
+  "space": "O(n)"
+ },
+ "kind": "class",
+ "entry": "FrontMiddleBackQueue",
+ "methods": [
+  "push_front",
+  "push_middle",
+  "push_back",
+  "pop_front",
+  "pop_middle",
+  "pop_back"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "FrontMiddleBackQueue",
+     "push_front",
+     "push_back",
+     "push_middle",
+     "push_middle",
+     "pop_front",
+     "pop_middle",
+     "pop_middle",
+     "pop_back",
+     "pop_front"
+    ],
+    "args": [
+     [],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    1,
+    3,
+    4,
+    2,
+    -1
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "FrontMiddleBackQueue",
+     "push_back",
+     "push_back",
+     "push_back",
+     "push_back",
+     "push_back",
+     "push_middle",
+     "pop_middle",
+     "pop_middle"
+    ],
+    "args": [
+     [],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    6,
+    3
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

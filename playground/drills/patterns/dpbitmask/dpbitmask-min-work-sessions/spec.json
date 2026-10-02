@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dpbitmask-min-work-sessions",
+ "title": "Minimum work sessions",
+ "track": "patterns",
+ "group": "DPBITMASK",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPBITMASK"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "State = set of finished tasks. Value = (sessions used, time used in the current session), minimised in that order.",
+  "Adding task i: if it fits, stay in the session; otherwise open a new one: (s + 1, t_i)."
+ ],
+ "complexity": {"time": "O(2^n * n)", "space": "O(2^n)"},
+ "kind": "function",
+ "entry": "min_sessions",
+ "params": ["tasks", "session_time"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"tasks": [1, 2, 3], "session_time": 3}, "output": 2},
+  {"input": {"tasks": [3, 1, 3, 1, 1], "session_time": 8}, "output": 2},
+  {"input": {"tasks": [1, 2, 3, 4, 5], "session_time": 15}, "output": 1}
+ ],
+ "min_size": 1,
+ "max_size": 13
+}

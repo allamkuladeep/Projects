@@ -1,0 +1,13 @@
+{
+ "tracks": [{"id": "ds", "name": "Data Structures"}, {"id": "patterns", "name": "Algorithm Patterns"}],
+ "buckets": {"1": "DS-linear"},
+ "groups": [
+  {"id": "FXA", "track": "ds", "bucket": 1, "topic": "Fixture", "name": "Fixture group A", "technique": "Fixture technique A", "pattern_ids": ["HASH"]},
+  {"id": "FXB", "track": "ds", "bucket": 1, "topic": "Fixture", "name": "Fixture group B", "technique": "Fixture technique B", "pattern_ids": ["HASH"]}
+ ],
+ "coverage": [
+  {"id": "fx.one", "label": "Fixture item one", "owner": "FXA"},
+  {"id": "fx.two", "label": "Fixture item two", "owner": "FXB"},
+  {"id": "fx.three", "label": "Fixture item three", "owner": "FXB"}
+ ]
+}

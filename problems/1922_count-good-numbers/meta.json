@@ -1,0 +1,25 @@
+{
+ "id": 1922,
+ "title": "Count Good Numbers",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/count-good-numbers",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Math / Number handling",
+ "pattern_code": "MATH",
+ "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "countGoodNumbers",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

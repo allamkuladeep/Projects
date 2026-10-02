@@ -1,0 +1,28 @@
+{
+ "id": 57,
+ "title": "Insert Interval",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/insert-interval",
+ "topic": "Arrays & Hashing",
+ "pattern": "Intervals / Sweep Line",
+ "pattern_code": "INTERVAL",
+ "technique": "Sort by start; merge/insert; min-heap of ends or +1/-1 diff-array for max overlap",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "insert",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Three phases: intervals entirely before, overlapping (merge into new), entirely after."
+ ],
+ "complexity": "O(n) time",
+ "wrapper": ""
+}

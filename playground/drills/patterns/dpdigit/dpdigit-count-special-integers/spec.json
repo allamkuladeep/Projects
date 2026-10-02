@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dpdigit-count-special-integers",
+ "title": "Count integers with all distinct digits",
+ "track": "patterns",
+ "group": "DPDIGIT",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPDIGIT", "MATH"],
+ "covers": ["dp.digit"],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "State: position, tight, started, and a 10-bit mask of digits already used.",
+  "Leading zeros (not started) do not enter the mask. A digit already in the mask is skipped."
+ ],
+ "complexity": {"time": "O(D * 2^10 * 10)", "space": "O(D * 2^10)"},
+ "kind": "function",
+ "entry": "count_special_numbers",
+ "params": ["n"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"n": 20}, "output": 19},
+  {"input": {"n": 5}, "output": 5},
+  {"input": {"n": 135}, "output": 110}
+ ],
+ "min_size": 1,
+ "max_size": 9
+}

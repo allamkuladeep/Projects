@@ -1,0 +1,26 @@
+{
+ "id": 73,
+ "title": "Set Matrix Zeroes",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/set-matrix-zeroes",
+ "topic": "Arrays & Hashing",
+ "pattern": "Matrix traversal & in-place transform",
+ "pattern_code": "MATRIX",
+ "technique": "Spiral/diagonal walk, rotate via transpose+reverse, layer bounds, marker rows",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "meta": 62.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "setMatrixZeroes",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

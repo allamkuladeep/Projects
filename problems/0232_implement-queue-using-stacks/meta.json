@@ -1,0 +1,25 @@
+{
+ "id": 232,
+ "title": "Implement Queue using Stacks",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/implement-queue-using-stacks",
+ "topic": "Stack & Queue",
+ "pattern": "Queue / Stack design",
+ "pattern_code": "DESIGNQ",
+ "technique": "Circular queue, queue via stacks, min stack with aux stack, hit counter",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0,
+  "microsoft": 50.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "implementQueueUsingStacks",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

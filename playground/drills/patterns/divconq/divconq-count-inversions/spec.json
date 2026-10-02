@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "id": "divconq-count-inversions",
+ "title": "Count inversions with merge sort",
+ "track": "patterns",
+ "group": "DIVCONQ",
+ "topic": "Advanced",
+ "pattern_ids": [
+  "DIVCONQ"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Split in half, count inversions inside each half recursively, then count the pairs that cross the middle while merging.",
+  "During the merge, when right[j] is taken before left[i], it is smaller than every remaining left element: add len(left) - i.",
+  "Use <= when comparing so equal values are not counted as inversions."
+ ],
+ "complexity": {
+  "time": "O(n log n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "count_inversions",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     2,
+     4,
+     1,
+     3,
+     5
+    ]
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "nums": [
+     5,
+     4,
+     3,
+     2,
+     1
+    ]
+   },
+   "output": 10
+  },
+  {
+   "input": {
+    "nums": []
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 2500,
+ "variation": {
+  "title": "Reverse pairs (nums[i] > 2 * nums[j])",
+  "hints": [
+   "Same merge-sort recursion. Before merging two sorted halves, count the crossing pairs with a separate two-pointer pass.",
+   "For each left[i], advance j while left[i] > 2 * right[j]; j only moves forward because left is sorted."
+  ],
+  "complexity": {
+   "time": "O(n log n)",
+   "space": "O(n)"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "reverse_pairs",
+  "params": [
+   "nums"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "nums": [
+      1,
+      3,
+      2,
+      3,
+      1
+     ]
+    },
+    "output": 2
+   },
+   {
+    "input": {
+     "nums": [
+      2,
+      4,
+      3,
+      5,
+      1
+     ]
+    },
+    "output": 3
+   }
+  ],
+  "min_size": 0,
+  "max_size": 2500
+ }
+}

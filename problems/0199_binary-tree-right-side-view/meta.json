@@ -1,0 +1,30 @@
+{
+ "id": 199,
+ "title": "Binary Tree Right Side View",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/binary-tree-right-side-view",
+ "topic": "Trees",
+ "pattern": "Tree BFS / level order",
+ "pattern_code": "TREEBFS",
+ "technique": "Queue by level: right side view, zigzag, level max/sum, vertical order with columns",
+ "companies": {
+  "google": 12.5,
+  "amazon": 50.0,
+  "meta": 75.0,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "rightSideView",
+ "kind": "function",
+ "arg_types": {
+  "root": "tree"
+ },
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "BFS and take the last node of each level; or DFS right-first recording the first node seen at each depth."
+ ],
+ "complexity": "O(n)",
+ "wrapper": ""
+}

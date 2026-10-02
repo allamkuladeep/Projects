@@ -1,0 +1,25 @@
+{
+ "id": 1762,
+ "title": "Buildings With an Ocean View",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/buildings-with-an-ocean-view",
+ "topic": "Stack & Queue",
+ "pattern": "Monotonic Stack",
+ "pattern_code": "MONOSTACK",
+ "technique": "Next greater/smaller; histogram area; stock span; sum of subarray minimums",
+ "companies": {
+  "meta": 62.5
+ },
+ "tier": 4,
+ "note": "Meta phone screen staple (paired with LCA). Meta 6-mo tag 62.5%.",
+ "entry": "findBuildings",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Scan from the right keeping the running max; or a monotonic stack from the left."
+ ],
+ "complexity": "O(n) time",
+ "wrapper": ""
+}

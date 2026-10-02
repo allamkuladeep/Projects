@@ -1,0 +1,41 @@
+[
+ {
+  "input": {
+   "s": "aba"
+  },
+  "output": true
+ },
+ {
+  "input": {
+   "s": "abca"
+  },
+  "output": true
+ },
+ {
+  "input": {
+   "s": "abc"
+  },
+  "output": false
+ },
+ {
+  "input": {
+   "s": "deeee"
+  },
+  "output": true,
+  "hidden": true
+ },
+ {
+  "input": {
+   "s": "cbbcc"
+  },
+  "output": true,
+  "hidden": true
+ },
+ {
+  "input": {
+   "s": "abcdefdba"
+  },
+  "output": false,
+  "hidden": true
+ }
+]

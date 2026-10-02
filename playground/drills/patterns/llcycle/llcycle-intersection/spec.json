@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "id": "llcycle-intersection",
+ "title": "Intersection node of two lists",
+ "track": "patterns",
+ "group": "LLCYCLE",
+ "topic": "Linked List",
+ "pattern_ids": [
+  "LLCYCLE",
+  "LLBASIC"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Easy",
+ "companies": [
+  "amazon",
+  "microsoft",
+  "meta",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Walk pointer pa along A then B, and pb along B then A. Both travel len(A) + len(B) nodes in total.",
+  "They therefore line up at the first shared node, or both reach None together when the lists do not meet. Compare nodes with 'is', never values."
+ ],
+ "complexity": {
+  "time": "O(m + n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "intersect",
+ "params": [
+  "a_prefix",
+  "b_prefix",
+  "common"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "a_prefix": [
+     4,
+     1
+    ],
+    "b_prefix": [
+     5,
+     6,
+     1
+    ],
+    "common": [
+     8,
+     4,
+     5
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "a_prefix": [
+     2,
+     6,
+     4
+    ],
+    "b_prefix": [
+     1,
+     5
+    ],
+    "common": []
+   },
+   "output": -1
+  },
+  {
+   "input": {
+    "a_prefix": [],
+    "b_prefix": [
+     3
+    ],
+    "common": [
+     3
+    ]
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 5000
+}

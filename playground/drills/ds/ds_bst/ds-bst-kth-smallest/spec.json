@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "id": "ds-bst-kth-smallest",
+ "title": "Kth smallest key in a BST",
+ "track": "ds",
+ "group": "DS_BST",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["BST", "TREEDFS"],
+ "covers": ["bst.kth_smallest"],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": ["amazon", "google", "meta", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Inorder of a BST is sorted, so the k-th node popped by an iterative inorder is the answer.",
+  "Stop as soon as you pop the k-th node: the cost is O(h + k), not O(n)."
+ ],
+ "complexity": {"time": "O(h + k)", "space": "O(h)"},
+ "kind": "function",
+ "entry": "kth_smallest",
+ "params": ["root", "k"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [5, 3, 6, 2, 4, null, null, 1], "k": 3}, "output": 3},
+  {"input": {"root": [1], "k": 1}, "output": 1},
+  {"input": {"root": [3, 1, 4, null, 2], "k": 4}, "output": 4}
+ ],
+ "min_size": 1,
+ "max_size": 2000,
+ "variation": {
+  "title": "BST range query: keys in [lo, hi]",
+  "hints": [
+   "Inorder again, but prune: only descend left when node.val > lo, and only descend right when node.val < hi.",
+   "The pruning makes the cost O(h + m) for m reported keys instead of O(n)."
+  ],
+  "complexity": {"time": "O(h + m)", "space": "O(h)"},
+  "covers": ["bst.range_query"],
+  "kind": "function",
+  "entry": "range_query",
+  "params": ["root", "lo", "hi"],
+  "arg_types": {"root": "tree"},
+  "compare": "exact",
+  "samples": [
+   {"input": {"root": [10, 5, 15, 3, 7, null, 18], "lo": 7, "hi": 15}, "output": [7, 10, 15]},
+   {"input": {"root": [], "lo": 0, "hi": 5}, "output": []},
+   {"input": {"root": [10, 5, 15, 3, 7, null, 18], "lo": 11, "hi": 14}, "output": []}
+  ],
+  "min_size": 0,
+  "max_size": 2000
+ }
+}

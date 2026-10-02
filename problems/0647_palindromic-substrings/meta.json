@@ -1,0 +1,25 @@
+{
+ "id": 647,
+ "title": "Palindromic Substrings",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/palindromic-substrings",
+ "topic": "Dynamic Programming",
+ "pattern": "Palindrome DP / expand around center",
+ "pattern_code": "DPPALIN",
+ "technique": "Expand from each center or dp[i][j]; count palindromic substrings",
+ "companies": {
+  "amazon": 12.5,
+  "meta": 62.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "palindromicSubstrings",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

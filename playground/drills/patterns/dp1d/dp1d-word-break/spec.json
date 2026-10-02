@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dp1d-word-break",
+ "title": "Word break",
+ "track": "patterns",
+ "group": "DP1D",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DP1D"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "ok[i] is True when the prefix s[:i] can be segmented; ok[0] is True.",
+  "ok[i] = any(ok[i - L] and s[i - L:i] in words) over the distinct word lengths L."
+ ],
+ "complexity": {"time": "O(n * L)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "word_break",
+ "params": ["s", "words"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "leetcode", "words": ["leet", "code"]}, "output": true},
+  {"input": {"s": "catsandog", "words": ["cats", "dog", "sand", "and", "cat"]}, "output": false},
+  {"input": {"s": "applepenapple", "words": ["apple", "pen"]}, "output": true}
+ ],
+ "min_size": 1,
+ "max_size": 2000
+}

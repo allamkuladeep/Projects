@@ -1,0 +1,25 @@
+{
+ "id": 142,
+ "title": "Linked List Cycle II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/linked-list-cycle-ii",
+ "topic": "Linked List",
+ "pattern": "Floyd cycle / middle / intersection",
+ "pattern_code": "LLCYCLE",
+ "technique": "Fast-slow pointers to find middle, cycle start, intersection, duplicate number",
+ "companies": {
+  "google": 25.0,
+  "amazon": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "linkedListCycleIi",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

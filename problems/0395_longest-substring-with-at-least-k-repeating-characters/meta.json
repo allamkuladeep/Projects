@@ -1,0 +1,25 @@
+{
+ "id": 395,
+ "title": "Longest Substring with At Least K Repeating Characters",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (variable size)",
+ "pattern_code": "SWVAR",
+ "technique": "Expand right, shrink left while invalid; longest/shortest substring with constraint",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "longestSubstringWithAtLeastKRepeatingCharacters",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

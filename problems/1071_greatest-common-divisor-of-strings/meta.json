@@ -1,0 +1,24 @@
+{
+ "id": 1071,
+ "title": "Greatest Common Divisor of Strings",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/greatest-common-divisor-of-strings",
+ "topic": "Strings",
+ "pattern": "String processing & simulation",
+ "pattern_code": "STRING",
+ "technique": "Two-pass build, reverse words, zigzag, justification, abbreviation",
+ "companies": {
+  "google": 25.0,
+  "amazon": 12.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "greatestCommonDivisorOfStrings",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

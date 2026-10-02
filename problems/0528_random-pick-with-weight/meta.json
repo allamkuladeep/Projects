@@ -1,0 +1,28 @@
+{
+ "id": 528,
+ "title": "Random Pick with Weight",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/random-pick-with-weight",
+ "topic": "Design & Simulation",
+ "pattern": "Randomized / sampling",
+ "pattern_code": "RANDOM",
+ "technique": "Prefix sums + binary search for weighted pick; reservoir sampling; Fisher-Yates",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "meta": 75.0,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "pickIndex",
+ "kind": "class",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Prefix sums + random.uniform(0, total) + bisect_left (or bisect_right on random.random()*total)."
+ ],
+ "complexity": "O(n) init, O(log n) pick",
+ "wrapper": "def _pickCheck(self, w):\n    from collections import Counter\n    N = 20000; c = Counter(self.pickIndex() for _ in range(N)); tot = sum(w)\n    return all(abs(c[i]/N - x/tot) < 0.03 for i, x in enumerate(w))\nSolution.pickCheck = _pickCheck\n"
+}

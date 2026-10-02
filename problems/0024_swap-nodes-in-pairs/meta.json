@@ -1,0 +1,26 @@
+{
+ "id": 24,
+ "title": "Swap Nodes in Pairs",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/swap-nodes-in-pairs",
+ "topic": "Linked List",
+ "pattern": "Linked List manipulation",
+ "pattern_code": "LLBASIC",
+ "technique": "Dummy head, prev/curr/next rewiring, reverse (whole/k-group/range), reorder",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "meta": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "swapNodesInPairs",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

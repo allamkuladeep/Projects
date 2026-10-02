@@ -1,0 +1,26 @@
+{
+ "id": 67,
+ "title": "Add Binary",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/add-binary",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Math / Number handling",
+ "pattern_code": "MATH",
+ "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "addBinary",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

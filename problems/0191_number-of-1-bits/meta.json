@@ -1,0 +1,27 @@
+{
+ "id": 191,
+ "title": "Number of 1 Bits",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/number-of-1-bits",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Bit Manipulation",
+ "pattern_code": "BIT",
+ "technique": "XOR cancels pairs, n&(n-1), count bits, add without +, single number II",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "hammingWeight",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "n & (n-1) clears the lowest set bit; count iterations."
+ ],
+ "complexity": "O(number of set bits)",
+ "wrapper": ""
+}

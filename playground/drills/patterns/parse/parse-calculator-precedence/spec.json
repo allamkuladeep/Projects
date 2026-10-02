@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "id": "parse-calculator-precedence",
+ "title": "Calculator with + - * / precedence",
+ "track": "patterns",
+ "group": "PARSE",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "PARSE",
+  "STACK"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "meta",
+  "amazon",
+  "microsoft",
+  "google"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Remember the operator that came BEFORE the current number. When the next operator (or the end) arrives, apply it.",
+  "'+' pushes num, '-' pushes -num, '*' and '/' replace the top with top * num or top / num. The answer is sum(stack).",
+  "Division truncates toward zero: for a negative top use -(-top // num), never float division."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "calculate",
+ "params": [
+  "s"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "s": "3+2*2"
+   },
+   "output": 7
+  },
+  {
+   "input": {
+    "s": " 3/2 "
+   },
+   "output": 1
+  },
+  {
+   "input": {
+    "s": " 14 - 3 / 2 * 4"
+   },
+   "output": 10
+  },
+  {
+   "input": {
+    "s": "1-7/2"
+   },
+   "output": -2
+  }
+ ],
+ "min_size": 1,
+ "max_size": 2000,
+ "variation": {
+  "title": "Calculator with parentheses and precedence",
+  "hints": [
+   "Write the same operator-before-number loop as a function that reads from position i and stops at ')' or the end.",
+   "On '(' call the function recursively; its result is the 'number' for the current operator.",
+   "Truncate division toward zero even when the left side is negative: (1-5)/2 is -2."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(n)"
+  },
+  "kind": "function",
+  "entry": "calculate_full",
+  "params": [
+   "s"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "s": "2*(5+5*2)/3+(6/2+8)"
+    },
+    "output": 21
+   },
+   {
+    "input": {
+     "s": "(1-5)/2"
+    },
+    "output": -2
+   },
+   {
+    "input": {
+     "s": "6-4/2"
+    },
+    "output": 4
+   }
+  ],
+  "min_size": 1,
+  "max_size": 1500,
+  "covers": []
+ }
+}

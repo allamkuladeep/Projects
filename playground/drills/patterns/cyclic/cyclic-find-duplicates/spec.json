@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "id": "cyclic-find-duplicates",
+ "title": "Find all duplicates in 1..n",
+ "track": "patterns",
+ "group": "CYCLIC",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "CYCLIC"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "meta",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Value v 'owns' index v - 1. Visiting x, look at nums[|x| - 1].",
+  "If that slot is already negative, |x| was seen before: record it. Otherwise negate it to mark |x| as seen."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1) besides the output"
+ },
+ "kind": "function",
+ "entry": "find_duplicates",
+ "params": [
+  "nums"
+ ],
+ "compare": "unordered",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     4,
+     3,
+     2,
+     7,
+     8,
+     2,
+     3,
+     1
+    ]
+   },
+   "output": [
+    2,
+    3
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     2
+    ]
+   },
+   "output": [
+    1
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     1
+    ]
+   },
+   "output": []
+  }
+ ],
+ "min_size": 0,
+ "max_size": 15000
+}

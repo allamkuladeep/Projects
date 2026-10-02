@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "topo-course-order",
+ "title": "Course schedule order (Kahn's algorithm)",
+ "track": "patterns",
+ "group": "TOPO",
+ "topic": "Graphs",
+ "pattern_ids": ["TOPO"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["amazon", "google", "meta", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Count incoming edges (indegree). Every course with indegree 0 can be taken now: put them in a queue.", "Pop a course, append it to the order, and decrement the indegree of the courses that depend on it.", "If the order has fewer than n courses at the end, the remaining ones are stuck on a cycle."],
+ "complexity": {"time": "O(V + E)", "space": "O(V + E)"},
+ "kind": "function",
+ "entry": "find_order",
+ "params": ["num_courses", "prerequisites"],
+ "compare": "custom",
+ "samples": [
+  {"input": {"num_courses": 2, "prerequisites": [[1, 0]]}, "output": [0, 1]},
+  {"input": {"num_courses": 4, "prerequisites": [[1, 0], [2, 0], [3, 1], [3, 2]]}, "output": [0, 1, 2, 3]},
+  {"input": {"num_courses": 2, "prerequisites": [[1, 0], [0, 1]]}, "output": []}
+ ],
+ "min_size": 1,
+ "max_size": 2000
+}

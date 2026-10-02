@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "id": "backtrack-permutations-unique",
+ "title": "Unique permutations of a list with duplicates",
+ "track": "patterns",
+ "group": "BACKTRACK",
+ "topic": "Backtracking",
+ "pattern_ids": [
+  "BACKTRACK"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Permutations need a used[] array instead of a start index: every position may take any unused value.",
+  "Sort first. Skip nums[i] when it equals nums[i - 1] and nums[i - 1] is not currently used: that ordering of equal values was already tried."
+ ],
+ "complexity": {
+  "time": "O(n * n!)",
+  "space": "O(n) besides the output"
+ },
+ "kind": "function",
+ "entry": "permute_unique",
+ "params": [
+  "nums"
+ ],
+ "compare": "unordered",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     2
+    ]
+   },
+   "output": [
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3
+    ]
+   },
+   "output": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     3,
+     2
+    ],
+    [
+     2,
+     1,
+     3
+    ],
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     3,
+     1,
+     2
+    ],
+    [
+     3,
+     2,
+     1
+    ]
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     0
+    ]
+   },
+   "output": [
+    [
+     0
+    ]
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 7
+}

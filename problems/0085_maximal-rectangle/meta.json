@@ -1,0 +1,26 @@
+{
+ "id": 85,
+ "title": "Maximal Rectangle",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/maximal-rectangle",
+ "topic": "Stack & Queue",
+ "pattern": "Monotonic Stack",
+ "pattern_code": "MONOSTACK",
+ "technique": "Next greater/smaller; histogram area; stock span; sum of subarray minimums",
+ "companies": {
+  "google": 50.0,
+  "amazon": 37.5,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "maximalRectangle",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

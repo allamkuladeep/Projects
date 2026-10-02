@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "id": "fxb-rset",
+ "title": "Randomized set",
+ "track": "ds",
+ "group": "FXB",
+ "topic": "Fixture",
+ "pattern_ids": ["HASH"],
+ "covers": [],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": ["amazon", "google"],
+ "levels": ["skeleton", "template"],
+ "hints": ["A list of values plus a dict value -> index; remove by swapping with the last element."],
+ "complexity": {"time": "O(1) per op", "space": "O(n)"},
+ "kind": "class",
+ "entry": "RandomizedSet",
+ "methods": ["insert", "remove", "get_random"],
+ "rng_param": "rng",
+ "compare": "custom",
+ "samples": [
+  {"input": {"ops": ["RandomizedSet", "insert", "insert", "remove", "get_random", "insert"],
+             "args": [[], [1], [2], [1], [], [2]]},
+   "output": [null, true, true, true, 2, false]},
+  {"input": {"ops": ["RandomizedSet", "remove", "insert", "get_random"], "args": [[], [5], [5], []]},
+   "output": [null, false, true, 5]}
+ ],
+ "min_size": 0,
+ "max_size": 2000,
+ "timeout_s": 5
+}

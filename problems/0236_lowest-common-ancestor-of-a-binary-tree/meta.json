@@ -1,0 +1,30 @@
+{
+ "id": 236,
+ "title": "Lowest Common Ancestor of a Binary Tree",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree",
+ "topic": "Trees",
+ "pattern": "Root-to-leaf paths & LCA",
+ "pattern_code": "TREEPATH",
+ "technique": "Path sum backtracking, LCA via recursion / parent pointers, distance-K via graph conversion",
+ "companies": {
+  "google": 37.5,
+  "amazon": 62.5,
+  "meta": 75.0,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "Amazon 2026; Meta phone screen paired with Buildings With Ocean View.",
+ "entry": "lowestCommonAncestor",
+ "kind": "function",
+ "arg_types": {
+  "root": "tree"
+ },
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Post-order: if the current node is p or q return it; if both subtrees return non-null, current node is the LCA; else return whichever side is non-null."
+ ],
+ "complexity": "O(n)",
+ "wrapper": ""
+}

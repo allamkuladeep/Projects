@@ -1,0 +1,9 @@
+from typing import List, Optional
+from core.structures import ListNode, TreeNode
+
+
+def rob(nums: List[int]) -> int:
+    take, skip = 0, 0
+    for x in nums:
+        take, skip = skip + x, max(take, skip)
+    return max(take, skip)

@@ -1,0 +1,25 @@
+{
+ "id": 316,
+ "title": "Remove Duplicate Letters",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/remove-duplicate-letters",
+ "topic": "Stack & Queue",
+ "pattern": "Monotonic Stack",
+ "pattern_code": "MONOSTACK",
+ "technique": "Next greater/smaller; histogram area; stock span; sum of subarray minimums",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "removeDuplicateLetters",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

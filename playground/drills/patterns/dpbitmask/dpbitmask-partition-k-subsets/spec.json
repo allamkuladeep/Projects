@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dpbitmask-partition-k-subsets",
+ "title": "Partition into k equal-sum subsets",
+ "track": "patterns",
+ "group": "DPBITMASK",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPBITMASK"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Each subset must sum to target = total / k. Fill subsets one at a time, so only the used-set mask matters.",
+  "fill[mask] = sum(used) % target if reachable, else -1. Adding x to mask is allowed when fill[mask] + x <= target."
+ ],
+ "complexity": {"time": "O(2^n * n)", "space": "O(2^n)"},
+ "kind": "function",
+ "entry": "can_partition_k",
+ "params": ["nums", "k"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [4, 3, 2, 3, 5, 2, 1], "k": 4}, "output": true},
+  {"input": {"nums": [1, 2, 3, 4], "k": 3}, "output": false},
+  {"input": {"nums": [5], "k": 1}, "output": true}
+ ],
+ "min_size": 1,
+ "max_size": 14
+}

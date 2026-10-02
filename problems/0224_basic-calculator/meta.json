@@ -1,0 +1,26 @@
+{
+ "id": 224,
+ "title": "Basic Calculator",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/basic-calculator",
+ "topic": "Stack & Queue",
+ "pattern": "Expression parsing / calculator",
+ "pattern_code": "PARSE",
+ "technique": "Operator precedence with stack, recursion on parentheses, sign tracking",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "basicCalculator",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

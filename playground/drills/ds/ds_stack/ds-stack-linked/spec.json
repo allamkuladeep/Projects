@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "id": "ds-stack-linked",
+ "title": "Linked-list stack",
+ "track": "ds",
+ "group": "DS_STACK",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "DESIGNQ",
+  "STACK"
+ ],
+ "covers": [
+  "stack.linked"
+ ],
+ "order": 2,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "The top of the stack is the head of a singly linked list: push = new head, pop = advance head.",
+  "Keep a size counter so size() is O(1) instead of walking the chain."
+ ],
+ "complexity": {
+  "time": "O(1) per op",
+  "space": "O(n)"
+ },
+ "kind": "class",
+ "entry": "LinkedStack",
+ "methods": [
+  "push",
+  "pop",
+  "peek",
+  "size",
+  "is_empty"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "LinkedStack",
+     "push",
+     "push",
+     "peek",
+     "pop",
+     "peek",
+     "size",
+     "pop",
+     "pop",
+     "is_empty"
+    ],
+    "args": [
+     [],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    2,
+    2,
+    1,
+    1,
+    1,
+    null,
+    true
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "LinkedStack",
+     "is_empty",
+     "push",
+     "is_empty",
+     "size"
+    ],
+    "args": [
+     [],
+     [],
+     [
+      -3
+     ],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    true,
+    null,
+    false,
+    1
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 1000
+}

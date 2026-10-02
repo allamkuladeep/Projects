@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "fxa-inplace",
+ "title": "Reverse an array in place",
+ "track": "ds",
+ "group": "FXA",
+ "topic": "Fixture",
+ "pattern_ids": ["HASH"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Easy",
+ "companies": ["meta"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Swap the two ends and move both pointers inward."],
+ "complexity": {"time": "O(n)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "reverse_in_place",
+ "params": ["nums"],
+ "output_from": "arg:nums",
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [1, 2, 3]}, "output": [3, 2, 1]},
+  {"input": {"nums": [5]}, "output": [5]}
+ ],
+ "min_size": 0,
+ "max_size": 20000,
+ "timeout_s": 5
+}

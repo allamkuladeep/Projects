@@ -1,0 +1,25 @@
+{
+ "id": 134,
+ "title": "Gas Station",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/gas-station",
+ "topic": "Arrays & Hashing",
+ "pattern": "Greedy",
+ "pattern_code": "GREEDY",
+ "technique": "Sort + local optimal choice; prove exchange argument; jump reach, gas, cookies, boats",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "gasStation",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

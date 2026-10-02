@@ -1,0 +1,25 @@
+{
+ "id": 1838,
+ "title": "Frequency of the Most Frequent Element",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/frequency-of-the-most-frequent-element",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (variable size)",
+ "pattern_code": "SWVAR",
+ "technique": "Expand right, shrink left while invalid; longest/shortest substring with constraint",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "frequencyOfTheMostFrequentElement",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,28 @@
+{
+ "id": 380,
+ "title": "Insert Delete GetRandom O(1)",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/insert-delete-getrandom-o1",
+ "topic": "Design & Simulation",
+ "pattern": "Data-structure Design",
+ "pattern_code": "DESIGN",
+ "technique": "HashMap + doubly linked list (LRU/LFU), TreeMap/binary-search by time, O(1) random",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "apple": 75.0,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "Apple 6-mo 75%.",
+ "entry": "RandomizedSet",
+ "kind": "class",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "List for values + dict value -> index. Remove by swapping with the last element and popping."
+ ],
+ "complexity": "O(1) average",
+ "wrapper": "def _check(self):\n    members = set()\n    # discover members via public behaviour: try re-inserting known candidates is impossible; so rely on 20 samples being valid ints\n    vals = [self.getRandom() for _ in range(20)]\n    return all(not self.insert(v) for v in set(vals))   # insert returns False iff v already present\nRandomizedSet.getRandomCheck = _check\n"
+}

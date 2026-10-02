@@ -1,0 +1,30 @@
+{
+ "id": 14,
+ "title": "Longest Common Prefix",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/longest-common-prefix",
+ "topic": "Trees",
+ "pattern": "Trie (prefix tree)",
+ "pattern_code": "TRIE",
+ "technique": "Char-indexed children; insert/search/prefix; word search II pruning; wildcard",
+ "companies": {
+  "google": 75.0,
+  "amazon": 75.0,
+  "meta": 62.5,
+  "apple": 75.0,
+  "microsoft": 75.0
+ },
+ "tier": 1,
+ "note": "Apple L4 Hyderabad. Apple 6-mo 75%.",
+ "entry": "longestCommonPrefix",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Vertical scan: compare column j across all words until a mismatch or a word ends.",
+  "Alternative: sort and compare only first and last."
+ ],
+ "complexity": "O(S) where S = total characters",
+ "wrapper": ""
+}

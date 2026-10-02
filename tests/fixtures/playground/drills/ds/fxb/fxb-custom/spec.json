@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "fxb-custom",
+ "title": "Topological order",
+ "track": "ds",
+ "group": "FXB",
+ "topic": "Fixture",
+ "pattern_ids": ["HASH"],
+ "covers": ["fx.two"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Kahn: repeatedly take a node with indegree 0."],
+ "complexity": {"time": "O(n + m)", "space": "O(n + m)"},
+ "kind": "function",
+ "entry": "topo_order",
+ "params": ["n", "edges"],
+ "compare": "custom",
+ "samples": [
+  {"input": {"n": 3, "edges": [[0, 1], [1, 2]]}, "output": [0, 1, 2]},
+  {"input": {"n": 2, "edges": []}, "output": [1, 0]}
+ ],
+ "min_size": 0,
+ "max_size": 300,
+ "timeout_s": 5,
+ "variation": {
+  "title": "Is the graph a DAG?",
+  "hints": ["Kahn's algorithm visits every node iff there is no cycle."],
+  "complexity": {"time": "O(n + m)", "space": "O(n + m)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "is_dag",
+  "params": ["n", "edges"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"n": 3, "edges": [[0, 1], [1, 2]]}, "output": true},
+   {"input": {"n": 2, "edges": [[0, 1], [1, 0]]}, "output": false}
+  ],
+  "max_size": 300,
+  "timeout_s": 5
+ }
+}

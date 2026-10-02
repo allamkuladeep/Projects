@@ -1,0 +1,140 @@
+{
+ "schema": 1,
+ "id": "prefix-subarray-sum-k",
+ "title": "Count subarrays with sum k",
+ "track": "patterns",
+ "group": "PREFIX",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "PREFIX"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "meta",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "sum(nums[i:j]) == prefix[j] - prefix[i], so a subarray ending here has sum k iff an earlier prefix equals s - k.",
+  "Seed the map with {0: 1} so subarrays that start at index 0 are counted."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "subarray_sum",
+ "params": [
+  "nums",
+  "k"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     1
+    ],
+    "k": 2
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3
+    ],
+    "k": 3
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     -1,
+     0
+    ],
+    "k": 0
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "nums": [],
+    "k": 0
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 20000,
+ "variation": {
+  "title": "Count subarrays with sum divisible by k",
+  "hints": [
+   "Two prefixes with the same remainder mod k bound a subarray whose sum is divisible by k.",
+   "Python's % is already non-negative for a positive k, so negative sums need no fix-up."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(k)"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "subarrays_div_by_k",
+  "params": [
+   "nums",
+   "k"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "nums": [
+      4,
+      5,
+      0,
+      -2,
+      -3,
+      1
+     ],
+     "k": 5
+    },
+    "output": 7
+   },
+   {
+    "input": {
+     "nums": [
+      5
+     ],
+     "k": 9
+    },
+    "output": 0
+   },
+   {
+    "input": {
+     "nums": [
+      0,
+      0
+     ],
+     "k": 3
+    },
+    "output": 3
+   }
+  ],
+  "min_size": 0,
+  "max_size": 20000
+ }
+}

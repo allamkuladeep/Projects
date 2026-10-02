@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "id": "mitm-closest-subsequence-sum",
+ "title": "Closest subsequence sum (meet in the middle)",
+ "track": "patterns",
+ "group": "MITM",
+ "topic": "Advanced",
+ "pattern_ids": ["MITM", "BINSEARCH"],
+ "covers": ["mitm.meet_in_middle"],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "2^n subsets is too many at n = 30, but 2^15 per half is cheap. Enumerate all subset sums of each half.",
+  "Sort the right half's sums. For each left sum a, binary-search goal - a and check the neighbours on both sides."
+ ],
+ "complexity": {"time": "O(2^(n/2) * n)", "space": "O(2^(n/2))"},
+ "kind": "function",
+ "entry": "min_abs_difference",
+ "params": ["nums", "goal"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [5, -7, 3, 5], "goal": 6}, "output": 0},
+  {"input": {"nums": [7, -9, 15, -2], "goal": -5}, "output": 1},
+  {"input": {"nums": [1, 2, 3], "goal": -7}, "output": 7}
+ ],
+ "min_size": 0,
+ "max_size": 30,
+ "variation": {
+  "title": "Count subsets with an exact sum (meet in the middle)",
+  "hints": ["Count the right half's sums in a dictionary; for each left sum a add count[target - a]."],
+  "complexity": {"time": "O(2^(n/2))", "space": "O(2^(n/2))"},
+  "covers": ["mitm.meet_in_middle"],
+  "kind": "function",
+  "entry": "count_subsets_with_sum",
+  "params": ["nums", "target"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"nums": [1, 2, 3, 4], "target": 5}, "output": 2},
+   {"input": {"nums": [0, 0], "target": 0}, "output": 4},
+   {"input": {"nums": [5], "target": 3}, "output": 0}
+  ],
+  "min_size": 0,
+  "max_size": 30
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "id": "strmatch-rabin-karp-repeated",
+ "title": "Repeated DNA substrings with a rolling hash",
+ "track": "patterns",
+ "group": "STRMATCH",
+ "topic": "Strings",
+ "pattern_ids": ["STRMATCH"],
+ "covers": ["strm.rabin_karp"],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["amazon", "google", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Map A, C, G, T to 0..3; a window of length k is a base-4 number h.", "Slide the window: h = (h - code(s[i-k]) * 4^(k-1)) * 4 + code(s[i]). That is O(1) per step.", "With 2 bits per letter and k <= 20 the value is an exact id of the window, so equal values mean equal strings."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "repeated_substrings",
+ "params": ["s", "k"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "AAAAACCCCCAAAAACCCCCCAAAAAGGGTTT", "k": 10}, "output": ["AAAAACCCCC", "CCCCCAAAAA"]},
+  {"input": {"s": "AAAAAAAAAAAAA", "k": 10}, "output": ["AAAAAAAAAA"]},
+  {"input": {"s": "ACGT", "k": 5}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 5000,
+ "variation": {
+  "title": "First occurrence by Rabin-Karp (hash + verify)",
+  "hints": ["Use a polynomial hash mod a large prime, e.g. base 131 mod 2^61 - 1.", "Roll the text window in O(1); on a hash match compare the actual substring to rule out collisions."],
+  "complexity": {"time": "O(n + m) expected", "space": "O(1)"},
+  "covers": ["strm.rabin_karp"],
+  "kind": "function",
+  "entry": "rk_search",
+  "params": ["text", "pattern"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"text": "hello", "pattern": "ll"}, "output": 2},
+   {"input": {"text": "aaaaa", "pattern": "bba"}, "output": -1},
+   {"input": {"text": "a", "pattern": "a"}, "output": 0}
+  ],
+  "min_size": 0,
+  "max_size": 5000
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": 23,
+ "title": "Merge k Sorted Lists",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/merge-k-sorted-lists",
+ "topic": "Heap / Priority Queue",
+ "pattern": "K-way merge / scheduling with heap",
+ "pattern_code": "KWAY",
+ "technique": "Heap of list heads; task scheduler cooldown; k smallest pairs",
+ "companies": {
+  "google": 37.5,
+  "amazon": 75.0,
+  "meta": 62.5,
+  "apple": 50.0,
+  "microsoft": 62.5
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "mergeKLists",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": "list",
+ "compare": "exact",
+ "hints": [
+  "Min-heap of (val, list_index, node) - the index breaks ties so nodes are never compared.",
+  "Or divide & conquer pairwise merges: O(N log k) as well."
+ ],
+ "complexity": "O(N log k)",
+ "wrapper": "from core.structures import to_linked\ndef _wrap(fn):\n    def inner(self, lists):\n        return fn(self, [to_linked(l) for l in lists])\n    return inner\nSolution.mergeKLists = _wrap(Solution.mergeKLists)\n"
+}

@@ -1,0 +1,24 @@
+{
+ "id": 249,
+ "title": "Group Shifted Strings",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/group-shifted-strings",
+ "topic": "Arrays & Hashing",
+ "pattern": "Hash Map / Set lookup",
+ "pattern_code": "HASH",
+ "technique": "Trade O(n) space for O(1) lookups; count, group, dedupe, complement lookup",
+ "companies": {
+  "google": 37.5,
+  "meta": 62.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "groupShiftedStrings",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

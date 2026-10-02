@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "design-all-one-counter",
+ "title": "All O(1) key counter",
+ "track": "patterns",
+ "group": "DESIGN",
+ "topic": "Design & Simulation",
+ "pattern_ids": ["DESIGN"],
+ "covers": [],
+ "order": 4,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Keep a doubly linked list of buckets, one per distinct count, in increasing count order, each holding a set of keys.", "A dict key -> bucket lets inc/dec find the key's bucket in O(1); the key moves to the neighbouring bucket (create it if its count is not adjacent).", "Delete a bucket as soon as its key set is empty. Max is the bucket before the tail sentinel, min the one after the head."],
+ "complexity": {"time": "O(1) per op", "space": "O(n)"},
+ "kind": "class",
+ "entry": "AllOne",
+ "methods": ["inc", "dec", "get_max_key", "get_min_key"],
+ "compare": "custom",
+ "samples": [
+  {"input": {"ops": ["AllOne", "inc", "inc", "get_max_key", "get_min_key", "inc", "get_max_key", "get_min_key"], "args": [[], ["hello"], ["hello"], [], [], ["leet"], [], []]}, "output": [null, null, null, "hello", "hello", null, "hello", "leet"]},
+  {"input": {"ops": ["AllOne", "get_max_key", "inc", "dec", "get_min_key", "inc", "inc", "inc", "dec", "get_max_key"], "args": [[], [], ["a"], ["a"], [], ["a"], ["b"], ["b"], ["b"], []]}, "output": [null, "", null, null, "", null, null, null, null, "a"], "note": "after the last dec both a and b have count 1, so either key is accepted"}
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

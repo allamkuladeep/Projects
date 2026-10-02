@@ -1,0 +1,25 @@
+{
+ "id": 216,
+ "title": "Combination Sum III",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/combination-sum-iii",
+ "topic": "Backtracking",
+ "pattern": "Subsets / Permutations / Combinations",
+ "pattern_code": "BACKTRACK",
+ "technique": "Choose-explore-unchoose; sort + skip duplicates; start index to avoid reuse",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "combinationSumIii",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

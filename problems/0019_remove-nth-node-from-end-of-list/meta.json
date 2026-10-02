@@ -1,0 +1,30 @@
+{
+ "id": 19,
+ "title": "Remove Nth Node From End of List",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list",
+ "topic": "Linked List",
+ "pattern": "Linked List manipulation",
+ "pattern_code": "LLBASIC",
+ "technique": "Dummy head, prev/curr/next rewiring, reverse (whole/k-group/range), reorder",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "removeNthFromEnd",
+ "kind": "function",
+ "arg_types": {
+  "head": "list"
+ },
+ "return_type": "list",
+ "compare": "exact",
+ "hints": [
+  "Two pointers n+1 apart starting from a dummy node; when fast hits None, slow.next is the node to remove."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

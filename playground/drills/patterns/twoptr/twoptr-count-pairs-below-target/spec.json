@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "id": "twoptr-count-pairs-below-target",
+ "title": "Count pairs with sum below target (sorted array)",
+ "track": "patterns",
+ "group": "TWOPTR",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": ["TWOPTR"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": ["google", "meta", "amazon"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["If nums[l] + nums[r] < target, every index between l and r also pairs with l."],
+ "complexity": {"time": "O(n)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "count_pairs_below",
+ "params": ["nums", "target"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [-1, 1, 2, 3, 5], "target": 4}, "output": 4},
+  {"input": {"nums": [], "target": 0}, "output": 0}
+ ],
+ "min_size": 0,
+ "max_size": 20000,
+ "variation": {
+  "title": "Count pairs with sum in [lo, hi]",
+  "hints": ["count(<= hi) - count(<= lo - 1)."],
+  "complexity": {"time": "O(n)", "space": "O(1)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "count_pairs_in_range",
+  "params": ["nums", "lo", "hi"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"nums": [1, 2, 3, 4], "lo": 4, "hi": 5}, "output": 3},
+   {"input": {"nums": [5], "lo": 0, "hi": 10}, "output": 0}
+  ],
+  "max_size": 20000
+ }
+}

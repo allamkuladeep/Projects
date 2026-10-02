@@ -1,0 +1,27 @@
+{
+ "id": 394,
+ "title": "Decode String",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/decode-string",
+ "topic": "Stack & Queue",
+ "pattern": "Stack (matching / simulation)",
+ "pattern_code": "STACK",
+ "technique": "Push open, pop on match; simulate collisions, undo, path segments, decode",
+ "companies": {
+  "google": 50.0,
+  "amazon": 37.5,
+  "microsoft": 50.0
+ },
+ "tier": 3,
+ "note": "Apple phone screen: decode 3[a2[c]].",
+ "entry": "decodeString",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Stack of (previous_string, repeat_count) pushed at '['; on ']' pop and build prev + cur*count."
+ ],
+ "complexity": "O(output length)",
+ "wrapper": ""
+}

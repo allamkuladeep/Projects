@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "treedfs-balanced",
+ "title": "Height-balanced check",
+ "track": "patterns",
+ "group": "TREEDFS",
+ "topic": "Trees",
+ "pattern_ids": ["TREEDFS"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Easy",
+ "companies": ["amazon", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Return the height from the recursion, and use -1 as an 'already unbalanced' sentinel so you never recompute heights.", "Stop early: as soon as a child returns -1, return -1."],
+ "complexity": {"time": "O(n)", "space": "O(h)"},
+ "kind": "function",
+ "entry": "is_balanced",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [3, 9, 20, null, null, 15, 7]}, "output": true},
+  {"input": {"root": [1, 2, 2, 3, 3, null, null, 4, 4]}, "output": false},
+  {"input": {"root": []}, "output": true}
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

@@ -1,0 +1,25 @@
+{
+ "id": 931,
+ "title": "Minimum Falling Path Sum",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/minimum-falling-path-sum",
+ "topic": "Dynamic Programming",
+ "pattern": "Grid path DP",
+ "pattern_code": "DPGRID",
+ "technique": "dp[r][c] from top/left; obstacles; min path sum; falling path; maximal square",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "apple": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "minimumFallingPathSum",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

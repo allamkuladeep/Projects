@@ -1,0 +1,25 @@
+{
+ "id": 1345,
+ "title": "Jump Game IV",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/jump-game-iv",
+ "topic": "Graphs",
+ "pattern": "BFS shortest path (unweighted / multi-source)",
+ "pattern_code": "GRAPHBFS",
+ "technique": "Level BFS from all sources at once; word ladder; knight moves; 01 matrix",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "jumpGameIv",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

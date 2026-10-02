@@ -1,0 +1,29 @@
+{
+ "id": 54,
+ "title": "Spiral Matrix",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/spiral-matrix",
+ "topic": "Arrays & Hashing",
+ "pattern": "Matrix traversal & in-place transform",
+ "pattern_code": "MATRIX",
+ "technique": "Spiral/diagonal walk, rotate via transpose+reverse, layer bounds, marker rows",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 62.5,
+  "apple": 62.5,
+  "microsoft": 50.0
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "spiralOrder",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Maintain top/bottom/left/right bounds; traverse a side, shrink that bound, and re-check bounds before the bottom and left passes to avoid double-visiting."
+ ],
+ "complexity": "O(mn) time",
+ "wrapper": ""
+}

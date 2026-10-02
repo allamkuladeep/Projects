@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "id": "bst-greater-sum-tree",
+ "title": "BST to greater-sum tree",
+ "track": "patterns",
+ "group": "BST",
+ "topic": "Trees",
+ "pattern_ids": ["BST"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Walk the BST in reverse inorder (right, node, left): values arrive in decreasing order.", "Keep a running total; each node becomes its value plus everything visited before it."],
+ "complexity": {"time": "O(n)", "space": "O(h)"},
+ "kind": "function",
+ "entry": "convert_bst",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "output_from": "arg:root",
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [4, 1, 6, 0, 2, 5, 7, null, null, null, 3, null, null, null, 8]}, "output": [30, 36, 21, 36, 35, 26, 15, null, null, null, 33, null, null, null, 8]},
+  {"input": {"root": [0, null, 1]}, "output": [1, null, 1]}
+ ],
+ "min_size": 0,
+ "max_size": 3000,
+ "variation": {
+  "title": "Trim a BST to [low, high]",
+  "hints": ["If root.val < low, the whole left subtree is too small: return trim(root.right).", "Symmetric for root.val > high; otherwise trim both children and keep root."],
+  "complexity": {"time": "O(n)", "space": "O(h)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "trim_bst",
+  "params": ["root", "low", "high"],
+  "arg_types": {"root": "tree"},
+  "return_type": "tree",
+  "compare": "exact",
+  "samples": [
+   {"input": {"root": [1, 0, 2], "low": 1, "high": 2}, "output": [1, null, 2]},
+   {"input": {"root": [3, 0, 4, null, 2, null, null, 1], "low": 1, "high": 3}, "output": [3, 2, null, 1]}
+  ],
+  "min_size": 0,
+  "max_size": 3000
+ }
+}

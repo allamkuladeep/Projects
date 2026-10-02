@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "graphadv-mst-prim",
+ "title": "Min cost to connect all points (Prim)",
+ "track": "patterns",
+ "group": "GRAPHADV",
+ "topic": "Graphs",
+ "pattern_ids": ["GRAPHADV"],
+ "covers": ["mst.prim"],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["amazon", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["The graph is complete (every pair of points), so dense Prim with an array beats sorting all n^2 edges.", "Keep dist[v] = cheapest edge from the tree to v; repeatedly add the closest outside point and update dist."],
+ "complexity": {"time": "O(n^2)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "min_cost_connect_points",
+ "params": ["points"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"points": [[0, 0], [2, 2], [3, 10], [5, 2], [7, 0]]}, "output": 20},
+  {"input": {"points": [[3, 12], [-2, 5], [-4, 1]]}, "output": 18},
+  {"input": {"points": [[0, 0]]}, "output": 0}
+ ],
+ "min_size": 1,
+ "max_size": 300
+}

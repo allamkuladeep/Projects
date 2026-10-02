@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "topo-alien-dictionary",
+ "title": "Alien dictionary",
+ "track": "patterns",
+ "group": "TOPO",
+ "topic": "Graphs",
+ "pattern_ids": ["TOPO"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "meta", "amazon", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Compare each adjacent pair of words: the first differing letter gives one edge a â†’ b.", "If a word is followed by its own proper prefix (\"abc\" before \"ab\"), the input is invalid.", "Topologically sort the letters; if not all letters come out, there is a cycle."],
+ "complexity": {"time": "O(total length + 26^2)", "space": "O(26^2)"},
+ "kind": "function",
+ "entry": "alien_order",
+ "params": ["words"],
+ "compare": "custom",
+ "samples": [
+  {"input": {"words": ["wrt", "wrf", "er", "ett", "rftt"]}, "output": "wertf"},
+  {"input": {"words": ["z", "x"]}, "output": "zx"},
+  {"input": {"words": ["z", "x", "z"]}, "output": ""},
+  {"input": {"words": ["abc", "ab"]}, "output": ""}
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

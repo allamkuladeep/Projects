@@ -1,0 +1,25 @@
+{
+ "id": 235,
+ "title": "Lowest Common Ancestor of a Binary Search Tree",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree",
+ "topic": "Trees",
+ "pattern": "BST properties & inorder",
+ "pattern_code": "BST",
+ "technique": "Inorder is sorted: validate with bounds, kth smallest, iterator, recover swapped",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "lowestCommonAncestorOfABinarySearchTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

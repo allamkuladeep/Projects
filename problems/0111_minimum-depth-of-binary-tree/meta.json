@@ -1,0 +1,25 @@
+{
+ "id": 111,
+ "title": "Minimum Depth of Binary Tree",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/minimum-depth-of-binary-tree",
+ "topic": "Trees",
+ "pattern": "Tree BFS / level order",
+ "pattern_code": "TREEBFS",
+ "technique": "Queue by level: right side view, zigzag, level max/sum, vertical order with columns",
+ "companies": {
+  "amazon": 12.5,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "minimumDepthOfBinaryTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

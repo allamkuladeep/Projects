@@ -1,0 +1,40 @@
+[
+ {
+  "input": {
+   "path": "/home/"
+  },
+  "output": "/home"
+ },
+ {
+  "input": {
+   "path": "/../"
+  },
+  "output": "/"
+ },
+ {
+  "input": {
+   "path": "/home//foo/"
+  },
+  "output": "/home/foo"
+ },
+ {
+  "input": {
+   "path": "/a/./b/../../c/"
+  },
+  "output": "/c"
+ },
+ {
+  "input": {
+   "path": "/a//b////c/d//././/.."
+  },
+  "output": "/a/b/c",
+  "hidden": true
+ },
+ {
+  "input": {
+   "path": "/..."
+  },
+  "output": "/...",
+  "hidden": true
+ }
+]

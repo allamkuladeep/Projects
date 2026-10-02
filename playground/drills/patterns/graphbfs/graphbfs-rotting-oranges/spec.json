@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "graphbfs-rotting-oranges",
+ "title": "Rotting oranges (multi-source BFS)",
+ "track": "patterns",
+ "group": "GRAPHBFS",
+ "topic": "Graphs",
+ "pattern_ids": ["GRAPHBFS"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["amazon", "microsoft", "google"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Put every rotten orange in the queue at time 0, then BFS level by level; each level is one minute.", "Count fresh oranges up front; if any remain at the end, return -1."],
+ "complexity": {"time": "O(R * C)", "space": "O(R * C)"},
+ "kind": "function",
+ "entry": "oranges_rotting",
+ "params": ["grid"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"grid": [[2, 1, 1], [1, 1, 0], [0, 1, 1]]}, "output": 4},
+  {"input": {"grid": [[2, 1, 1], [0, 1, 1], [1, 0, 1]]}, "output": -1},
+  {"input": {"grid": [[0, 2]]}, "output": 0}
+ ],
+ "min_size": 1,
+ "max_size": 40,
+ "variation": {
+  "title": "Distance to the nearest zero (01 matrix)",
+  "hints": ["Every 0 is a source: enqueue all of them with distance 0.", "Mark 1-cells unvisited (e.g. -1) and set dist = dist[parent] + 1 when first reached."],
+  "complexity": {"time": "O(R * C)", "space": "O(R * C)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "update_matrix",
+  "params": ["mat"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"mat": [[0, 0, 0], [0, 1, 0], [1, 1, 1]]}, "output": [[0, 0, 0], [0, 1, 0], [1, 2, 1]]},
+   {"input": {"mat": [[0]]}, "output": [[0]]}
+  ],
+  "min_size": 1,
+  "max_size": 40
+ }
+}

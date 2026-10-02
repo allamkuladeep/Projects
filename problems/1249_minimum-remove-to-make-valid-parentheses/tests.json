@@ -1,0 +1,44 @@
+[
+ {
+  "input": {
+   "s": "lee(t(c)o)de)"
+  },
+  "output": [
+   "lee(t(c)o)de",
+   "lee(t(c)ode)",
+   "lee(t(co)de)"
+  ],
+  "compare": "any_of"
+ },
+ {
+  "input": {
+   "s": "a)b(c)d"
+  },
+  "output": "ab(c)d"
+ },
+ {
+  "input": {
+   "s": "))(("
+  },
+  "output": ""
+ },
+ {
+  "input": {
+   "s": "(a(b(c)d)"
+  },
+  "output": [
+   "a(b(c)d)",
+   "(ab(c)d)",
+   "(a(bc)d)"
+  ],
+  "compare": "any_of",
+  "hidden": true
+ },
+ {
+  "input": {
+   "s": "abc"
+  },
+  "output": "abc",
+  "hidden": true
+ }
+]

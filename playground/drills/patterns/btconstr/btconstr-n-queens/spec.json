@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "id": "btconstr-n-queens",
+ "title": "N-Queens: all board placements",
+ "track": "patterns",
+ "group": "BTCONSTR",
+ "topic": "Backtracking",
+ "pattern_ids": [
+  "BTCONSTR"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "meta",
+  "microsoft",
+  "amazon"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Place one queen per row, row by row; the only choice is the column.",
+  "Track used columns, used r - c diagonals and used r + c anti-diagonals in three sets for O(1) conflict checks.",
+  "Add to all three sets before recursing and remove from all three after: choose, explore, unchoose."
+ ],
+ "complexity": {
+  "time": "O(n!)",
+  "space": "O(n) besides the output"
+ },
+ "kind": "function",
+ "entry": "solve_n_queens",
+ "params": [
+  "n"
+ ],
+ "compare": "unordered",
+ "samples": [
+  {
+   "input": {
+    "n": 4
+   },
+   "output": [
+    [
+     ".Q..",
+     "...Q",
+     "Q...",
+     "..Q."
+    ],
+    [
+     "..Q.",
+     "Q...",
+     "...Q",
+     ".Q.."
+    ]
+   ]
+  },
+  {
+   "input": {
+    "n": 1
+   },
+   "output": [
+    [
+     "Q"
+    ]
+   ]
+  },
+  {
+   "input": {
+    "n": 2
+   },
+   "output": []
+  }
+ ],
+ "min_size": 1,
+ "max_size": 8,
+ "variation": {
+  "title": "N-Queens: count the placements",
+  "hints": [
+   "You only need a count, so skip building boards. Bitmasks make the three sets fast integers.",
+   "free = ~(cols | diag | anti) & full; take the lowest bit p = free & -free, and shift diag/anti by one for the next row."
+  ],
+  "complexity": {
+   "time": "O(n!)",
+   "space": "O(n)"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "total_n_queens",
+  "params": [
+   "n"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "n": 4
+    },
+    "output": 2
+   },
+   {
+    "input": {
+     "n": 1
+    },
+    "output": 1
+   },
+   {
+    "input": {
+     "n": 6
+    },
+    "output": 4
+   }
+  ],
+  "min_size": 1,
+  "max_size": 9
+ }
+}

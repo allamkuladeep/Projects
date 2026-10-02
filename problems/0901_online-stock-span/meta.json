@@ -1,0 +1,25 @@
+{
+ "id": 901,
+ "title": "Online Stock Span",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/online-stock-span",
+ "topic": "Stack & Queue",
+ "pattern": "Monotonic Stack",
+ "pattern_code": "MONOSTACK",
+ "technique": "Next greater/smaller; histogram area; stock span; sum of subarray minimums",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "onlineStockSpan",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

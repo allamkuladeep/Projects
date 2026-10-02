@@ -1,0 +1,29 @@
+{
+ "id": 680,
+ "title": "Valid Palindrome II",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/valid-palindrome-ii",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Two Pointers (opposite ends)",
+ "pattern_code": "TWOPTR",
+ "technique": "Sorted array or palindrome: l/r converge; 3Sum fixes one then two-pointer",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "meta": 87.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "Meta phone screen: appears in almost every 2025-26 report. Meta 6-mo 87.5%.",
+ "entry": "validPalindrome",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Two pointers; on the first mismatch, check whether s[l+1..r] or s[l..r-1] is a palindrome.",
+  "Write a helper is_pal(l, r) - don't slice strings inside the loop if you want O(1) space."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

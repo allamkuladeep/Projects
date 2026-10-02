@@ -1,0 +1,79 @@
+[
+ {
+  "input": {
+   "strs": [
+    "eat",
+    "tea",
+    "tan",
+    "ate",
+    "nat",
+    "bat"
+   ]
+  },
+  "output": [
+   [
+    "bat"
+   ],
+   [
+    "nat",
+    "tan"
+   ],
+   [
+    "ate",
+    "eat",
+    "tea"
+   ]
+  ]
+ },
+ {
+  "input": {
+   "strs": [
+    ""
+   ]
+  },
+  "output": [
+   [
+    ""
+   ]
+  ]
+ },
+ {
+  "input": {
+   "strs": [
+    "a"
+   ]
+  },
+  "output": [
+   [
+    "a"
+   ]
+  ]
+ },
+ {
+  "input": {
+   "strs": [
+    "abc",
+    "bca",
+    "cab",
+    "xyz",
+    "zyx",
+    "q"
+   ]
+  },
+  "output": [
+   [
+    "abc",
+    "bca",
+    "cab"
+   ],
+   [
+    "xyz",
+    "zyx"
+   ],
+   [
+    "q"
+   ]
+  ],
+  "hidden": true
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "shortpath-astar-grid",
+ "title": "A* shortest path on a grid",
+ "track": "patterns",
+ "group": "SHORTPATH",
+ "topic": "Graphs",
+ "pattern_ids": ["SHORTPATH"],
+ "covers": ["sp.astar_grid"],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Order the heap by f = g + h, where g is the steps so far and h the Manhattan distance to the goal.", "Manhattan distance never overestimates on a 4-connected grid, so the first time the goal is popped its path is shortest.", "Store each cell's parent when you improve its g, then walk parents back from the goal."],
+ "complexity": {"time": "O(R C log(R C))", "space": "O(R * C)"},
+ "kind": "function",
+ "entry": "astar_path",
+ "params": ["grid", "start", "goal"],
+ "compare": "custom",
+ "samples": [
+  {"input": {"grid": [[0, 0, 0], [1, 1, 0], [0, 0, 0]], "start": [0, 0], "goal": [2, 0]}, "output": [[0, 0], [0, 1], [0, 2], [1, 2], [2, 2], [2, 1], [2, 0]]},
+  {"input": {"grid": [[0, 1], [1, 0]], "start": [0, 0], "goal": [1, 1]}, "output": []},
+  {"input": {"grid": [[0]], "start": [0, 0], "goal": [0, 0]}, "output": [[0, 0]]}
+ ],
+ "min_size": 1,
+ "max_size": 60
+}

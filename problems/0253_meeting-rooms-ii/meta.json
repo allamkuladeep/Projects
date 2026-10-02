@@ -1,0 +1,30 @@
+{
+ "id": 253,
+ "title": "Meeting Rooms II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/meeting-rooms-ii",
+ "topic": "Arrays & Hashing",
+ "pattern": "Intervals / Sweep Line",
+ "pattern_code": "INTERVAL",
+ "technique": "Sort by start; merge/insert; min-heap of ends or +1/-1 diff-array for max overlap",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "apple": 50.0,
+  "microsoft": 62.5
+ },
+ "tier": 1,
+ "note": "Microsoft 2026: \"variations of Minimum Meeting Rooms\". Apple L4 Hyderabad: max trains on n platforms = same pattern.",
+ "entry": "minMeetingRooms",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Sort by start; keep a min-heap of end times. Pop if the earliest end <= current start (room freed).",
+  "Alternative: sweep line with +1/-1 events, answer = max running count."
+ ],
+ "complexity": "O(n log n) time, O(n) space",
+ "wrapper": ""
+}

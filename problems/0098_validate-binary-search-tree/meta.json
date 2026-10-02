@@ -1,0 +1,30 @@
+{
+ "id": 98,
+ "title": "Validate Binary Search Tree",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/validate-binary-search-tree",
+ "topic": "Trees",
+ "pattern": "BST properties & inorder",
+ "pattern_code": "BST",
+ "technique": "Inorder is sorted: validate with bounds, kth smallest, iterator, recover swapped",
+ "companies": {
+  "google": 25.0,
+  "amazon": 50.0,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "isValidBST",
+ "kind": "function",
+ "arg_types": {
+  "root": "tree"
+ },
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Pass (low, high) bounds down; or in-order traversal must be strictly increasing."
+ ],
+ "complexity": "O(n)",
+ "wrapper": ""
+}

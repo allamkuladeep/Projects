@@ -1,0 +1,25 @@
+{
+ "id": 428,
+ "title": "Serialize and Deserialize N-ary Tree",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree",
+ "topic": "Trees",
+ "pattern": "Construct / serialize tree",
+ "pattern_code": "TREEBUILD",
+ "technique": "Build from traversals with index map; serialize with null markers; flatten",
+ "companies": {
+  "google": 12.5,
+  "apple": 62.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "serializeAndDeserializeNAryTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

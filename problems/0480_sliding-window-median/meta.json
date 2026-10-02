@@ -1,0 +1,25 @@
+{
+ "id": 480,
+ "title": "Sliding Window Median",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/sliding-window-median",
+ "topic": "Heap / Priority Queue",
+ "pattern": "Two Heaps / running median",
+ "pattern_code": "TWOHEAPS",
+ "technique": "Max-heap low half, min-heap high half; lazy deletion for sliding median",
+ "companies": {
+  "google": 12.5,
+  "meta": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "slidingWindowMedian",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

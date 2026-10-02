@@ -1,0 +1,25 @@
+{
+ "id": 1861,
+ "title": "Rotating the Box",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/rotating-the-box",
+ "topic": "Arrays & Hashing",
+ "pattern": "Matrix traversal & in-place transform",
+ "pattern_code": "MATRIX",
+ "technique": "Spiral/diagonal walk, rotate via transpose+reverse, layer bounds, marker rows",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "rotatingTheBox",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

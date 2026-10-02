@@ -1,0 +1,26 @@
+{
+ "id": 202,
+ "title": "Happy Number",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/happy-number",
+ "topic": "Linked List",
+ "pattern": "Floyd cycle / middle / intersection",
+ "pattern_code": "LLCYCLE",
+ "technique": "Fast-slow pointers to find middle, cycle start, intersection, duplicate number",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "happyNumber",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

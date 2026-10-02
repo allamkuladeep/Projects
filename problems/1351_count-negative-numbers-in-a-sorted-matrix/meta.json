@@ -1,0 +1,25 @@
+{
+ "id": 1351,
+ "title": "Count Negative Numbers in a Sorted Matrix",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix",
+ "topic": "Binary Search",
+ "pattern": "Binary Search in 2D / partition",
+ "pattern_code": "BS2D",
+ "technique": "Treat matrix as flat array or staircase walk; median of two arrays partition",
+ "companies": {
+  "google": 25.0,
+  "amazon": 12.5,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "countNegativeNumbersInASortedMatrix",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

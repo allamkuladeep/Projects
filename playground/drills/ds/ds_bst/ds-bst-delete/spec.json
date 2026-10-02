@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "id": "ds-bst-delete",
+ "title": "BST delete: leaf, one child, two children",
+ "track": "ds",
+ "group": "DS_BST",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["BST"],
+ "covers": ["bst.delete_leaf", "bst.delete_one_child", "bst.delete_two_children"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["amazon", "microsoft", "google", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "First find the node and remember its parent. A missing key leaves the tree unchanged.",
+  "Leaf or one child: replace the node in its parent's slot by its only child (or None). Deleting the root returns that child.",
+  "Two children: copy the in-order successor's key (leftmost node of the right subtree) into the node, then delete the successor, which has no left child."
+ ],
+ "complexity": {"time": "O(h)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "delete_node",
+ "params": ["root", "key"],
+ "arg_types": {"root": "tree"},
+ "return_type": "tree",
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [5, 3, 6, 2, 4, null, 7], "key": 3}, "output": [5, 4, 6, 2, null, null, 7], "note": "two children: successor 4 replaces 3"},
+  {"input": {"root": [5, 3, 6, 2, 4, null, 7], "key": 7}, "output": [5, 3, 6, 2, 4], "note": "leaf"},
+  {"input": {"root": [5, 3, 6, 2, 4, null, 7], "key": 6}, "output": [5, 3, 7, 2, 4], "note": "one child"},
+  {"input": {"root": [1], "key": 2}, "output": [1], "note": "missing key"},
+  {"input": {"root": [], "key": 0}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 2000
+}

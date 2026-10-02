@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dppalin-min-cuts",
+ "title": "Palindrome partitioning: minimum cuts",
+ "track": "patterns",
+ "group": "DPPALIN",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPPALIN"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "cuts[k] = fewest cuts for the prefix s[:k]; cuts[0] = -1 so a whole-prefix palindrome costs 0.",
+  "Expand around every centre; each palindrome s[l..r] found relaxes cuts[r + 1] with cuts[l] + 1."
+ ],
+ "complexity": {"time": "O(n^2)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "min_cut",
+ "params": ["s"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "aab"}, "output": 1},
+  {"input": {"s": "a"}, "output": 0},
+  {"input": {"s": "ab"}, "output": 1}
+ ],
+ "min_size": 1,
+ "max_size": 1500
+}

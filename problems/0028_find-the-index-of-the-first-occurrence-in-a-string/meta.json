@@ -1,0 +1,26 @@
+{
+ "id": 28,
+ "title": "Find the Index of the First Occurrence in a String",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string",
+ "topic": "Strings",
+ "pattern": "String matching / rolling hash",
+ "pattern_code": "STRMATCH",
+ "technique": "KMP / rolling hash for needle search, repeated DNA, longest happy prefix",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 37.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "findTheIndexOfTheFirstOccurrenceInAString",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,41 @@
+[
+ {
+  "input": {
+   "s": "3+2*2"
+  },
+  "output": 7
+ },
+ {
+  "input": {
+   "s": " 3/2 "
+  },
+  "output": 1
+ },
+ {
+  "input": {
+   "s": " 3+5 / 2 "
+  },
+  "output": 5
+ },
+ {
+  "input": {
+   "s": "14-3/2"
+  },
+  "output": 13,
+  "hidden": true
+ },
+ {
+  "input": {
+   "s": "0-2*3"
+  },
+  "output": -6,
+  "hidden": true
+ },
+ {
+  "input": {
+   "s": "1-7/3"
+  },
+  "output": -1,
+  "hidden": true
+ }
+]

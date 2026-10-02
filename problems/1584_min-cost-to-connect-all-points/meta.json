@@ -1,0 +1,24 @@
+{
+ "id": 1584,
+ "title": "Min Cost to Connect All Points",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/min-cost-to-connect-all-points",
+ "topic": "Graphs",
+ "pattern": "Advanced graph (bipartite, MST, bridges, Euler)",
+ "pattern_code": "GRAPHADV",
+ "technique": "2-coloring, Kruskal/Prim, Tarjan low-link, Hierholzer",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "minCostToConnectAllPoints",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "id": "swvar-min-window",
+ "title": "Minimum window containing all of t",
+ "track": "patterns",
+ "group": "SWVAR",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": [
+  "SWVAR"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Count what t needs. `missing` = characters of t not yet covered; the window is valid when missing == 0.",
+  "Once valid, drop surplus characters from the left (those with need < 0), record the window, then give up s[l] to search for the next one.",
+  "Record only strictly shorter windows so the leftmost shortest one wins."
+ ],
+ "complexity": {
+  "time": "O(len(s) + len(t))",
+  "space": "O(alphabet)"
+ },
+ "kind": "function",
+ "entry": "min_window",
+ "params": [
+  "s",
+  "t"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "s": "ADOBECODEBANC",
+    "t": "ABC"
+   },
+   "output": "BANC"
+  },
+  {
+   "input": {
+    "s": "a",
+    "t": "a"
+   },
+   "output": "a"
+  },
+  {
+   "input": {
+    "s": "a",
+    "t": "aa"
+   },
+   "output": ""
+  },
+  {
+   "input": {
+    "s": "abab",
+    "t": "ab"
+   },
+   "output": "ab"
+  }
+ ],
+ "min_size": 0,
+ "max_size": 8000
+}

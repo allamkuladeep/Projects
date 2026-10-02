@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "math-reverse-integer",
+ "title": "Reverse the digits of a 32-bit integer",
+ "track": "patterns",
+ "group": "MATH",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["MATH"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["apple", "amazon", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Peel digits with divmod(x, 10) on |x| and push them onto rev = rev * 10 + d.", "Apply the sign at the end and return 0 if the result leaves [-2^31, 2^31 - 1]."],
+ "complexity": {"time": "O(digits)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "reverse_int",
+ "params": ["x"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"x": 123}, "output": 321},
+  {"input": {"x": -120}, "output": -21},
+  {"input": {"x": 1534236469}, "output": 0},
+  {"input": {"x": 0}, "output": 0}
+ ],
+ "min_size": 1,
+ "max_size": 10
+}

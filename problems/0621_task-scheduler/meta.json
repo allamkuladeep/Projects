@@ -1,0 +1,29 @@
+{
+ "id": 621,
+ "title": "Task Scheduler",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/task-scheduler",
+ "topic": "Heap / Priority Queue",
+ "pattern": "K-way merge / scheduling with heap",
+ "pattern_code": "KWAY",
+ "technique": "Heap of list heads; task scheduler cooldown; k smallest pairs",
+ "companies": {
+  "google": 37.5,
+  "amazon": 62.5,
+  "apple": 62.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "leastInterval",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Formula: let f = max frequency, m = number of tasks with frequency f. Answer = max(len(tasks), (f-1)*(n+1) + m).",
+  "Or simulate with a max-heap + cooldown queue (what interviewers usually want you to explain)."
+ ],
+ "complexity": "O(n) with the formula",
+ "wrapper": ""
+}

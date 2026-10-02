@@ -1,0 +1,28 @@
+{
+ "id": 362,
+ "title": "Design Hit Counter",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/design-hit-counter",
+ "topic": "Stack & Queue",
+ "pattern": "Queue / Stack design",
+ "pattern_code": "DESIGNQ",
+ "technique": "Circular queue, queue via stacks, min stack with aux stack, hit counter",
+ "companies": {
+  "google": 12.5,
+  "meta": 37.5,
+  "apple": 87.5
+ },
+ "tier": 3,
+ "note": "Apple 6-mo 87.5%.",
+ "entry": "HitCounter",
+ "kind": "class",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Deque of timestamps; pop from the left while <= timestamp - 300.",
+  "Scalable version: times[300], hits[300] indexed by t % 300."
+ ],
+ "complexity": "O(1) amortised",
+ "wrapper": ""
+}

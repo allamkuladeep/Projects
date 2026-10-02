@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "id": "string-reverse-words",
+ "title": "Reverse the words of a sentence",
+ "track": "patterns",
+ "group": "STRING",
+ "topic": "Strings",
+ "pattern_ids": ["STRING"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["microsoft", "apple", "amazon", "meta"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Scan from the right: skip spaces, then find where the word starts.", "Each word you find from the right is the next word of the answer; join with single spaces."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "reverse_words",
+ "params": ["s"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "the sky is blue"}, "output": "blue is sky the"},
+  {"input": {"s": "  hello world  "}, "output": "world hello"},
+  {"input": {"s": "a"}, "output": "a"}
+ ],
+ "min_size": 0,
+ "max_size": 1000,
+ "variation": {
+  "title": "Reverse words in place in a character list",
+  "hints": ["Reverse the whole list, then reverse each word back.", "A word ends at a space or at the end of the list; reverse chars[start:end] with two pointers."],
+  "complexity": {"time": "O(n)", "space": "O(1)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "reverse_words_inplace",
+  "params": ["chars"],
+  "output_from": "arg:chars",
+  "compare": "exact",
+  "samples": [
+   {"input": {"chars": ["t", "h", "e", " ", "s", "k", "y"]}, "output": ["s", "k", "y", " ", "t", "h", "e"]},
+   {"input": {"chars": ["a"]}, "output": ["a"]}
+  ],
+  "min_size": 0,
+  "max_size": 1000
+ }
+}

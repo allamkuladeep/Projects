@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "trie-replace-words",
+ "title": "Replace words with their shortest root",
+ "track": "patterns",
+ "group": "TRIE",
+ "topic": "Trees",
+ "pattern_ids": ["TRIE"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["amazon", "microsoft", "google"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Insert every root into a trie with an end marker.", "For each word, walk the trie one letter at a time; stop at the first end marker (shortest root) or at a missing child."],
+ "complexity": {"time": "O(D + S)", "space": "O(D)"},
+ "kind": "function",
+ "entry": "replace_words",
+ "params": ["dictionary", "sentence"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"dictionary": ["cat", "bat", "rat"], "sentence": "the cattle was rattled by the battery"}, "output": "the cat was rat by the bat"},
+  {"input": {"dictionary": ["a", "b", "c"], "sentence": "aadsfasf absbs bbab cadsfafs"}, "output": "a a b c"}
+ ],
+ "min_size": 1,
+ "max_size": 3000
+}

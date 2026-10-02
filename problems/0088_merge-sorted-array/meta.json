@@ -1,0 +1,28 @@
+{
+ "id": 88,
+ "title": "Merge Sorted Array",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/merge-sorted-array",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Two Pointers (opposite ends)",
+ "pattern_code": "TWOPTR",
+ "technique": "Sorted array or palindrome: l/r converge; 3Sum fixes one then two-pointer",
+ "companies": {
+  "google": 62.5,
+  "amazon": 50.0,
+  "meta": 75.0,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "Apple L4 Hyderabad: \"merge two sorted arrays\" (two solutions expected).",
+ "entry": "merge",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Fill from the back: compare the largest remaining of each and write to index m+n-1 downward."
+ ],
+ "complexity": "O(m+n) time, O(1) space",
+ "wrapper": ""
+}

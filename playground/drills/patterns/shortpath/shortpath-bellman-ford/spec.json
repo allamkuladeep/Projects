@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "shortpath-bellman-ford",
+ "title": "Single-source shortest paths with negative edges (Bellman-Ford)",
+ "track": "patterns",
+ "group": "SHORTPATH",
+ "topic": "Graphs",
+ "pattern_ids": ["SHORTPATH"],
+ "covers": ["sp.bellman_ford"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Repeat n - 1 times: relax every edge (u, v, w) with dist[v] = min(dist[v], dist[u] + w).", "Never relax from an unreachable node (dist[u] = infinity).", "Stop early when a whole round changes nothing."],
+ "complexity": {"time": "O(V * E)", "space": "O(V)"},
+ "kind": "function",
+ "entry": "bellman_ford",
+ "params": ["n", "edges", "src"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"n": 4, "edges": [[0, 1, 4], [0, 2, 5], [1, 2, -3], [2, 3, 4]], "src": 0}, "output": [0, 4, 1, 5]},
+  {"input": {"n": 3, "edges": [[1, 2, -1]], "src": 0}, "output": [0, null, null]}
+ ],
+ "min_size": 1,
+ "max_size": 80,
+ "variation": {
+  "title": "Detect a negative cycle",
+  "hints": ["Start every node at distance 0 (a virtual source reaching all nodes).", "After n - 1 rounds, if any edge can still be relaxed, a negative cycle exists."],
+  "complexity": {"time": "O(V * E)", "space": "O(V)"},
+  "covers": ["sp.negative_cycle"],
+  "kind": "function",
+  "entry": "has_negative_cycle",
+  "params": ["n", "edges"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"n": 3, "edges": [[0, 1, 1], [1, 2, -1], [2, 0, -1]]}, "output": true},
+   {"input": {"n": 3, "edges": [[0, 1, 1], [1, 2, -1], [2, 0, 1]]}, "output": false},
+   {"input": {"n": 1, "edges": []}, "output": false}
+  ],
+  "min_size": 1,
+  "max_size": 80
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dpknap-zero-one-knapsack",
+ "title": "0/1 knapsack: best value",
+ "track": "patterns",
+ "group": "DPKNAP",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPKNAP"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "best[c] = best value with total weight <= c using the items seen so far.",
+  "Each item is used at most once, so loop c from capacity down to the item's weight: best[c - w] still holds the old row."
+ ],
+ "complexity": {"time": "O(n * W)", "space": "O(W)"},
+ "kind": "function",
+ "entry": "knapsack",
+ "params": ["weights", "values", "capacity"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"weights": [1, 3, 4, 5], "values": [1, 4, 5, 7], "capacity": 7}, "output": 9},
+  {"input": {"weights": [], "values": [], "capacity": 10}, "output": 0},
+  {"input": {"weights": [5], "values": [10], "capacity": 4}, "output": 0}
+ ],
+ "min_size": 0,
+ "max_size": 100
+}

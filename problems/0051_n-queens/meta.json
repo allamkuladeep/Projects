@@ -1,0 +1,28 @@
+{
+ "id": 51,
+ "title": "N-Queens",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/n-queens",
+ "topic": "Backtracking",
+ "pattern": "Constraint backtracking (board / string)",
+ "pattern_code": "BTCONSTR",
+ "technique": "N-Queens, Sudoku, word search, palindrome partition, generate parentheses",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "solveNQueens",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "unordered",
+ "hints": [
+  "Row by row; track used columns, diagonals (r-c) and anti-diagonals (r+c) in sets."
+ ],
+ "complexity": "O(n!)",
+ "wrapper": ""
+}

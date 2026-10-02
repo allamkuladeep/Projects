@@ -1,0 +1,28 @@
+{
+ "id": 139,
+ "title": "Word Break",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/word-break",
+ "topic": "Dynamic Programming",
+ "pattern": "1-D DP (linear sequence)",
+ "pattern_code": "DP1D",
+ "technique": "dp[i] from dp[i-1], dp[i-2]; climbing stairs, house robber, decode ways, word break",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "wordBreak",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "dp[i] = any(dp[j] and s[j:i] in words); bound j by the max word length."
+ ],
+ "complexity": "O(n * maxLen)",
+ "wrapper": ""
+}

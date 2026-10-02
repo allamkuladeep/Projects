@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "id": "treebuild-pre-in",
+ "title": "Build a tree from preorder and inorder",
+ "track": "patterns",
+ "group": "TREEBUILD",
+ "topic": "Trees",
+ "pattern_ids": ["TREEBUILD"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["amazon", "microsoft", "google", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["preorder[0] is the root; its index in inorder splits the left and right subtrees.", "Map value -> inorder index once, and consume preorder with a moving pointer instead of slicing."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "build_tree",
+ "params": ["preorder", "inorder"],
+ "return_type": "tree",
+ "compare": "exact",
+ "samples": [
+  {"input": {"preorder": [3, 9, 20, 15, 7], "inorder": [9, 3, 15, 20, 7]}, "output": [3, 9, 20, null, null, 15, 7]},
+  {"input": {"preorder": [-1], "inorder": [-1]}, "output": [-1]},
+  {"input": {"preorder": [], "inorder": []}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 3000,
+ "variation": {
+  "title": "Build a tree from inorder and postorder",
+  "hints": ["postorder[-1] is the root.", "Consume postorder from the end, so build the RIGHT subtree before the left."],
+  "complexity": {"time": "O(n)", "space": "O(n)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "build_tree_post",
+  "params": ["inorder", "postorder"],
+  "return_type": "tree",
+  "compare": "exact",
+  "samples": [
+   {"input": {"inorder": [9, 3, 15, 20, 7], "postorder": [9, 15, 7, 20, 3]}, "output": [3, 9, 20, null, null, 15, 7]},
+   {"input": {"inorder": [2, 1], "postorder": [2, 1]}, "output": [1, 2]}
+  ],
+  "min_size": 0,
+  "max_size": 3000
+ }
+}

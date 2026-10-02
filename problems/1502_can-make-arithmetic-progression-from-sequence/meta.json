@@ -1,0 +1,25 @@
+{
+ "id": 1502,
+ "title": "Can Make Arithmetic Progression From Sequence",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence",
+ "topic": "Arrays & Hashing",
+ "pattern": "Sorting & custom comparators",
+ "pattern_code": "SORTCUSTOM",
+ "technique": "Sort by key/comparator; bucket/counting sort; Dutch flag 3-way partition",
+ "companies": {
+  "google": 50.0,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "canMakeArithmeticProgressionFromSequence",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

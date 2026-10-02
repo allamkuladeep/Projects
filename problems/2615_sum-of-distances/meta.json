@@ -1,0 +1,25 @@
+{
+ "id": 2615,
+ "title": "Sum of Distances",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/sum-of-distances",
+ "topic": "Arrays & Hashing",
+ "pattern": "Prefix Sum + HashMap",
+ "pattern_code": "PREFIX",
+ "technique": "Running sum; count subarrays with target via seen-prefix map; mod-k variant",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "sumOfDistances",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

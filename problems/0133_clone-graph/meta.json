@@ -1,0 +1,30 @@
+{
+ "id": 133,
+ "title": "Clone Graph",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/clone-graph",
+ "topic": "Graphs",
+ "pattern": "Grid / Graph DFS & Flood Fill",
+ "pattern_code": "GRAPHDFS",
+ "technique": "Visited set, 4-dir neighbors, count components, island sizes, clone graph",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "meta": 50.0,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "cloneGraph",
+ "kind": "function",
+ "arg_types": {
+  "node": "graph"
+ },
+ "return_type": "graph",
+ "compare": "exact",
+ "hints": [
+  "Hash map original -> clone; BFS/DFS; when visiting, create clones for neighbours before linking."
+ ],
+ "complexity": "O(V+E)",
+ "wrapper": ""
+}

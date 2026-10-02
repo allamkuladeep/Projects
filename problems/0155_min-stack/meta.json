@@ -1,0 +1,28 @@
+{
+ "id": 155,
+ "title": "Min Stack",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/min-stack",
+ "topic": "Stack & Queue",
+ "pattern": "Queue / Stack design",
+ "pattern_code": "DESIGNQ",
+ "technique": "Circular queue, queue via stacks, min stack with aux stack, hit counter",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "MinStack",
+ "kind": "class",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Store (value, current_min) pairs, or keep a second stack of minimums."
+ ],
+ "complexity": "O(1) per operation",
+ "wrapper": ""
+}

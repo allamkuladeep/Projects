@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "scc-make-strongly-connected",
+ "title": "Fewest edges to make a graph strongly connected",
+ "track": "patterns",
+ "group": "SCC",
+ "topic": "Graphs",
+ "pattern_ids": ["SCC"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": ["google", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Condense: collapse each SCC into one node. The result is a DAG.", "Count DAG sources (no incoming edge from another component) and sinks (no outgoing). The answer is max(sources, sinks), or 0 if there is a single SCC."],
+ "complexity": {"time": "O(V + E)", "space": "O(V + E)"},
+ "kind": "function",
+ "entry": "min_edges_to_strongly_connect",
+ "params": ["n", "edges"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"n": 3, "edges": [[0, 1], [1, 2]]}, "output": 1},
+  {"input": {"n": 4, "edges": [[0, 1], [2, 3]]}, "output": 2},
+  {"input": {"n": 3, "edges": [[0, 1], [1, 2], [2, 0]]}, "output": 0}
+ ],
+ "min_size": 1,
+ "max_size": 2000
+}

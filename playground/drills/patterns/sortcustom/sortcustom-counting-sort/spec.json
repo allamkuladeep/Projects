@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "id": "sortcustom-counting-sort",
+ "title": "Counting sort for a small value range",
+ "track": "patterns",
+ "group": "SORTCUSTOM",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": ["SORTCUSTOM"],
+ "covers": ["sort.counting"],
+ "order": 3,
+ "difficulty": "Easy",
+ "companies": ["amazon", "microsoft", "google"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Values lie in [-1000, 1000]: count each value in an array of 2001 slots indexed by v + 1000.", "Walk the slots in order and emit each value count times. No comparisons are needed."],
+ "complexity": {"time": "O(n + K)", "space": "O(K)"},
+ "kind": "function",
+ "entry": "counting_sort",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [3, -1, 2, -1, 0]}, "output": [-1, -1, 0, 2, 3]},
+  {"input": {"nums": []}, "output": []},
+  {"input": {"nums": [1000, -1000]}, "output": [-1000, 1000]}
+ ],
+ "min_size": 0,
+ "max_size": 5000,
+ "variation": {
+  "title": "Sort colors in one pass (Dutch national flag)",
+  "hints": ["Keep lo, i, hi: nums[:lo] are 0s, nums[lo:i] are 1s, nums[hi+1:] are 2s.", "0: swap with nums[lo], advance lo and i. 1: advance i. 2: swap with nums[hi], shrink hi, keep i."],
+  "complexity": {"time": "O(n)", "space": "O(1)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "sort_colors",
+  "params": ["nums"],
+  "output_from": "arg:nums",
+  "compare": "exact",
+  "samples": [
+   {"input": {"nums": [2, 0, 2, 1, 1, 0]}, "output": [0, 0, 1, 1, 2, 2]},
+   {"input": {"nums": [1]}, "output": [1]}
+  ],
+  "min_size": 0,
+  "max_size": 5000
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": 228,
+ "title": "Summary Ranges",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/summary-ranges",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Read/Write pointers (in-place)",
+ "pattern_code": "FASTSLOW",
+ "technique": "In-place overwrite with write index; remove/dedupe/move zeroes/compress",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "summaryRanges",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "id": 974,
+ "title": "Subarray Sums Divisible by K",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/subarray-sums-divisible-by-k",
+ "topic": "Arrays & Hashing",
+ "pattern": "Prefix Sum + HashMap",
+ "pattern_code": "PREFIX",
+ "technique": "Running sum; count subarrays with target via seen-prefix map; mod-k variant",
+ "companies": {
+  "google": 25.0,
+  "amazon": 12.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "subarraySumsDivisibleByK",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

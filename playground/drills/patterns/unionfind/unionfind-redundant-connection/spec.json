@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "unionfind-redundant-connection",
+ "title": "Redundant connection (undirected cycle via DSU)",
+ "track": "patterns",
+ "group": "UNIONFIND",
+ "topic": "Graphs",
+ "pattern_ids": ["UNIONFIND"],
+ "covers": ["cycle.undirected_dsu"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Process edges in order with a union-find. Before union(u, v), check find(u) == find(v).", "The first edge whose endpoints are already connected closes the cycle; with one extra edge it is also the last cycle edge in input order."],
+ "complexity": {"time": "O(n Î±(n))", "space": "O(n)"},
+ "kind": "function",
+ "entry": "find_redundant_connection",
+ "params": ["edges"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"edges": [[1, 2], [1, 3], [2, 3]]}, "output": [2, 3]},
+  {"input": {"edges": [[1, 2], [2, 3], [3, 4], [1, 4], [1, 5]]}, "output": [1, 4]}
+ ],
+ "min_size": 3,
+ "max_size": 2000,
+ "variation": {
+  "title": "Graph valid tree",
+  "hints": ["A tree has exactly n - 1 edges and no cycle.", "Union every edge; any edge inside one component means a cycle."],
+  "complexity": {"time": "O(n Î±(n))", "space": "O(n)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "valid_tree",
+  "params": ["n", "edges"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"n": 5, "edges": [[0, 1], [0, 2], [0, 3], [1, 4]]}, "output": true},
+   {"input": {"n": 5, "edges": [[0, 1], [1, 2], [2, 3], [1, 3], [1, 4]]}, "output": false},
+   {"input": {"n": 1, "edges": []}, "output": true}
+  ],
+  "min_size": 1,
+  "max_size": 2000
+ }
+}

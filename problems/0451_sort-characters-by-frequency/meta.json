@@ -1,0 +1,26 @@
+{
+ "id": 451,
+ "title": "Sort Characters By Frequency",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/sort-characters-by-frequency",
+ "topic": "Heap / Priority Queue",
+ "pattern": "Top-K / Kth element",
+ "pattern_code": "HEAP",
+ "technique": "Min-heap of size k or quickselect; bucket sort for frequencies",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "meta": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "sortCharactersByFrequency",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

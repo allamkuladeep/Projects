@@ -1,0 +1,40 @@
+[
+ {
+  "input": {
+   "s": "abcabcbb"
+  },
+  "output": 3
+ },
+ {
+  "input": {
+   "s": "bbbbb"
+  },
+  "output": 1
+ },
+ {
+  "input": {
+   "s": "pwwkew"
+  },
+  "output": 3
+ },
+ {
+  "input": {
+   "s": ""
+  },
+  "output": 0
+ },
+ {
+  "input": {
+   "s": "abba"
+  },
+  "output": 2,
+  "hidden": true
+ },
+ {
+  "input": {
+   "s": "dvdf"
+  },
+  "output": 3,
+  "hidden": true
+ }
+]

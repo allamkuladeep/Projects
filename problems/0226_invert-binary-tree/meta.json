@@ -1,0 +1,25 @@
+{
+ "id": 226,
+ "title": "Invert Binary Tree",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/invert-binary-tree",
+ "topic": "Trees",
+ "pattern": "Tree DFS (recursive, bottom-up)",
+ "pattern_code": "TREEDFS",
+ "technique": "Return values up the recursion: depth, diameter, balanced, max path sum, subtree props",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "invertBinaryTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

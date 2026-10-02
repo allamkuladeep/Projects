@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "id": "fastslow-compress-chars",
+ "title": "String compression in place",
+ "track": "patterns",
+ "group": "FASTSLOW",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": [
+  "FASTSLOW"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "The read pointer jumps over a whole run of equal characters; the write pointer writes the char and then its count.",
+  "Write the count as separate digit characters (str(count)), and only when the run is longer than 1."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "compress",
+ "params": [
+  "chars"
+ ],
+ "output_from": "arg:chars",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "chars": [
+     "a",
+     "a",
+     "b",
+     "b",
+     "c",
+     "c",
+     "c"
+    ]
+   },
+   "output": [
+    "a",
+    "2",
+    "b",
+    "2",
+    "c",
+    "3"
+   ]
+  },
+  {
+   "input": {
+    "chars": [
+     "a"
+    ]
+   },
+   "output": [
+    "a"
+   ]
+  },
+  {
+   "input": {
+    "chars": [
+     "a",
+     "b",
+     "b",
+     "b",
+     "b",
+     "b",
+     "b",
+     "b",
+     "b",
+     "b",
+     "b",
+     "b",
+     "b"
+    ]
+   },
+   "output": [
+    "a",
+    "b",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "input": {
+    "chars": []
+   },
+   "output": []
+  }
+ ],
+ "min_size": 0,
+ "max_size": 20000
+}

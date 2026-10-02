@@ -1,0 +1,29 @@
+{
+ "id": 11,
+ "title": "Container With Most Water",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/container-with-most-water",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Two Pointers (opposite ends)",
+ "pattern_code": "TWOPTR",
+ "technique": "Sorted array or palindrome: l/r converge; 3Sum fixes one then two-pointer",
+ "companies": {
+  "google": 62.5,
+  "amazon": 75.0,
+  "meta": 62.5,
+  "apple": 37.5,
+  "microsoft": 75.0
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "maxArea",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Two pointers at both ends; always move the shorter one inward (moving the taller one can never help)."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

@@ -1,0 +1,26 @@
+{
+ "id": 485,
+ "title": "Max Consecutive Ones",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/max-consecutive-ones",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (fixed size)",
+ "pattern_code": "SWFIXED",
+ "technique": "Maintain window of k; add right, remove left; freq map compare for anagrams",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "maxConsecutiveOnes",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "graphadv-bridges",
+ "title": "Critical connections (bridges)",
+ "track": "patterns",
+ "group": "GRAPHADV",
+ "topic": "Graphs",
+ "pattern_ids": ["GRAPHADV"],
+ "covers": ["graph.bridges"],
+ "order": 4,
+ "difficulty": "Hard",
+ "companies": ["amazon", "google", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": ["DFS with discovery times disc[u] and low[u] = the smallest disc reachable from u's subtree using one back edge.", "Tree edge u -> v is a bridge exactly when low[v] > disc[u].", "Skip only the edge you came in on (by edge id), not every edge to the parent."],
+ "complexity": {"time": "O(V + E)", "space": "O(V + E)"},
+ "kind": "function",
+ "entry": "critical_connections",
+ "params": ["n", "connections"],
+ "compare": "unordered_deep",
+ "samples": [
+  {"input": {"n": 4, "connections": [[0, 1], [1, 2], [2, 0], [1, 3]]}, "output": [[1, 3]]},
+  {"input": {"n": 2, "connections": [[0, 1]]}, "output": [[0, 1]]},
+  {"input": {"n": 3, "connections": [[0, 1], [1, 2], [2, 0]]}, "output": []}
+ ],
+ "min_size": 1,
+ "max_size": 2000
+}

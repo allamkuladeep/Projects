@@ -1,0 +1,23 @@
+{
+ "id": 1048,
+ "title": "Longest String Chain",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/longest-string-chain",
+ "topic": "Dynamic Programming",
+ "pattern": "LIS / subsequence DP",
+ "pattern_code": "DPLIS",
+ "technique": "O(n^2) dp or patience sorting with binary search; envelopes, chains",
+ "companies": {
+  "google": 12.5
+ },
+ "tier": 4,
+ "note": "Listed in LeetCode Discuss curated Google collection as asked.",
+ "entry": "longestStringChain",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

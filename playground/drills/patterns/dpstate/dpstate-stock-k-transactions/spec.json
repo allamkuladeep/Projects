@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "id": "dpstate-stock-k-transactions",
+ "title": "Stock trading with at most k transactions",
+ "track": "patterns",
+ "group": "DPSTATE",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPSTATE"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "States buy[j] / sell[j]: best balance after the j-th buy / j-th sell, for j = 1..k.",
+  "Per price p, for j from 1 to k: buy[j] = max(buy[j], sell[j-1] - p); sell[j] = max(sell[j], buy[j] + p).",
+  "If k >= n // 2 the limit never binds: take every positive day-to-day rise."
+ ],
+ "complexity": {"time": "O(n * k)", "space": "O(k)"},
+ "kind": "function",
+ "entry": "max_profit_k",
+ "params": ["k", "prices"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"k": 2, "prices": [3, 2, 6, 5, 0, 3]}, "output": 7},
+  {"input": {"k": 2, "prices": [2, 4, 1]}, "output": 2},
+  {"input": {"k": 0, "prices": [1, 5]}, "output": 0}
+ ],
+ "min_size": 0,
+ "max_size": 1000
+}

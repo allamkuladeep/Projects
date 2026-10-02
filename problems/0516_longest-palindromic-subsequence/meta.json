@@ -1,0 +1,25 @@
+{
+ "id": 516,
+ "title": "Longest Palindromic Subsequence",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/longest-palindromic-subsequence",
+ "topic": "Dynamic Programming",
+ "pattern": "Palindrome DP / expand around center",
+ "pattern_code": "DPPALIN",
+ "technique": "Expand from each center or dp[i][j]; count palindromic substrings",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "longestPalindromicSubsequence",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

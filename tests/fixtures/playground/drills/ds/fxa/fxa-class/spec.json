@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "fxa-class",
+ "title": "Key counter",
+ "track": "ds",
+ "group": "FXA",
+ "topic": "Fixture",
+ "pattern_ids": ["HASH"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Easy",
+ "companies": ["amazon"],
+ "levels": ["skeleton", "template"],
+ "hints": ["A dict from key to count; missing keys count as 0."],
+ "complexity": {"time": "O(1) per op", "space": "O(k)"},
+ "kind": "class",
+ "entry": "KeyCounter",
+ "methods": ["add", "get", "discard"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["KeyCounter", "add", "add", "get", "discard", "get", "get"],
+             "args": [[], ["a"], ["a"], ["a"], ["a"], ["a"], ["b"]]},
+   "output": [null, null, null, 2, true, 1, 0]},
+  {"input": {"ops": ["KeyCounter", "discard", "get"], "args": [[], ["x"], ["x"]]},
+   "output": [null, false, 0]}
+ ],
+ "min_size": 0,
+ "max_size": 2000,
+ "timeout_s": 5
+}

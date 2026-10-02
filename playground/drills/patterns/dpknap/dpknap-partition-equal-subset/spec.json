@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dpknap-partition-equal-subset",
+ "title": "Partition into two equal-sum subsets",
+ "track": "patterns",
+ "group": "DPKNAP",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPKNAP"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "The two halves must each sum to total / 2, so an odd total is impossible.",
+  "Subset-sum feasibility: can[s] for s in 0..total/2, updated per number in reverse order."
+ ],
+ "complexity": {"time": "O(n * S)", "space": "O(S)"},
+ "kind": "function",
+ "entry": "can_partition",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [1, 5, 11, 5]}, "output": true},
+  {"input": {"nums": [1, 2, 3, 5]}, "output": false},
+  {"input": {"nums": [2]}, "output": false}
+ ],
+ "min_size": 1,
+ "max_size": 60
+}

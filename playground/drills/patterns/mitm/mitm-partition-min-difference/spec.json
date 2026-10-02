@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "mitm-partition-min-difference",
+ "title": "Split 2n numbers into equal halves with minimum difference",
+ "track": "patterns",
+ "group": "MITM",
+ "topic": "Advanced",
+ "pattern_ids": ["MITM", "BINSEARCH"],
+ "covers": ["mitm.meet_in_middle"],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Split the array into its first n and last n numbers. Enumerate subset sums of each, grouped by subset size.",
+  "Taking k from the left needs n - k from the right: for each left sum a, binary-search the right sums of size n - k for the value closest to total / 2 - a."
+ ],
+ "complexity": {"time": "O(2^n * n)", "space": "O(2^n)"},
+ "kind": "function",
+ "entry": "minimum_difference",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [3, 9, 7, 3]}, "output": 2},
+  {"input": {"nums": [-36, 36]}, "output": 72},
+  {"input": {"nums": [2, -1, 0, 4, -2, -9]}, "output": 0}
+ ],
+ "min_size": 1,
+ "max_size": 13
+}

@@ -1,0 +1,30 @@
+{
+ "id": 238,
+ "title": "Product of Array Except Self",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/product-of-array-except-self",
+ "topic": "Arrays & Hashing",
+ "pattern": "Prefix Sum + HashMap",
+ "pattern_code": "PREFIX",
+ "technique": "Running sum; count subarrays with target via seen-prefix map; mod-k variant",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "apple": 37.5,
+  "microsoft": 62.5
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "productExceptSelf",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "answer[i] = (product of everything left of i) * (product of everything right of i).",
+  "Fill the output with prefix products in one pass, then multiply by a running suffix product in a reverse pass -> O(1) extra space."
+ ],
+ "complexity": "O(n) time, O(1) extra space",
+ "wrapper": ""
+}

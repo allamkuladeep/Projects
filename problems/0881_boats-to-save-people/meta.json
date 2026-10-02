@@ -1,0 +1,25 @@
+{
+ "id": 881,
+ "title": "Boats to Save People",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/boats-to-save-people",
+ "topic": "Arrays & Hashing",
+ "pattern": "Greedy",
+ "pattern_code": "GREEDY",
+ "technique": "Sort + local optimal choice; prove exchange argument; jump reach, gas, cookies, boats",
+ "companies": {
+  "amazon": 37.5,
+  "meta": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "boatsToSavePeople",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,146 @@
+{
+ "schema": 1,
+ "id": "interval-list-intersections",
+ "title": "Intersections of two interval lists",
+ "track": "patterns",
+ "group": "INTERVAL",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "INTERVAL"
+ ],
+ "covers": [],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": [
+  "meta",
+  "google",
+  "amazon"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Two pointers, one per list. The overlap of a and b is [max(starts), min(ends)] when that is non-empty.",
+  "Then advance whichever interval ends first: it cannot meet anything later in the other list."
+ ],
+ "complexity": {
+  "time": "O(m + n)",
+  "space": "O(1) besides the output"
+ },
+ "kind": "function",
+ "entry": "interval_intersection",
+ "params": [
+  "first",
+  "second"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "first": [
+     [
+      0,
+      2
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      13,
+      23
+     ],
+     [
+      24,
+      25
+     ]
+    ],
+    "second": [
+     [
+      1,
+      5
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      15,
+      24
+     ],
+     [
+      25,
+      26
+     ]
+    ]
+   },
+   "output": [
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     8,
+     10
+    ],
+    [
+     15,
+     23
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     25,
+     25
+    ]
+   ]
+  },
+  {
+   "input": {
+    "first": [
+     [
+      1,
+      3
+     ],
+     [
+      5,
+      9
+     ]
+    ],
+    "second": []
+   },
+   "output": []
+  },
+  {
+   "input": {
+    "first": [
+     [
+      1,
+      7
+     ]
+    ],
+    "second": [
+     [
+      3,
+      10
+     ]
+    ]
+   },
+   "output": [
+    [
+     3,
+     7
+    ]
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

@@ -1,0 +1,83 @@
+[
+ {
+  "input": {
+   "ops": [
+    "RandomizedSet",
+    "insert",
+    "remove",
+    "insert",
+    "getRandomCheck",
+    "remove",
+    "insert",
+    "getRandomCheck"
+   ],
+   "args": [
+    [],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    []
+   ]
+  },
+  "output": [
+   null,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true
+  ]
+ },
+ {
+  "input": {
+   "ops": [
+    "RandomizedSet",
+    "insert",
+    "insert",
+    "insert",
+    "remove",
+    "getRandomCheck"
+   ],
+   "args": [
+    [],
+    [
+     5
+    ],
+    [
+     6
+    ],
+    [
+     7
+    ],
+    [
+     6
+    ],
+    []
+   ]
+  },
+  "output": [
+   null,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "hidden": true
+ }
+]

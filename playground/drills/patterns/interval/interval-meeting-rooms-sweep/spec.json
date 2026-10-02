@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "id": "interval-meeting-rooms-sweep",
+ "title": "Meeting rooms: peak overlap by line sweep",
+ "track": "patterns",
+ "group": "INTERVAL",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "INTERVAL"
+ ],
+ "covers": [
+  "sweep.events_active_set"
+ ],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "meta",
+  "microsoft",
+  "amazon"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Turn each meeting [s, e) into two events: (s, +1) and (e, -1).",
+  "Sort the events. At equal times put -1 before +1, because a room freed at time t can be reused at t. Sorting (time, delta) tuples does this for free.",
+  "Sweep while keeping active = number of meetings in progress; the answer is the largest active seen."
+ ],
+ "complexity": {
+  "time": "O(n log n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "min_meeting_rooms",
+ "params": [
+  "intervals"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "intervals": [
+     [
+      0,
+      30
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "intervals": [
+     [
+      7,
+      10
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   "output": 1
+  },
+  {
+   "input": {
+    "intervals": [
+     [
+      1,
+      5
+     ],
+     [
+      5,
+      10
+     ]
+    ]
+   },
+   "output": 1
+  },
+  {
+   "input": {
+    "intervals": []
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

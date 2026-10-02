@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "id": "dptree-house-robber-tree",
+ "title": "House robber on a binary tree",
+ "track": "patterns",
+ "group": "DPTREE",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPTREE", "TREEDFS"],
+ "covers": ["dp.tree"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Return two numbers per subtree: best total if this node is robbed, and best if it is not.",
+  "rob = val + skip(left) + skip(right); skip = max(left pair) + max(right pair). Process children before parents."
+ ],
+ "complexity": {"time": "O(n)", "space": "O(h)"},
+ "kind": "function",
+ "entry": "rob_tree",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [3, 2, 3, null, 3, null, 1]}, "output": 7},
+  {"input": {"root": [3, 4, 5, 1, 3, null, 1]}, "output": 9},
+  {"input": {"root": []}, "output": 0}
+ ],
+ "min_size": 0,
+ "max_size": 2000
+}

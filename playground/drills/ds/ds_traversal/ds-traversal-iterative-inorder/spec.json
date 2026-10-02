@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "id": "ds-traversal-iterative-inorder",
+ "title": "Iterative inorder with an explicit stack",
+ "track": "ds",
+ "group": "DS_TRAVERSAL",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["TREEDFS", "BST"],
+ "covers": ["trav.inorder_iter"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "meta", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Keep a pointer node and a stack. While node is not None, push it and go left.",
+  "When you can't go left any more, pop: that's the next inorder node. Visit it, then move to its right child."
+ ],
+ "complexity": {"time": "O(n)", "space": "O(h)"},
+ "kind": "function",
+ "entry": "inorder_iterative",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [1, null, 2, 3]}, "output": [1, 3, 2]},
+  {"input": {"root": []}, "output": []},
+  {"input": {"root": [4, 2, 6, 1, 3, 5, 7]}, "output": [1, 2, 3, 4, 5, 6, 7]}
+ ],
+ "min_size": 0,
+ "max_size": 1500,
+ "variation": {
+  "title": "Iterative preorder with an explicit stack",
+  "hints": [
+   "Pop a node, visit it, then push its right child before its left child so the left subtree comes off the stack first."
+  ],
+  "complexity": {"time": "O(n)", "space": "O(h)"},
+  "covers": ["trav.preorder_iter"],
+  "kind": "function",
+  "entry": "preorder_iterative",
+  "params": ["root"],
+  "arg_types": {"root": "tree"},
+  "compare": "exact",
+  "samples": [
+   {"input": {"root": [1, null, 2, 3]}, "output": [1, 2, 3]},
+   {"input": {"root": []}, "output": []},
+   {"input": {"root": [4, 2, 6, 1, 3, 5, 7]}, "output": [4, 2, 1, 3, 6, 5, 7]}
+  ],
+  "min_size": 0,
+  "max_size": 1500
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "id": "coordcomp-rect-union-area",
+ "title": "Union area of rectangles (compressed grid)",
+ "track": "patterns",
+ "group": "COORDCOMP",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "COORDCOMP",
+  "RANGEPREFIX"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Compress x and y separately. Cell (i, j) of the compressed grid is the box xs[i]..xs[i+1] by ys[j]..ys[j+1].",
+  "Mark each rectangle with a 2-D difference array: +1 at (a, b), -1 at (c, b) and (a, d), +1 at (c, d).",
+  "A 2-D prefix sum gives the cover count of every cell; add the real area of each cell with count > 0."
+ ],
+ "complexity": {
+  "time": "O(n^2)",
+  "space": "O(n^2)"
+ },
+ "kind": "function",
+ "entry": "union_area",
+ "params": [
+  "rects"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "rects": [
+     [
+      0,
+      0,
+      2,
+      2
+     ],
+     [
+      1,
+      0,
+      2,
+      3
+     ],
+     [
+      1,
+      0,
+      3,
+      1
+     ]
+    ]
+   },
+   "output": 6
+  },
+  {
+   "input": {
+    "rects": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      2,
+      2,
+      3,
+      3
+     ]
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "rects": [
+     [
+      0,
+      0,
+      1000000,
+      1000000
+     ]
+    ]
+   },
+   "output": 1000000000000
+  },
+  {
+   "input": {
+    "rects": []
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 60
+}

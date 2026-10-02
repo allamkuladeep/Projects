@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "id": "swfixed-find-anagrams",
+ "title": "Find all anagram windows",
+ "track": "patterns",
+ "group": "SWFIXED",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": [
+  "SWFIXED"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "The window length is fixed at len(p). Keep a 26-slot count for the window and one for p.",
+  "Each step adds s[i] and removes s[i - len(p)]; a window whose counts equal p's is an anagram."
+ ],
+ "complexity": {
+  "time": "O(26 * n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "find_anagrams",
+ "params": [
+  "s",
+  "p"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "s": "cbaebabacd",
+    "p": "abc"
+   },
+   "output": [
+    0,
+    6
+   ]
+  },
+  {
+   "input": {
+    "s": "abab",
+    "p": "ab"
+   },
+   "output": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "input": {
+    "s": "a",
+    "p": "ab"
+   },
+   "output": []
+  }
+ ],
+ "min_size": 0,
+ "max_size": 10000,
+ "variation": {
+  "title": "Does s contain a permutation of p?",
+  "hints": [
+   "Same fixed window of len(p) with counts; stop as soon as one window matches."
+  ],
+  "complexity": {
+   "time": "O(26 * n)",
+   "space": "O(1)"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "check_inclusion",
+  "params": [
+   "p",
+   "s"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "p": "ab",
+     "s": "eidbaooo"
+    },
+    "output": true
+   },
+   {
+    "input": {
+     "p": "ab",
+     "s": "eidboaoo"
+    },
+    "output": false
+   },
+   {
+    "input": {
+     "p": "abc",
+     "s": "ab"
+    },
+    "output": false
+   }
+  ],
+  "min_size": 0,
+  "max_size": 20000
+ }
+}

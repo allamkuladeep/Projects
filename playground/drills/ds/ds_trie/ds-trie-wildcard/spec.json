@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "id": "ds-trie-wildcard",
+ "title": "Trie wildcard search with '.'",
+ "track": "ds",
+ "group": "DS_TRIE",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["TRIE", "BACKTRACK"],
+ "covers": ["trie.wildcard"],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["meta", "google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Search with DFS over (node, index). A letter follows exactly one child; '.' tries every child.",
+  "At the end of the pattern the match succeeds only if node.end is True.",
+  "Return as soon as any branch succeeds."
+ ],
+ "complexity": {"time": "O(L) per add, O(26^d * L) worst case per search with d dots", "space": "O(total characters added)"},
+ "kind": "class",
+ "entry": "WordDictionary",
+ "methods": ["add_word", "search"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["WordDictionary", "add_word", "add_word", "add_word", "search", "search", "search", "search"],
+             "args": [[], ["bad"], ["dad"], ["mad"], ["pad"], ["bad"], [".ad"], ["b.."]]},
+   "output": [null, null, null, null, false, true, true, true]},
+  {"input": {"ops": ["WordDictionary", "search", "add_word", "search", "search", "search"],
+             "args": [[], ["."], ["ab"], ["."], [".."], ["..."]]},
+   "output": [null, false, null, false, true, false]}
+ ],
+ "min_size": 1,
+ "max_size": 700
+}

@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "id": "treebuild-serialize",
+ "title": "Serialize a tree with null markers",
+ "track": "patterns",
+ "group": "TREEBUILD",
+ "topic": "Trees",
+ "pattern_ids": ["TREEBUILD"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "meta", "amazon", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Preorder: write the node, then its left subtree, then its right subtree; write '#' for every missing child.", "An explicit stack (push right before left) avoids deep recursion."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "serialize",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [1, 2, 3, null, null, 4, 5]}, "output": "1,2,#,#,3,4,#,#,5,#,#"},
+  {"input": {"root": []}, "output": "#"},
+  {"input": {"root": [5]}, "output": "5,#,#"}
+ ],
+ "min_size": 0,
+ "max_size": 3000,
+ "variation": {
+  "title": "Deserialize a tree from null markers",
+  "hints": ["Read tokens with an iterator; '#' returns None.", "build(): take the next token, then build the left subtree, then the right."],
+  "complexity": {"time": "O(n)", "space": "O(n)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "deserialize",
+  "params": ["data"],
+  "return_type": "tree",
+  "compare": "exact",
+  "samples": [
+   {"input": {"data": "1,2,#,#,3,4,#,#,5,#,#"}, "output": [1, 2, 3, null, null, 4, 5]},
+   {"input": {"data": "#"}, "output": []}
+  ],
+  "min_size": 0,
+  "max_size": 3000
+ }
+}

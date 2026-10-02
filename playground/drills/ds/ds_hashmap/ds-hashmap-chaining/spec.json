@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "id": "ds-hashmap-chaining",
+ "title": "Hash map with separate chaining",
+ "track": "ds",
+ "group": "DS_HASHMAP",
+ "topic": "Hashing",
+ "pattern_ids": ["HASH", "DESIGN"],
+ "covers": ["hashmap.chaining", "hashmap.put", "hashmap.get", "hashmap.remove"],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": ["amazon", "google", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Keep a list of `capacity` buckets; each bucket is a list of [key, value] pairs.",
+  "The bucket for a key is key % capacity (Python's % is never negative for a positive capacity).",
+  "put scans its bucket: overwrite when the key is found, append otherwise. remove deletes the pair from its bucket."
+ ],
+ "complexity": {"time": "O(1 + n/capacity) per op", "space": "O(n + capacity)"},
+ "kind": "class",
+ "entry": "ChainingHashMap",
+ "methods": ["put", "get", "remove", "size", "bucket_lengths"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["ChainingHashMap", "put", "put", "put", "get", "get", "bucket_lengths", "remove", "remove", "size", "put", "get"],
+             "args": [[4], [1, 10], [5, 50], [2, 20], [5], [9], [], [1], [1], [], [5, 55], [5]]},
+   "output": [null, null, null, null, 50, -1, [0, 2, 1, 0], true, false, 2, null, 55],
+   "note": "1 and 5 share bucket 1 (1 % 4 == 5 % 4)."},
+  {"input": {"ops": ["ChainingHashMap", "put", "put", "get", "bucket_lengths", "size"],
+             "args": [[3], [-1, 7], [2, 8], [-1], [], []]},
+   "output": [null, null, null, 7, [0, 0, 2], 2],
+   "note": "-1 % 3 == 2, so -1 and 2 chain together in bucket 2."}
+ ],
+ "min_size": 0,
+ "max_size": 1500,
+ "variation": {
+  "title": "Hash set with separate chaining",
+  "hints": ["Same bucket array as the map, but each bucket stores bare keys."],
+  "complexity": {"time": "O(1 + n/capacity) per op", "space": "O(n + capacity)"},
+  "covers": ["hashmap.chaining"],
+  "kind": "class",
+  "entry": "ChainingHashSet",
+  "methods": ["add", "remove", "contains", "size"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"ops": ["ChainingHashSet", "add", "add", "add", "contains", "contains", "remove", "contains", "size"],
+              "args": [[2], [1], [3], [1], [3], [2], [1], [1], []]},
+    "output": [null, null, null, null, true, false, true, false, 1]},
+   {"input": {"ops": ["ChainingHashSet", "remove", "size", "add", "contains"],
+              "args": [[1], [4], [], [-4], [-4]]},
+    "output": [null, false, 0, null, true]}
+  ],
+  "min_size": 0,
+  "max_size": 1500
+ }
+}

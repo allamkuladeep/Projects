@@ -1,0 +1,25 @@
+{
+ "id": 921,
+ "title": "Minimum Add to Make Parentheses Valid",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid",
+ "topic": "Stack & Queue",
+ "pattern": "Stack (matching / simulation)",
+ "pattern_code": "STACK",
+ "technique": "Push open, pop on match; simulate collisions, undo, path segments, decode",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "meta": 50.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "minimumAddToMakeParenthesesValid",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

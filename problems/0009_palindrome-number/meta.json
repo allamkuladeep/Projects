@@ -1,0 +1,26 @@
+{
+ "id": 9,
+ "title": "Palindrome Number",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/palindrome-number",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Math / Number handling",
+ "pattern_code": "MATH",
+ "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division",
+ "companies": {
+  "google": 62.5,
+  "amazon": 62.5,
+  "meta": 50.0,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "palindromeNumber",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

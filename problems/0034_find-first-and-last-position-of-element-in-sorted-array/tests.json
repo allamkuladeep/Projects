@@ -1,0 +1,74 @@
+[
+ {
+  "input": {
+   "nums": [
+    5,
+    7,
+    7,
+    8,
+    8,
+    10
+   ],
+   "target": 8
+  },
+  "output": [
+   3,
+   4
+  ]
+ },
+ {
+  "input": {
+   "nums": [
+    5,
+    7,
+    7,
+    8,
+    8,
+    10
+   ],
+   "target": 6
+  },
+  "output": [
+   -1,
+   -1
+  ]
+ },
+ {
+  "input": {
+   "nums": [],
+   "target": 0
+  },
+  "output": [
+   -1,
+   -1
+  ]
+ },
+ {
+  "input": {
+   "nums": [
+    2,
+    2,
+    2
+   ],
+   "target": 2
+  },
+  "output": [
+   0,
+   2
+  ],
+  "hidden": true
+ },
+ {
+  "input": {
+   "nums": [
+    1
+   ],
+   "target": 1
+  },
+  "output": [
+   0,
+   0
+  ],
+  "hidden": true
+ }
+]

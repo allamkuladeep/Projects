@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "treebfs-zigzag",
+ "title": "Zigzag level order",
+ "track": "patterns",
+ "group": "TREEBFS",
+ "topic": "Trees",
+ "pattern_ids": ["TREEBFS"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["microsoft", "amazon", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Collect each level normally, then reverse it on every other level (or appendleft into a deque).", "Flip a boolean after each level."],
+ "complexity": {"time": "O(n)", "space": "O(w)"},
+ "kind": "function",
+ "entry": "zigzag_level_order",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [3, 9, 20, null, null, 15, 7]}, "output": [[3], [20, 9], [15, 7]]},
+  {"input": {"root": [1]}, "output": [[1]]},
+  {"input": {"root": []}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

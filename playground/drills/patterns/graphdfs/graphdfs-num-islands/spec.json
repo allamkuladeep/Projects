@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "id": "graphdfs-num-islands",
+ "title": "Number of islands",
+ "track": "patterns",
+ "group": "GRAPHDFS",
+ "topic": "Graphs",
+ "pattern_ids": ["GRAPHDFS"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["amazon", "google", "meta", "microsoft", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Scan every cell; each unvisited '1' starts a new island.", "Flood the whole island from that cell (stack or recursion), marking cells visited so they are not counted again."],
+ "complexity": {"time": "O(R * C)", "space": "O(R * C)"},
+ "kind": "function",
+ "entry": "num_islands",
+ "params": ["grid"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"grid": [["1", "1", "1", "1", "0"], ["1", "1", "0", "1", "0"], ["1", "1", "0", "0", "0"], ["0", "0", "0", "0", "0"]]}, "output": 1},
+  {"input": {"grid": [["1", "1", "0", "0", "0"], ["1", "1", "0", "0", "0"], ["0", "0", "1", "0", "0"], ["0", "0", "0", "1", "1"]]}, "output": 3}
+ ],
+ "min_size": 1,
+ "max_size": 60,
+ "variation": {
+  "title": "Max area of island",
+  "hints": ["Same scan + flood; count the cells of each flood and keep the maximum."],
+  "complexity": {"time": "O(R * C)", "space": "O(R * C)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "max_area_of_island",
+  "params": ["grid"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"grid": [[0, 0, 1, 0], [1, 1, 1, 0], [0, 1, 0, 0]]}, "output": 5},
+   {"input": {"grid": [[0, 0, 0]]}, "output": 0}
+  ],
+  "min_size": 1,
+  "max_size": 60
+ }
+}

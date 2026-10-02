@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "id": "sim-robot-walk",
+ "title": "Walking robot with obstacles",
+ "track": "patterns",
+ "group": "SIM",
+ "topic": "Design & Simulation",
+ "pattern_ids": ["SIM"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["amazon", "google", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Directions as a list [N, E, S, W] = [(0,1), (1,0), (0,-1), (-1,0)]; right turn is d = (d + 1) % 4, left is (d + 3) % 4.", "Store obstacles in a set of tuples; move one unit at a time and stop the command at an obstacle.", "Track the maximum x*x + y*y after every move command, not just at the end."],
+ "complexity": {"time": "O(total steps + obstacles)", "space": "O(obstacles)"},
+ "kind": "function",
+ "entry": "robot_sim",
+ "params": ["commands", "obstacles"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"commands": [4, -1, 3], "obstacles": []}, "output": 25},
+  {"input": {"commands": [4, -1, 4, -2, 4], "obstacles": [[2, 4]]}, "output": 65},
+  {"input": {"commands": [6, -1, -1, 6], "obstacles": []}, "output": 36}
+ ],
+ "min_size": 0,
+ "max_size": 1000,
+ "variation": {
+  "title": "Is the robot bounded in a circle?",
+  "hints": ["Simulate the instruction string once.", "The robot is bounded iff after one pass it is back at the origin or no longer facing north (four passes bring it back)."],
+  "complexity": {"time": "O(n)", "space": "O(1)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "is_robot_bounded",
+  "params": ["instructions"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"instructions": "GGLLGG"}, "output": true},
+   {"input": {"instructions": "GG"}, "output": false},
+   {"input": {"instructions": "GL"}, "output": true}
+  ],
+  "min_size": 1,
+  "max_size": 2000
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": 4,
+ "title": "Median of Two Sorted Arrays",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/median-of-two-sorted-arrays",
+ "topic": "Binary Search",
+ "pattern": "Binary Search in 2D / partition",
+ "pattern_code": "BS2D",
+ "technique": "Treat matrix as flat array or staircase walk; median of two arrays partition",
+ "companies": {
+  "google": 75.0,
+  "amazon": 75.0,
+  "meta": 75.0,
+  "apple": 37.5,
+  "microsoft": 62.5
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "findMedianSortedArrays",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "float",
+ "hints": [
+  "Binary-search the partition point in the shorter array so that left halves have (m+n+1)//2 elements and maxLeft <= minRight on both sides."
+ ],
+ "complexity": "O(log min(m,n))",
+ "wrapper": ""
+}

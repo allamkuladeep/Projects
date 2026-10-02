@@ -1,0 +1,24 @@
+{
+ "id": 968,
+ "title": "Binary Tree Cameras",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/binary-tree-cameras",
+ "topic": "Trees",
+ "pattern": "Tree DFS (recursive, bottom-up)",
+ "pattern_code": "TREEDFS",
+ "technique": "Return values up the recursion: depth, diameter, balanced, max path sum, subtree props",
+ "companies": {
+  "amazon": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "binaryTreeCameras",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

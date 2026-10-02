@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "id": "ds-graph-edges-to-adj",
+ "title": "Edge list to adjacency list",
+ "track": "ds",
+ "group": "DS_GRAPH",
+ "topic": "Graphs & Sets",
+ "pattern_ids": ["GRAPHDFS", "GRAPHBFS"],
+ "covers": ["graph.edges_to_adj", "graph.adj_list"],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Allocate n empty lists first so isolated vertices still get an entry.",
+  "Undirected: append v to adj[u] AND u to adj[v]. Directed: only u -> v.",
+  "Sort every neighbour list at the end so the output is canonical."
+ ],
+ "complexity": {"time": "O(n + m log m)", "space": "O(n + m)"},
+ "kind": "function",
+ "entry": "edges_to_adj",
+ "params": ["n", "edges", "directed"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"n": 4, "edges": [[0, 2], [2, 1], [0, 1]], "directed": false}, "output": [[1, 2], [0, 2], [0, 1], []],
+   "note": "Vertex 3 is isolated but still has an (empty) list."},
+  {"input": {"n": 3, "edges": [[2, 0], [0, 1], [2, 1]], "directed": true}, "output": [[1], [], [0, 1]]},
+  {"input": {"n": 0, "edges": [], "directed": true}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 3000,
+ "variation": {
+  "title": "Adjacency list back to an edge list",
+  "hints": ["In an undirected adjacency list each edge appears twice; keep only the copy with u < v."],
+  "complexity": {"time": "O(n + m log m)", "space": "O(m)"},
+  "covers": ["graph.adj_to_edges", "graph.adj_list"],
+  "kind": "function",
+  "entry": "adj_to_edges",
+  "params": ["adj"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"adj": [[1, 2], [0, 2], [0, 1], []]}, "output": [[0, 1], [0, 2], [1, 2]]},
+   {"input": {"adj": [[3], [], [], [0]]}, "output": [[0, 3]]},
+   {"input": {"adj": []}, "output": []}
+  ],
+  "min_size": 0,
+  "max_size": 3000
+ }
+}

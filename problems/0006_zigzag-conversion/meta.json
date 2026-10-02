@@ -1,0 +1,26 @@
+{
+ "id": 6,
+ "title": "Zigzag Conversion",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/zigzag-conversion",
+ "topic": "Strings",
+ "pattern": "String processing & simulation",
+ "pattern_code": "STRING",
+ "technique": "Two-pass build, reverse words, zigzag, justification, abbreviation",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "zigzagConversion",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "iter-peeking-iterator",
+ "title": "Peeking iterator (one-element lookahead)",
+ "track": "patterns",
+ "group": "ITER",
+ "topic": "Design & Simulation",
+ "pattern_ids": ["ITER"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "apple", "amazon"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Wrap iter(nums) and always keep the next value cached, plus a flag saying whether the cache is valid.", "peek returns the cache; next returns it and refills the cache from the underlying iterator."],
+ "complexity": {"time": "O(1) per op", "space": "O(1)"},
+ "kind": "class",
+ "entry": "PeekingIterator",
+ "methods": ["next", "peek", "has_next"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["PeekingIterator", "next", "peek", "next", "next", "has_next"], "args": [[[1, 2, 3]], [], [], [], [], []]}, "output": [null, 1, 2, 2, 3, false]},
+  {"input": {"ops": ["PeekingIterator", "has_next", "peek", "next"], "args": [[[]], [], [], []]}, "output": [null, false, null, null]}
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

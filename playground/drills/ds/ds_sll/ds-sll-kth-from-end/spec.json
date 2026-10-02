@@ -1,0 +1,151 @@
+{
+ "schema": 1,
+ "id": "ds-sll-kth-from-end",
+ "title": "k-th node from the end",
+ "track": "ds",
+ "group": "DS_SLL",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "LLBASIC",
+  "LLCYCLE"
+ ],
+ "covers": [
+  "sll.kth_from_end"
+ ],
+ "order": 5,
+ "difficulty": "Easy",
+ "companies": [
+  "amazon",
+  "meta",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Move a lead pointer k nodes ahead of a trail pointer that starts at head.",
+  "Then move both one step at a time; when lead falls off the end (None), trail is k nodes from the end."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "kth_from_end",
+ "params": [
+  "head",
+  "k"
+ ],
+ "arg_types": {
+  "head": "list"
+ },
+ "return_type": "node_index",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "k": 2
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "head": [
+     7
+    ],
+    "k": 1
+   },
+   "output": 0
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3
+    ],
+    "k": 1
+   },
+   "output": 2
+  }
+ ],
+ "min_size": 1,
+ "max_size": 5000,
+ "variation": {
+  "title": "Remove the k-th node from the end",
+  "hints": [
+   "Start both pointers at a dummy node in front of head so removing the head needs no special case.",
+   "Move lead k + 1 steps ahead; when lead is None, trail.next is the node to remove."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "covers": [
+   "sll.kth_from_end"
+  ],
+  "kind": "function",
+  "entry": "remove_kth_from_end",
+  "params": [
+   "head",
+   "k"
+  ],
+  "arg_types": {
+   "head": "list"
+  },
+  "return_type": "list",
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "head": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "k": 2
+    },
+    "output": [
+     1,
+     2,
+     3,
+     5
+    ]
+   },
+   {
+    "input": {
+     "head": [
+      1
+     ],
+     "k": 1
+    },
+    "output": []
+   },
+   {
+    "input": {
+     "head": [
+      1,
+      2
+     ],
+     "k": 2
+    },
+    "output": [
+     2
+    ]
+   }
+  ],
+  "min_size": 1,
+  "max_size": 5000
+ }
+}

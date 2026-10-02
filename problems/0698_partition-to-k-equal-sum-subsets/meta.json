@@ -1,0 +1,25 @@
+{
+ "id": 698,
+ "title": "Partition to K Equal Sum Subsets",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/partition-to-k-equal-sum-subsets",
+ "topic": "Dynamic Programming",
+ "pattern": "Bitmask / memoized state DP",
+ "pattern_code": "DPBITMASK",
+ "technique": "Memo on (index, mask) or (index, remaining); partition to k subsets, target sum",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "partitionToKEqualSumSubsets",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

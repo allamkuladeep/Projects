@@ -1,0 +1,227 @@
+{
+ "schema": 1,
+ "id": "designq-hit-counter",
+ "title": "Hit counter over the last 300 seconds",
+ "track": "patterns",
+ "group": "DESIGNQ",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "DESIGNQ"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "apple",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Timestamps never go backwards, so old hits always sit at the front: a queue fits.",
+  "Store [timestamp, count] buckets so a burst at one second takes one entry. Keep a running total.",
+  "Before answering, pop buckets with timestamp <= t - 300 and subtract their counts."
+ ],
+ "complexity": {
+  "time": "O(1) amortised per op",
+  "space": "O(distinct timestamps in the window)"
+ },
+ "kind": "class",
+ "entry": "HitCounter",
+ "methods": [
+  "hit",
+  "get_hits"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "HitCounter",
+     "hit",
+     "hit",
+     "hit",
+     "get_hits",
+     "hit",
+     "get_hits",
+     "get_hits"
+    ],
+    "args": [
+     [],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [
+      300
+     ],
+     [
+      300
+     ],
+     [
+      301
+     ]
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    3,
+    null,
+    4,
+    3
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "HitCounter",
+     "get_hits",
+     "hit",
+     "hit",
+     "get_hits",
+     "get_hits"
+    ],
+    "args": [
+     [],
+     [
+      5
+     ],
+     [
+      10
+     ],
+     [
+      10
+     ],
+     [
+      10
+     ],
+     [
+      310
+     ]
+    ]
+   },
+   "output": [
+    null,
+    0,
+    null,
+    null,
+    2,
+    0
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 1000,
+ "variation": {
+  "title": "Logger rate limiter",
+  "hints": [
+   "Map each message to the last timestamp it was printed.",
+   "To keep memory bounded, also keep a queue of (timestamp, message) prints and drop entries older than t - 10 from both the queue and the map."
+  ],
+  "complexity": {
+   "time": "O(1) amortised per op",
+   "space": "O(messages printed in the last 10 s)"
+  },
+  "kind": "class",
+  "entry": "Logger",
+  "methods": [
+   "should_print"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "ops": [
+      "Logger",
+      "should_print",
+      "should_print",
+      "should_print",
+      "should_print",
+      "should_print",
+      "should_print"
+     ],
+     "args": [
+      [],
+      [
+       1,
+       "foo"
+      ],
+      [
+       2,
+       "bar"
+      ],
+      [
+       3,
+       "foo"
+      ],
+      [
+       8,
+       "bar"
+      ],
+      [
+       10,
+       "foo"
+      ],
+      [
+       11,
+       "foo"
+      ]
+     ]
+    },
+    "output": [
+     null,
+     true,
+     true,
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "input": {
+     "ops": [
+      "Logger",
+      "should_print",
+      "should_print"
+     ],
+     "args": [
+      [],
+      [
+       0,
+       "a"
+      ],
+      [
+       0,
+       "a"
+      ]
+     ]
+    },
+    "output": [
+     null,
+     true,
+     false
+    ]
+   }
+  ],
+  "min_size": 1,
+  "max_size": 1000,
+  "covers": []
+ }
+}

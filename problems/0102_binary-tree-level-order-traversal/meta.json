@@ -1,0 +1,30 @@
+{
+ "id": 102,
+ "title": "Binary Tree Level Order Traversal",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/binary-tree-level-order-traversal",
+ "topic": "Trees",
+ "pattern": "Tree BFS / level order",
+ "pattern_code": "TREEBFS",
+ "technique": "Queue by level: right side view, zigzag, level max/sum, vertical order with columns",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "meta": 25.0,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "Meta 2026: asked \"minimum element in each level\" variant.",
+ "entry": "levelOrder",
+ "kind": "function",
+ "arg_types": {
+  "root": "tree"
+ },
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "BFS with a queue; process len(queue) nodes per level."
+ ],
+ "complexity": "O(n)",
+ "wrapper": ""
+}

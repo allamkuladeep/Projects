@@ -1,0 +1,25 @@
+{
+ "id": 1200,
+ "title": "Minimum Absolute Difference",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/minimum-absolute-difference",
+ "topic": "Arrays & Hashing",
+ "pattern": "Sorting & custom comparators",
+ "pattern_code": "SORTCUSTOM",
+ "technique": "Sort by key/comparator; bucket/counting sort; Dutch flag 3-way partition",
+ "companies": {
+  "google": 25.0,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "minimumAbsoluteDifference",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "ds-graph-vertex-ops",
+ "title": "Undirected adjacency-list graph with vertex removal",
+ "track": "ds",
+ "group": "DS_GRAPH",
+ "topic": "Graphs & Sets",
+ "pattern_ids": ["GRAPHDFS", "GRAPHBFS"],
+ "covers": ["graph.adj_list", "graph.add_remove_vertex", "graph.add_remove_edge", "graph.degree"],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "meta", "amazon"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Map each vertex label to the set of its neighbours.",
+  "Removing a vertex must also delete it from every neighbour's set, and subtract its degree from the edge count.",
+  "Validate first (both endpoints exist, u != v, edge absent/present), then mutate."
+ ],
+ "complexity": {"time": "O(1) edge ops, O(deg) vertex removal", "space": "O(V + E)"},
+ "kind": "class",
+ "entry": "Graph",
+ "methods": ["add_vertex", "remove_vertex", "add_edge", "remove_edge", "neighbors", "degree", "vertex_count", "edge_count"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["Graph", "add_vertex", "add_vertex", "add_vertex", "add_vertex", "add_edge", "add_edge", "add_edge", "add_edge", "degree", "neighbors", "edge_count", "remove_vertex", "neighbors", "degree", "edge_count", "vertex_count"],
+             "args": [[], [10], [20], [30], [10], [10, 20], [20, 30], [10, 30], [30, 10], [30], [30], [], [20], [10], [20], [], []]},
+   "output": [null, true, true, true, false, true, true, true, false, 2, [10, 20], 3, true, [30], -1, 1, 2],
+   "note": "Removing 20 also deletes edges 10-20 and 20-30."},
+  {"input": {"ops": ["Graph", "add_edge", "add_vertex", "add_edge", "neighbors", "remove_edge", "remove_vertex", "edge_count"],
+             "args": [[], [1, 2], [1], [1, 1], [2], [1, 2], [2], []]},
+   "output": [null, false, true, false, null, false, false, 0],
+   "note": "Edges need two existing, distinct endpoints; neighbors of a missing vertex is null."}
+ ],
+ "min_size": 0,
+ "max_size": 1500
+}

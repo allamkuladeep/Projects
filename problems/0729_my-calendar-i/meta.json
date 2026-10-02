@@ -1,0 +1,23 @@
+{
+ "id": 729,
+ "title": "My Calendar I",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/my-calendar-i",
+ "topic": "Arrays & Hashing",
+ "pattern": "Intervals / Sweep Line",
+ "pattern_code": "INTERVAL",
+ "technique": "Sort by start; merge/insert; min-heap of ends or +1/-1 diff-array for max overlap",
+ "companies": {
+  "microsoft": 25.0
+ },
+ "tier": 4,
+ "note": "Listed in LeetCode Discuss curated Google collection as asked.",
+ "entry": "myCalendarI",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

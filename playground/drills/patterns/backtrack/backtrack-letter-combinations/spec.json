@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "id": "backtrack-letter-combinations",
+ "title": "Letter combinations of a phone number",
+ "track": "patterns",
+ "group": "BACKTRACK",
+ "topic": "Backtracking",
+ "pattern_ids": [
+  "BACKTRACK"
+ ],
+ "covers": [],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "google",
+  "meta",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Depth i chooses one letter for digits[i]; when the path has len(digits) letters, record it.",
+  "Treat empty input as a special case: it has no combinations, not one empty combination."
+ ],
+ "complexity": {
+  "time": "O(n * 4^n)",
+  "space": "O(n) besides the output"
+ },
+ "kind": "function",
+ "entry": "letter_combinations",
+ "params": [
+  "digits"
+ ],
+ "compare": "unordered",
+ "samples": [
+  {
+   "input": {
+    "digits": "23"
+   },
+   "output": [
+    "ad",
+    "ae",
+    "af",
+    "bd",
+    "be",
+    "bf",
+    "cd",
+    "ce",
+    "cf"
+   ]
+  },
+  {
+   "input": {
+    "digits": ""
+   },
+   "output": []
+  },
+  {
+   "input": {
+    "digits": "2"
+   },
+   "output": [
+    "a",
+    "b",
+    "c"
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 6
+}

@@ -1,0 +1,121 @@
+{
+ "schema": 1,
+ "id": "greedy-jump-game-min-jumps",
+ "title": "Jump game: fewest jumps to the end",
+ "track": "patterns",
+ "group": "GREEDY",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "GREEDY"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "google",
+  "meta",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Think in BFS levels: all indices reachable with j jumps form one contiguous window [start, end].",
+  "Scan left to right keeping far = the furthest index reachable from anything seen so far. When i reaches end, you must jump: jumps += 1, end = far.",
+  "If i reaches end and far has not moved past i, the last index is unreachable."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "min_jumps",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     2,
+     3,
+     1,
+     1,
+     4
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "nums": [
+     3,
+     2,
+     1,
+     0,
+     4
+    ]
+   },
+   "output": -1
+  },
+  {
+   "input": {
+    "nums": [
+     0
+    ]
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 1,
+ "max_size": 20000,
+ "variation": {
+  "title": "Jump game: can you reach the end?",
+  "hints": [
+   "Keep only far = max(far, i + nums[i]); if you ever stand on an index i > far, you are stuck."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "can_jump",
+  "params": [
+   "nums"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "nums": [
+      2,
+      3,
+      1,
+      1,
+      4
+     ]
+    },
+    "output": true
+   },
+   {
+    "input": {
+     "nums": [
+      3,
+      2,
+      1,
+      0,
+      4
+     ]
+    },
+    "output": false
+   }
+  ],
+  "min_size": 1,
+  "max_size": 20000
+ }
+}

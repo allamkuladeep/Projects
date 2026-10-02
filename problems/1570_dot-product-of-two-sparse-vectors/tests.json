@@ -1,0 +1,109 @@
+[
+ {
+  "input": {
+   "ops": [
+    "SparseVector",
+    "dotProduct"
+   ],
+   "args": [
+    [
+     [
+      1,
+      0,
+      0,
+      2,
+      3
+     ]
+    ],
+    [
+     {
+      "__sparse__": [
+       0,
+       3,
+       0,
+       4,
+       0
+      ]
+     }
+    ]
+   ]
+  },
+  "output": [
+   null,
+   8
+  ]
+ },
+ {
+  "input": {
+   "ops": [
+    "SparseVector",
+    "dotProduct"
+   ],
+   "args": [
+    [
+     [
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     {
+      "__sparse__": [
+       0,
+       0,
+       0,
+       0,
+       2
+      ]
+     }
+    ]
+   ]
+  },
+  "output": [
+   null,
+   0
+  ]
+ },
+ {
+  "input": {
+   "ops": [
+    "SparseVector",
+    "dotProduct"
+   ],
+   "args": [
+    [
+     [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0
+     ]
+    ],
+    [
+     {
+      "__sparse__": [
+       1,
+       0,
+       0,
+       0,
+       3,
+       0,
+       4
+      ]
+     }
+    ]
+   ]
+  },
+  "output": [
+   null,
+   6
+  ],
+  "hidden": true
+ }
+]

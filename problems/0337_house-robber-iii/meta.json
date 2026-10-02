@@ -1,0 +1,24 @@
+{
+ "id": 337,
+ "title": "House Robber III",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/house-robber-iii",
+ "topic": "Trees",
+ "pattern": "Tree DFS (recursive, bottom-up)",
+ "pattern_code": "TREEDFS",
+ "technique": "Return values up the recursion: depth, diameter, balanced, max path sum, subtree props",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "houseRobberIii",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

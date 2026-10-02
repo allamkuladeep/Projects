@@ -1,0 +1,29 @@
+{
+ "id": 17,
+ "title": "Letter Combinations of a Phone Number",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number",
+ "topic": "Backtracking",
+ "pattern": "Subsets / Permutations / Combinations",
+ "pattern_code": "BACKTRACK",
+ "technique": "Choose-explore-unchoose; sort + skip duplicates; start index to avoid reuse",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 62.5,
+  "apple": 37.5,
+  "microsoft": 62.5
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "letterCombinations",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "unordered",
+ "hints": [
+  "Backtrack digit by digit; or iterative cartesian product."
+ ],
+ "complexity": "O(4^n * n)",
+ "wrapper": ""
+}

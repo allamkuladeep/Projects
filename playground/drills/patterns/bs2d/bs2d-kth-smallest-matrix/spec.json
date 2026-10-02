@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "id": "bs2d-kth-smallest-matrix",
+ "title": "K-th smallest in a sorted matrix",
+ "track": "patterns",
+ "group": "BS2D",
+ "topic": "Binary Search",
+ "pattern_ids": [
+  "BS2D",
+  "BSANSWER"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Binary search the VALUE x between matrix[0][0] and matrix[-1][-1]: find the smallest x with at least k cells <= x.",
+  "Count cells <= x with a staircase walk from the bottom-left corner: in O(n) per count."
+ ],
+ "complexity": {
+  "time": "O(n log R)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "kth_smallest",
+ "params": [
+  "matrix",
+  "k"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      5,
+      9
+     ],
+     [
+      10,
+      11,
+      13
+     ],
+     [
+      12,
+      13,
+      15
+     ]
+    ],
+    "k": 8
+   },
+   "output": 13
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      -5
+     ]
+    ],
+    "k": 1
+   },
+   "output": -5
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "k": 2
+   },
+   "output": 1
+  }
+ ],
+ "min_size": 1,
+ "max_size": 10000
+}

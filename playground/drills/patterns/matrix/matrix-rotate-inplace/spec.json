@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "id": "matrix-rotate-inplace",
+ "title": "Rotate a square matrix 90° in place",
+ "track": "patterns",
+ "group": "MATRIX",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "MATRIX"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "meta",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "A clockwise rotation equals a transpose followed by reversing every row.",
+  "Transpose only the upper triangle (j > i); swapping every pair twice would undo the work."
+ ],
+ "complexity": {
+  "time": "O(n^2)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "rotate",
+ "params": [
+  "matrix"
+ ],
+ "output_from": "arg:matrix",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ],
+     [
+      7,
+      8,
+      9
+     ]
+    ]
+   },
+   "output": [
+    [
+     7,
+     4,
+     1
+    ],
+    [
+     8,
+     5,
+     2
+    ],
+    [
+     9,
+     6,
+     3
+    ]
+   ]
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   "output": [
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     2
+    ]
+   ]
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      1
+     ]
+    ]
+   },
+   "output": [
+    [
+     1
+    ]
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 100
+}

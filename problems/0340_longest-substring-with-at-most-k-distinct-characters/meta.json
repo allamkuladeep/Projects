@@ -1,0 +1,21 @@
+{
+ "id": 340,
+ "title": "Longest Substring with At Most K Distinct Characters",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (variable size)",
+ "pattern_code": "SWVAR",
+ "technique": "Expand right, shrink left while invalid; longest/shortest substring with constraint",
+ "companies": {},
+ "tier": 4,
+ "note": "",
+ "entry": "longestSubstringWithAtMostKDistinctCharacters",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

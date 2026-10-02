@@ -1,0 +1,148 @@
+{
+ "schema": 1,
+ "id": "orderedset-nearby-almost-dup",
+ "title": "Nearby almost-duplicate in a window",
+ "track": "patterns",
+ "group": "ORDEREDSET",
+ "topic": "Binary Search",
+ "pattern_ids": [
+  "ORDEREDSET",
+  "SWFIXED"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Slide a window of the last index_diff values and keep it as a sorted list.",
+  "For the new value x, the only candidate that matters is the ceiling of x - value_diff in the window: i = bisect_left(window, x - value_diff).",
+  "After checking, insort x, and remove nums[i - index_diff] once the window is too long."
+ ],
+ "complexity": {
+  "time": "O(n log k) searches + O(k) shifts",
+  "space": "O(k)"
+ },
+ "kind": "function",
+ "entry": "contains_nearby_almost_duplicate",
+ "params": [
+  "nums",
+  "index_diff",
+  "value_diff"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3,
+     1
+    ],
+    "index_diff": 3,
+    "value_diff": 0
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     5,
+     9,
+     1,
+     5,
+     9
+    ],
+    "index_diff": 2,
+    "value_diff": 3
+   },
+   "output": false
+  },
+  {
+   "input": {
+    "nums": [
+     8,
+     1,
+     4
+    ],
+    "index_diff": 1,
+    "value_diff": 3
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "nums": [],
+    "index_diff": 1,
+    "value_diff": 0
+   },
+   "output": false
+  }
+ ],
+ "min_size": 0,
+ "max_size": 5000,
+ "variation": {
+  "title": "Maximum subarray sum not exceeding k",
+  "hints": [
+   "sum(i..j) = P[j+1] - P[i]. For each prefix p you want the smallest earlier prefix q with q >= p - k.",
+   "Keep earlier prefixes (starting with 0) in a sorted list; q is found with bisect_left(prefixes, p - k)."
+  ],
+  "complexity": {
+   "time": "O(n log n) searches + O(n) shifts per insert",
+   "space": "O(n)"
+  },
+  "kind": "function",
+  "entry": "max_sum_at_most_k",
+  "params": [
+   "nums",
+   "k"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "nums": [
+      2,
+      2,
+      -1
+     ],
+     "k": 3
+    },
+    "output": 3
+   },
+   {
+    "input": {
+     "nums": [
+      5,
+      -4,
+      3
+     ],
+     "k": 2
+    },
+    "output": 1
+   },
+   {
+    "input": {
+     "nums": [
+      -3
+     ],
+     "k": 0
+    },
+    "output": -3
+   }
+  ],
+  "min_size": 1,
+  "max_size": 5000,
+  "covers": []
+ }
+}

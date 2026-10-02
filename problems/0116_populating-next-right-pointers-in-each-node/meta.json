@@ -1,0 +1,26 @@
+{
+ "id": 116,
+ "title": "Populating Next Right Pointers in Each Node",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node",
+ "topic": "Trees",
+ "pattern": "Tree BFS / level order",
+ "pattern_code": "TREEBFS",
+ "technique": "Queue by level: right side view, zigzag, level max/sum, vertical order with columns",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "populatingNextRightPointersInEachNode",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

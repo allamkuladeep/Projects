@@ -1,0 +1,25 @@
+{
+ "id": 168,
+ "title": "Excel Sheet Column Title",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/excel-sheet-column-title",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Math / Number handling",
+ "pattern_code": "MATH",
+ "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "excelSheetColumnTitle",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

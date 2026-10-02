@@ -1,0 +1,25 @@
+{
+ "id": 706,
+ "title": "Design HashMap",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/design-hashmap",
+ "topic": "Design & Simulation",
+ "pattern": "Data-structure Design",
+ "pattern_code": "DESIGN",
+ "technique": "HashMap + doubly linked list (LRU/LFU), TreeMap/binary-search by time, O(1) random",
+ "companies": {
+  "amazon": 25.0,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "designHashmap",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

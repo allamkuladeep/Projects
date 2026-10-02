@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "sim-tic-tac-toe",
+ "title": "Tic-tac-toe winner in O(1) per move",
+ "track": "patterns",
+ "group": "SIM",
+ "topic": "Design & Simulation",
+ "pattern_ids": ["SIM"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["microsoft", "google", "amazon", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Do not scan the board: keep a counter per row, per column, and for the two diagonals.", "Player 1 adds +1, player 2 adds -1. A counter reaching +n or -n means that player filled the line."],
+ "complexity": {"time": "O(1) per move", "space": "O(n)"},
+ "kind": "class",
+ "entry": "TicTacToe",
+ "methods": ["move"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["TicTacToe", "move", "move", "move", "move", "move", "move", "move"], "args": [[3], [0, 0, 1], [0, 2, 2], [2, 2, 1], [1, 1, 2], [2, 0, 1], [1, 0, 2], [2, 1, 1]]}, "output": [null, 0, 0, 0, 0, 0, 0, 1]},
+  {"input": {"ops": ["TicTacToe", "move"], "args": [[1], [0, 0, 2]]}, "output": [null, 2]}
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

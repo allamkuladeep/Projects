@@ -1,0 +1,25 @@
+{
+ "id": 1475,
+ "title": "Final Prices With a Special Discount in a Shop",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop",
+ "topic": "Stack & Queue",
+ "pattern": "Monotonic Stack",
+ "pattern_code": "MONOSTACK",
+ "technique": "Next greater/smaller; histogram area; stock span; sum of subarray minimums",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "microsoft": 62.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "finalPricesWithASpecialDiscountInAShop",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

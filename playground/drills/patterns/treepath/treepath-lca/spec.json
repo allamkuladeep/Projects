@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "id": "treepath-lca",
+ "title": "Lowest common ancestor of a binary tree",
+ "track": "patterns",
+ "group": "TREEPATH",
+ "topic": "Trees",
+ "pattern_ids": ["TREEPATH"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["meta", "amazon", "microsoft", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Return the node itself when it is p or q; otherwise return whatever the children found.", "If both the left and the right recursion return something, the current node is the LCA."],
+ "complexity": {"time": "O(n)", "space": "O(h)"},
+ "kind": "function",
+ "entry": "lowest_common_ancestor",
+ "params": ["root", "p", "q"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], "p": 5, "q": 1}, "output": 3},
+  {"input": {"root": [3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], "p": 5, "q": 4}, "output": 5},
+  {"input": {"root": [1, 2], "p": 1, "q": 2}, "output": 1}
+ ],
+ "min_size": 2,
+ "max_size": 3000,
+ "variation": {
+  "title": "Distance between two nodes",
+  "hints": ["distance(p, q) = depth(p) + depth(q) - 2 * depth(lca).", "Or: from the LCA, the distance is depth of p below it plus depth of q below it."],
+  "complexity": {"time": "O(n)", "space": "O(n)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "node_distance",
+  "params": ["root", "p", "q"],
+  "arg_types": {"root": "tree"},
+  "compare": "exact",
+  "samples": [
+   {"input": {"root": [3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], "p": 5, "q": 0}, "output": 3},
+   {"input": {"root": [3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], "p": 5, "q": 7}, "output": 2}
+  ],
+  "min_size": 2,
+  "max_size": 3000
+ }
+}

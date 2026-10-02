@@ -1,0 +1,29 @@
+{
+ "id": 787,
+ "title": "Cheapest Flights Within K Stops",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops",
+ "topic": "Graphs",
+ "pattern": "Dijkstra / weighted shortest path",
+ "pattern_code": "DIJKSTRA",
+ "technique": "Min-heap of (dist,node); k-stops = Bellman-Ford; grid effort = Dijkstra on cells",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "apple": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "findCheapestPrice",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Bellman-Ford limited to k+1 rounds using a copy of the distance array each round.",
+  "Plain Dijkstra fails because a cheaper path may use too many stops; Dijkstra on (node, stops) state also works."
+ ],
+ "complexity": "O(k * E)",
+ "wrapper": ""
+}

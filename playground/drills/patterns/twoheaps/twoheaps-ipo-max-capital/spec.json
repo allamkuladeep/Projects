@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "id": "twoheaps-ipo-max-capital",
+ "title": "IPO: maximize capital with k projects",
+ "track": "patterns",
+ "group": "TWOHEAPS",
+ "topic": "Heap / Priority Queue",
+ "pattern_ids": [
+  "TWOHEAPS"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Keep locked projects in a min-heap by capital, and unlocked ones in a max-heap by profit.",
+  "Each round: move every project with capital <= w from the first heap to the second, then take the most profitable one.",
+  "If nothing is affordable, more rounds cannot help: stop early."
+ ],
+ "complexity": {
+  "time": "O((n + k) log n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "find_maximized_capital",
+ "params": [
+  "k",
+  "w",
+  "profits",
+  "capital"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "k": 2,
+    "w": 0,
+    "profits": [
+     1,
+     2,
+     3
+    ],
+    "capital": [
+     0,
+     1,
+     1
+    ]
+   },
+   "output": 4
+  },
+  {
+   "input": {
+    "k": 3,
+    "w": 0,
+    "profits": [
+     1,
+     2,
+     3
+    ],
+    "capital": [
+     0,
+     1,
+     2
+    ]
+   },
+   "output": 6
+  },
+  {
+   "input": {
+    "k": 1,
+    "w": 0,
+    "profits": [
+     5
+    ],
+    "capital": [
+     1
+    ]
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 1,
+ "max_size": 5000
+}

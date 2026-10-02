@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "unionfind-islands-online",
+ "title": "Number of islands II (online)",
+ "track": "patterns",
+ "group": "UNIONFIND",
+ "topic": "Graphs",
+ "pattern_ids": ["UNIONFIND"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Adding land creates a new component (count += 1); then union it with each neighbouring land cell.", "Each successful union (different roots) merges two islands: count -= 1.", "Adding a cell that is already land changes nothing."],
+ "complexity": {"time": "O(k Î±(R*C))", "space": "O(R * C)"},
+ "kind": "function",
+ "entry": "num_islands2",
+ "params": ["m", "n", "positions"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"m": 3, "n": 3, "positions": [[0, 0], [0, 1], [1, 2], [2, 1]]}, "output": [1, 1, 2, 3]},
+  {"input": {"m": 1, "n": 1, "positions": [[0, 0]]}, "output": [1]}
+ ],
+ "min_size": 1,
+ "max_size": 2000
+}

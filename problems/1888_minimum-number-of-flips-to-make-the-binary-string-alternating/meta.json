@@ -1,0 +1,26 @@
+{
+ "id": 1888,
+ "title": "Minimum Number of Flips to Make the Binary String Alternating",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/minimum-number-of-flips-to-make-the-binary-string-alternating",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (fixed size)",
+ "pattern_code": "SWFIXED",
+ "technique": "Maintain window of k; add right, remove left; freq map compare for anagrams",
+ "companies": {
+  "google": 25.0,
+  "amazon": 12.5,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "minimumNumberOfFlipsToMakeTheBinaryStringAlternating",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "id": 29,
+ "title": "Divide Two Integers",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/divide-two-integers",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Math / Number handling",
+ "pattern_code": "MATH",
+ "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "divideTwoIntegers",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

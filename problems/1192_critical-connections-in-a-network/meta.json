@@ -1,0 +1,24 @@
+{
+ "id": 1192,
+ "title": "Critical Connections in a Network",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/critical-connections-in-a-network",
+ "topic": "Graphs",
+ "pattern": "Advanced graph (bipartite, MST, bridges, Euler)",
+ "pattern_code": "GRAPHADV",
+ "technique": "2-coloring, Kruskal/Prim, Tarjan low-link, Hierholzer",
+ "companies": {
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "criticalConnectionsInANetwork",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

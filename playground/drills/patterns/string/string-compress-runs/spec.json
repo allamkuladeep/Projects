@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "string-compress-runs",
+ "title": "Run-length compress a string",
+ "track": "patterns",
+ "group": "STRING",
+ "topic": "Strings",
+ "pattern_ids": ["STRING"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Easy",
+ "companies": ["amazon", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Find each run with two pointers: i at the run start, j moves while s[j] == s[i].", "Emit the character, then str(j - i) only when the run is longer than 1."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "compress",
+ "params": ["s"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "aabcccccaaa"}, "output": "a2bc5a3"},
+  {"input": {"s": ""}, "output": ""},
+  {"input": {"s": "abc"}, "output": "abc"},
+  {"input": {"s": "zzzzzzzzzzzz"}, "output": "z12"}
+ ],
+ "min_size": 0,
+ "max_size": 5000
+}

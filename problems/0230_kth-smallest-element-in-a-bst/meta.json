@@ -1,0 +1,30 @@
+{
+ "id": 230,
+ "title": "Kth Smallest Element in a BST",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst",
+ "topic": "Trees",
+ "pattern": "BST properties & inorder",
+ "pattern_code": "BST",
+ "technique": "Inorder is sorted: validate with bounds, kth smallest, iterator, recover swapped",
+ "companies": {
+  "google": 25.0,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "kthSmallest",
+ "kind": "function",
+ "arg_types": {
+  "root": "tree"
+ },
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Iterative in-order with a stack; stop at the k-th pop.",
+  "Follow-up: store subtree sizes in each node."
+ ],
+ "complexity": "O(h + k)",
+ "wrapper": ""
+}

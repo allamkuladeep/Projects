@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "id": "ds-segtree-build-array",
+ "title": "Build the segment tree array",
+ "track": "ds",
+ "group": "DS_SEGTREE",
+ "topic": "Range Queries",
+ "pattern_ids": ["SEGTREE"],
+ "covers": ["segtree.build"],
+ "order": 2,
+ "difficulty": "Easy",
+ "companies": ["google", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Recursive build(node, lo, hi): a leaf copies nums[lo]; otherwise build both halves, then tree[node] = left + right.",
+  "Children of node k are 2k and 2k+1, so a 4n array is always large enough. Index 0 is never used."
+ ],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "build_segment_tree",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [2, 4, 5, 7]}, "output": [0, 18, 6, 12, 2, 4, 5, 7, 0, 0, 0, 0, 0, 0, 0, 0],
+   "note": "Root 1 = 18 over [0,3]; node 2 = 6 over [0,1]; node 3 = 12 over [2,3]; leaves 4..7."},
+  {"input": {"nums": [1, 2, 3]}, "output": [0, 6, 3, 3, 1, 2, 0, 0, 0, 0, 0, 0],
+   "note": "Node 2 covers [0,1] (children 4, 5); node 3 is the leaf for index 2, so 6 and 7 stay 0."},
+  {"input": {"nums": []}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

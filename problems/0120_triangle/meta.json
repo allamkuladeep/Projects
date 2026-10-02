@@ -1,0 +1,25 @@
+{
+ "id": 120,
+ "title": "Triangle",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/triangle",
+ "topic": "Dynamic Programming",
+ "pattern": "Grid path DP",
+ "pattern_code": "DPGRID",
+ "technique": "dp[r][c] from top/left; obstacles; min path sum; falling path; maximal square",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "triangle",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

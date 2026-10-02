@@ -1,0 +1,25 @@
+{
+ "id": 541,
+ "title": "Reverse String II",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/reverse-string-ii",
+ "topic": "Strings",
+ "pattern": "String processing & simulation",
+ "pattern_code": "STRING",
+ "technique": "Two-pass build, reverse words, zigzag, justification, abbreviation",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "reverseStringIi",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

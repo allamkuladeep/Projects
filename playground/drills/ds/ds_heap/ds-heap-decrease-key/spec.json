@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "id": "ds-heap-decrease-key",
+ "title": "Indexed min-heap with decrease-key",
+ "track": "ds",
+ "group": "DS_HEAP",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["HEAP", "DIJKSTRA"],
+ "covers": ["heap.decrease_key", "heap.sift_up"],
+ "order": 4,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Keep three things: heap (a list of keys), pos (key -> index in heap) and pri (key -> priority).",
+  "Every swap must update pos for both keys; write one _swap helper and use it everywhere.",
+  "decrease_key only makes a key smaller, so it can only move up: update pri[key], then sift up from pos[key].",
+  "Order entries by the tuple (priority, key) so ties are broken by the smaller key."
+ ],
+ "complexity": {"time": "O(log n) per push/pop/decrease_key", "space": "O(n)"},
+ "kind": "class",
+ "entry": "IndexedMinHeap",
+ "methods": ["push", "pop", "peek", "decrease_key", "contains"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["IndexedMinHeap", "push", "push", "push", "peek", "decrease_key", "peek", "pop", "pop", "contains", "contains"],
+             "args": [[], [1, 50], [2, 30], [3, 40], [], [3, 10], [], [], [], [3], [1]]},
+   "output": [null, null, null, null, [2, 30], null, [3, 10], [3, 10], [2, 30], false, true]},
+  {"input": {"ops": ["IndexedMinHeap", "pop", "peek", "push", "push", "pop", "pop", "pop"],
+             "args": [[], [], [], [7, 5], [4, 5], [], [], []]},
+   "output": [null, null, null, null, null, [4, 5], [7, 5], null]}
+ ],
+ "min_size": 1,
+ "max_size": 600
+}

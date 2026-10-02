@@ -1,0 +1,25 @@
+{
+ "id": 662,
+ "title": "Maximum Width of Binary Tree",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/maximum-width-of-binary-tree",
+ "topic": "Trees",
+ "pattern": "Tree BFS / level order",
+ "pattern_code": "TREEBFS",
+ "technique": "Queue by level: right side view, zigzag, level max/sum, vertical order with columns",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "maximumWidthOfBinaryTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

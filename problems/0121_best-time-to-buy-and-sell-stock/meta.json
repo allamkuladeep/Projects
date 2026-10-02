@@ -1,0 +1,30 @@
+{
+ "id": 121,
+ "title": "Best Time to Buy and Sell Stock",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+ "topic": "Arrays & Hashing",
+ "pattern": "Kadane / running best",
+ "pattern_code": "KADANE",
+ "technique": "Track best-ending-here vs global best; product variant tracks min & max",
+ "companies": {
+  "google": 75.0,
+  "amazon": 75.0,
+  "meta": 87.5,
+  "apple": 75.0,
+  "microsoft": 75.0
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "maxProfit",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Track the minimum price seen so far; profit today = price - min_so_far.",
+  "This is Kadane on the day-to-day differences."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

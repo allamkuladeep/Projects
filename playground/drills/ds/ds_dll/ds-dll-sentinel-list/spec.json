@@ -1,0 +1,155 @@
+{
+ "schema": 1,
+ "id": "ds-dll-sentinel-list",
+ "title": "Doubly linked list with head/tail sentinels",
+ "track": "ds",
+ "group": "DS_DLL",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "LLBASIC",
+  "DESIGN"
+ ],
+ "covers": [
+  "dll.sentinels",
+  "dll.insert_head",
+  "dll.insert_tail",
+  "dll.delete_node"
+ ],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Create two sentinel nodes, head and tail, linked to each other. Real nodes always live strictly between them, so no pointer is ever None.",
+  "Inserting node between a and b is four writes: node.prev = a, node.next = b, a.next = node, b.prev = node. Unlinking is two: node.prev.next = node.next, node.next.prev = node.prev.",
+  "Keep a dict key -> node so delete finds its node in O(1)."
+ ],
+ "complexity": {
+  "time": "O(1) per insert/delete, O(n) to_list",
+  "space": "O(n)"
+ },
+ "kind": "class",
+ "entry": "DoublyLinkedList",
+ "methods": [
+  "insert_head",
+  "insert_tail",
+  "delete",
+  "to_list",
+  "to_list_reverse",
+  "size"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "DoublyLinkedList",
+     "insert_head",
+     "insert_head",
+     "insert_tail",
+     "insert_tail",
+     "to_list",
+     "delete",
+     "to_list",
+     "to_list_reverse",
+     "size",
+     "delete"
+    ],
+    "args": [
+     [],
+     [
+      2
+     ],
+     [
+      1
+     ],
+     [
+      3
+     ],
+     [
+      2
+     ],
+     [],
+     [
+      2
+     ],
+     [],
+     [],
+     [],
+     [
+      9
+     ]
+    ]
+   },
+   "output": [
+    null,
+    true,
+    true,
+    true,
+    false,
+    [
+     1,
+     2,
+     3
+    ],
+    true,
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    2,
+    false
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "DoublyLinkedList",
+     "to_list",
+     "delete",
+     "insert_tail",
+     "delete",
+     "to_list_reverse",
+     "size"
+    ],
+    "args": [
+     [],
+     [],
+     [
+      1
+     ],
+     [
+      5
+     ],
+     [
+      5
+     ],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    [],
+    false,
+    true,
+    true,
+    [],
+    0
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 1000
+}

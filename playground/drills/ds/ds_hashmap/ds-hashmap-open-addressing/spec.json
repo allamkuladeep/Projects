@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "id": "ds-hashmap-open-addressing",
+ "title": "Hash map with linear probing and tombstones",
+ "track": "ds",
+ "group": "DS_HASHMAP",
+ "topic": "Hashing",
+ "pattern_ids": ["HASH", "DESIGN"],
+ "covers": ["hashmap.open_addressing", "hashmap.put", "hashmap.get", "hashmap.remove"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Each slot is EMPTY, LIVE (key, value) or DELETED (a tombstone). Lookups stop at EMPTY but walk past DELETED.",
+  "remove must leave a tombstone, not EMPTY: an EMPTY hole would cut the probe chain of keys stored after it.",
+  "put first searches for the key; if it is absent, it goes into the first non-LIVE slot on its probe path."
+ ],
+ "complexity": {"time": "O(1) expected per op, O(capacity) worst", "space": "O(capacity)"},
+ "kind": "class",
+ "entry": "LinearProbingMap",
+ "methods": ["put", "get", "remove", "slot_of", "size"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["LinearProbingMap", "put", "put", "put", "slot_of", "remove", "get", "slot_of", "put", "slot_of"],
+             "args": [[5], [1, 10], [6, 60], [11, 110], [11], [6], [11], [6], [16, 160], [16]]},
+   "output": [null, true, true, true, 3, true, 110, -1, true, 2],
+   "note": "1, 6, 11 and 16 all hash to slot 1; 16 reuses the tombstone left by 6."},
+  {"input": {"ops": ["LinearProbingMap", "put", "put", "put", "put", "size", "get"],
+             "args": [[2], [0, 1], [2, 3], [4, 5], [2, 9], [], [2]]},
+   "output": [null, true, true, false, true, 2, 9],
+   "note": "The table is full, so the new key 4 is rejected; overwriting key 2 still works."}
+ ],
+ "min_size": 0,
+ "max_size": 1500
+}

@@ -1,0 +1,29 @@
+{
+ "id": 125,
+ "title": "Valid Palindrome",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/valid-palindrome",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Two Pointers (opposite ends)",
+ "pattern_code": "TWOPTR",
+ "technique": "Sorted array or palindrome: l/r converge; 3Sum fixes one then two-pointer",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 75.0,
+  "apple": 62.5,
+  "microsoft": 50.0
+ },
+ "tier": 1,
+ "note": "Meta asks a variant (skip non-alphanumerics, sometimes custom equality). See LC discuss \"Meta variant for Valid Palindrome\".",
+ "entry": "isPalindrome",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Two pointers from both ends; skip non-alphanumerics with str.isalnum(); compare lowercased."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

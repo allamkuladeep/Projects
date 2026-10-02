@@ -1,0 +1,127 @@
+{
+ "schema": 1,
+ "id": "segtree-count-smaller-after-self",
+ "title": "Count smaller numbers after self (Fenwick)",
+ "track": "patterns",
+ "group": "SEGTREE",
+ "topic": "Advanced",
+ "pattern_ids": [
+  "SEGTREE"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Scan from the right. Everything already inserted lies to the right of i, so counts[i] = how many inserted values are smaller than nums[i].",
+  "Values can be negative and sparse: compress them to ranks 1..m first, then a Fenwick tree over ranks answers 'how many ranks < r' as a prefix sum.",
+  "Per index: query prefix(r - 1), then add 1 at rank r."
+ ],
+ "complexity": {
+  "time": "O(n log n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "count_smaller",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     5,
+     2,
+     6,
+     1
+    ]
+   },
+   "output": [
+    2,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     -1
+    ]
+   },
+   "output": [
+    0
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     -1,
+     -1
+    ]
+   },
+   "output": [
+    0,
+    0
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 2500,
+ "variation": {
+  "title": "Count of range sums",
+  "hints": [
+   "Range sum (i, j] = P[j] - P[i] with prefix sums P. For each j you need earlier P[i] in [P[j] - upper, P[j] - lower].",
+   "Compress all prefix sums; with bisect, the value window becomes a rank window, and a Fenwick prefix difference counts it. Insert P[j] after querying."
+  ],
+  "complexity": {
+   "time": "O(n log n)",
+   "space": "O(n)"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "count_range_sum",
+  "params": [
+   "nums",
+   "lower",
+   "upper"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "nums": [
+      -2,
+      5,
+      -1
+     ],
+     "lower": -2,
+     "upper": 2
+    },
+    "output": 3
+   },
+   {
+    "input": {
+     "nums": [
+      0
+     ],
+     "lower": 0,
+     "upper": 0
+    },
+    "output": 1
+   }
+  ],
+  "min_size": 1,
+  "max_size": 2000
+ }
+}

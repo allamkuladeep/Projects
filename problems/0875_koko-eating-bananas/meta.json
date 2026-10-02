@@ -1,0 +1,29 @@
+{
+ "id": 875,
+ "title": "Koko Eating Bananas",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/koko-eating-bananas",
+ "topic": "Binary Search",
+ "pattern": "Binary Search on Answer space",
+ "pattern_code": "BSANSWER",
+ "technique": "Monotonic feasibility check f(x); minimize max / maximize min (Koko, ship packages)",
+ "companies": {
+  "google": 50.0,
+  "amazon": 75.0,
+  "meta": 50.0,
+  "apple": 37.5,
+  "microsoft": 62.5
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "minEatingSpeed",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Feasibility f(k) = sum(ceil(p/k)) <= h is monotonic in k -> binary search k in [1, max(piles)]."
+ ],
+ "complexity": "O(n log max(piles))",
+ "wrapper": ""
+}

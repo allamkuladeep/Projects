@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "id": "dp2str-regex-match",
+ "title": "Regular expression matching (. and *)",
+ "track": "patterns",
+ "group": "DP2STR",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DP2STR"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "ok[i][j] = s[:i] matches p[:j]. A 'x*' pair is handled at the '*': skip the pair (ok[i][j-2]) or consume one char.",
+  "Consuming with 'x*' needs s[i-1] to match x ('.' or equal) and ok[i-1][j]."
+ ],
+ "complexity": {"time": "O(n * m)", "space": "O(n * m)"},
+ "kind": "function",
+ "entry": "is_match",
+ "params": ["s", "p"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "aa", "p": "a*"}, "output": true},
+  {"input": {"s": "aa", "p": "a"}, "output": false},
+  {"input": {"s": "ab", "p": ".*"}, "output": true},
+  {"input": {"s": "mississippi", "p": "mis*is*p*."}, "output": false}
+ ],
+ "min_size": 0,
+ "max_size": 100
+}

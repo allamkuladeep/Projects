@@ -1,0 +1,25 @@
+{
+ "id": 724,
+ "title": "Find Pivot Index",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/find-pivot-index",
+ "topic": "Arrays & Hashing",
+ "pattern": "Prefix Sum + HashMap",
+ "pattern_code": "PREFIX",
+ "technique": "Running sum; count subarrays with target via seen-prefix map; mod-k variant",
+ "companies": {
+  "google": 12.5,
+  "meta": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "findPivotIndex",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

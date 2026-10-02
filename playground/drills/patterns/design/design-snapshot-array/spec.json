@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "design-snapshot-array",
+ "title": "Snapshot array",
+ "track": "patterns",
+ "group": "DESIGN",
+ "topic": "Design & Simulation",
+ "pattern_ids": ["DESIGN"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Copying the array per snap is O(n) each; instead store, per index, the history of (snap_id, value) writes.", "set overwrites the last history entry when it has the current snap_id, otherwise appends.", "get(index, s): bisect for the last entry with snap_id <= s; no entry means the initial 0."],
+ "complexity": {"time": "O(1) set/snap, O(log s) get", "space": "O(n + writes)"},
+ "kind": "class",
+ "entry": "SnapshotArray",
+ "methods": ["set", "snap", "get"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["SnapshotArray", "set", "snap", "set", "get"], "args": [[3], [0, 5], [], [0, 6], [0, 0]]}, "output": [null, null, 0, null, 5]},
+  {"input": {"ops": ["SnapshotArray", "snap", "set", "snap", "get", "get"], "args": [[2], [], [1, 7], [], [1, 0], [1, 1]]}, "output": [null, 0, null, 1, 0, 7]}
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

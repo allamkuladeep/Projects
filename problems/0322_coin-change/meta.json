@@ -1,0 +1,28 @@
+{
+ "id": 322,
+ "title": "Coin Change",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/coin-change",
+ "topic": "Dynamic Programming",
+ "pattern": "Knapsack / Unbounded (coin change, subset sum)",
+ "pattern_code": "DPKNAP",
+ "technique": "dp over amount/capacity; 0/1 iterate reverse, unbounded forward",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 62.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "coinChange",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Unbounded knapsack: dp[a] = min(dp[a-c] + 1) over coins; dp[0] = 0."
+ ],
+ "complexity": "O(amount * coins)",
+ "wrapper": ""
+}

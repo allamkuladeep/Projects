@@ -1,0 +1,26 @@
+{
+ "id": 1249,
+ "title": "Minimum Remove to Make Valid Parentheses",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses",
+ "topic": "Stack & Queue",
+ "pattern": "Stack (matching / simulation)",
+ "pattern_code": "STACK",
+ "technique": "Push open, pop on match; simulate collisions, undo, path segments, decode",
+ "companies": {
+  "meta": 87.5
+ },
+ "tier": 4,
+ "note": "Meta 6-mo 87.5% - phone-screen staple.",
+ "entry": "minRemoveToMakeValid",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Pass 1: stack of '(' indices; a ')' with empty stack is marked for removal. Leftover '(' in the stack are removed too.",
+  "Or two-pass counting: left-to-right drop extra ')', right-to-left drop extra '('."
+ ],
+ "complexity": "O(n) time",
+ "wrapper": ""
+}

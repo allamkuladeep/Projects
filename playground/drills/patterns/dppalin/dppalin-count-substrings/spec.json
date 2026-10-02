@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "id": "dppalin-count-substrings",
+ "title": "Count palindromic substrings",
+ "track": "patterns",
+ "group": "DPPALIN",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPPALIN"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Every palindrome has a centre: a character (odd length) or a gap between two characters (even length).",
+  "Expand l and r outwards from each of the 2n - 1 centres while s[l] == s[r], counting each step."
+ ],
+ "complexity": {"time": "O(n^2)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "count_substrings",
+ "params": ["s"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "abc"}, "output": 3},
+  {"input": {"s": "aaa"}, "output": 6},
+  {"input": {"s": "abba"}, "output": 6}
+ ],
+ "min_size": 1,
+ "max_size": 2000,
+ "variation": {
+  "title": "Longest palindromic substring (leftmost)",
+  "hints": ["Same centres; record (length, start) and replace it only when a strictly longer palindrome appears."],
+  "complexity": {"time": "O(n^2)", "space": "O(1)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "longest_palindrome",
+  "params": ["s"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"s": "babad"}, "output": "bab"},
+   {"input": {"s": "cbbd"}, "output": "bb"},
+   {"input": {"s": "a"}, "output": "a"}
+  ],
+  "min_size": 1,
+  "max_size": 2000
+ }
+}

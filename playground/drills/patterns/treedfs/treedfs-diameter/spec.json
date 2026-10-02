@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "id": "treedfs-diameter",
+ "title": "Diameter of a binary tree",
+ "track": "patterns",
+ "group": "TREEDFS",
+ "topic": "Trees",
+ "pattern_ids": ["TREEDFS"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": ["google", "meta", "amazon"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Let depth(node) return the height of the subtree; the longest path *through* node is depth(left) + depth(right).", "Keep the best l + r in a variable outside the recursion; the return value is only 1 + max(l, r)."],
+ "complexity": {"time": "O(n)", "space": "O(h)"},
+ "kind": "function",
+ "entry": "diameter",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [1, 2, 3, 4, 5]}, "output": 3},
+  {"input": {"root": []}, "output": 0},
+  {"input": {"root": [1, 2, null, 3, null, 4]}, "output": 3}
+ ],
+ "min_size": 0,
+ "max_size": 3000,
+ "variation": {
+  "title": "Longest univalue path",
+  "hints": ["Return the longest downward arm whose nodes all equal node.val; an arm only extends to a child with the same value.", "The best path through node joins its left and right arms."],
+  "complexity": {"time": "O(n)", "space": "O(h)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "longest_univalue_path",
+  "params": ["root"],
+  "arg_types": {"root": "tree"},
+  "compare": "exact",
+  "samples": [
+   {"input": {"root": [5, 4, 5, 1, 1, null, 5]}, "output": 2},
+   {"input": {"root": [1, 4, 5, 4, 4, null, 5]}, "output": 2}
+  ],
+  "min_size": 0,
+  "max_size": 3000
+ }
+}

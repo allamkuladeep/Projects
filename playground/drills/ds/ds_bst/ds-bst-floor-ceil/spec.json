@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "id": "ds-bst-floor-ceil",
+ "title": "BST floor and ceiling by bounded descent",
+ "track": "ds",
+ "group": "DS_BST",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["BST", "ORDEREDSET"],
+ "covers": ["bst.floor", "bst.ceil"],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "One root-to-leaf walk per query. An exact match is both the floor and the ceiling.",
+  "If node.val < q, node.val is a floor candidate and anything closer is to the right. If node.val > q, it is a ceiling candidate and anything closer is to the left.",
+  "The last candidate recorded on each side is the answer; None if no candidate was ever seen."
+ ],
+ "complexity": {"time": "O(q * h)", "space": "O(1) besides the output"},
+ "kind": "function",
+ "entry": "floor_ceil",
+ "params": ["root", "queries"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [8, 4, 12, 2, 6, 10, 14], "queries": [5, 8, 1, 15]}, "output": [[4, 6], [8, 8], [null, 2], [14, null]]},
+  {"input": {"root": [], "queries": [3]}, "output": [[null, null]]},
+  {"input": {"root": [1, null, 3, null, 5], "queries": [4, 0]}, "output": [[3, 5], [null, 1]]}
+ ],
+ "min_size": 0,
+ "max_size": 1000,
+ "variation": {
+  "title": "BST strict predecessor and successor",
+  "hints": [
+   "Same descent as floor/ceil, but an equal key is NOT an answer: treat node.val == q like node.val < q when looking for the successor, and like node.val > q for the predecessor.",
+   "Equivalently: predecessor is the largest key < q, successor the smallest key > q. Do two short walks, or one walk that tracks both."
+  ],
+  "complexity": {"time": "O(q * h)", "space": "O(1) besides the output"},
+  "covers": ["bst.successor", "bst.predecessor"],
+  "kind": "function",
+  "entry": "pred_succ",
+  "params": ["root", "queries"],
+  "arg_types": {"root": "tree"},
+  "compare": "exact",
+  "samples": [
+   {"input": {"root": [8, 4, 12, 2, 6, 10, 14], "queries": [8, 5, 2, 14]}, "output": [[6, 10], [4, 6], [null, 4], [12, null]]},
+   {"input": {"root": [], "queries": [0]}, "output": [[null, null]]},
+   {"input": {"root": [5], "queries": [5, 9]}, "output": [[null, null], [5, null]]}
+  ],
+  "min_size": 0,
+  "max_size": 1000
+ }
+}

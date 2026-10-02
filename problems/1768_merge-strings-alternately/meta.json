@@ -1,0 +1,26 @@
+{
+ "id": 1768,
+ "title": "Merge Strings Alternately",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/merge-strings-alternately",
+ "topic": "Strings",
+ "pattern": "String processing & simulation",
+ "pattern_code": "STRING",
+ "technique": "Two-pass build, reverse words, zigzag, justification, abbreviation",
+ "companies": {
+  "google": 50.0,
+  "amazon": 37.5,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "mergeStringsAlternately",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

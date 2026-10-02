@@ -1,0 +1,121 @@
+{
+ "schema": 1,
+ "id": "btconstr-word-search",
+ "title": "Word search on a letter grid",
+ "track": "patterns",
+ "group": "BTCONSTR",
+ "topic": "Backtracking",
+ "pattern_ids": [
+  "BTCONSTR"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "microsoft",
+  "meta",
+  "google"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Try every cell as a start. dfs(r, c, i) asks: can word[i:] be spelled starting at (r, c)?",
+  "Fail fast when out of bounds or board[r][c] != word[i]. Mark the cell (for example '#') before exploring the four neighbours, and restore it after."
+ ],
+ "complexity": {
+  "time": "O(R * C * 3^L)",
+  "space": "O(L) recursion"
+ },
+ "kind": "function",
+ "entry": "exist",
+ "params": [
+  "board",
+  "word"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "board": [
+     [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     [
+      "S",
+      "F",
+      "C",
+      "S"
+     ],
+     [
+      "A",
+      "D",
+      "E",
+      "E"
+     ]
+    ],
+    "word": "ABCCED"
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "board": [
+     [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     [
+      "S",
+      "F",
+      "C",
+      "S"
+     ],
+     [
+      "A",
+      "D",
+      "E",
+      "E"
+     ]
+    ],
+    "word": "SEE"
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "board": [
+     [
+      "A",
+      "B",
+      "C",
+      "E"
+     ],
+     [
+      "S",
+      "F",
+      "C",
+      "S"
+     ],
+     [
+      "A",
+      "D",
+      "E",
+      "E"
+     ]
+    ],
+    "word": "ABCB"
+   },
+   "output": false
+  }
+ ],
+ "min_size": 1,
+ "max_size": 5
+}

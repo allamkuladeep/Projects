@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "id": "designq-max-stack",
+ "title": "Max stack with pop_max",
+ "track": "patterns",
+ "group": "DESIGNQ",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "DESIGNQ",
+  "HEAP"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": [
+  "amazon",
+  "microsoft",
+  "google"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Give every pushed value a unique increasing id. Keep the (value, id) pairs in a list (the stack) and in a max-heap keyed by (value, id).",
+  "pop and pop_max each remove from one structure only: mark the id dead and lazily skip dead entries at the top of the other structure.",
+  "Ordering the heap by (-value, -id) makes the most recently pushed copy of the maximum come out first."
+ ],
+ "complexity": {
+  "time": "O(log n) amortised per op",
+  "space": "O(n)"
+ },
+ "kind": "class",
+ "entry": "MaxStack",
+ "methods": [
+  "push",
+  "pop",
+  "top",
+  "peek_max",
+  "pop_max"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "MaxStack",
+     "push",
+     "push",
+     "push",
+     "top",
+     "pop_max",
+     "top",
+     "peek_max",
+     "pop",
+     "top"
+    ],
+    "args": [
+     [],
+     [
+      5
+     ],
+     [
+      1
+     ],
+     [
+      5
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    5,
+    5,
+    1,
+    5,
+    1,
+    5
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "MaxStack",
+     "pop",
+     "peek_max",
+     "push",
+     "pop_max",
+     "top"
+    ],
+    "args": [
+     [],
+     [],
+     [],
+     [
+      7
+     ],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    7,
+    null
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

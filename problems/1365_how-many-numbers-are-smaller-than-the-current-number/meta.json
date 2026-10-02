@@ -1,0 +1,25 @@
+{
+ "id": 1365,
+ "title": "How Many Numbers Are Smaller Than the Current Number",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number",
+ "topic": "Arrays & Hashing",
+ "pattern": "Sorting & custom comparators",
+ "pattern_code": "SORTCUSTOM",
+ "technique": "Sort by key/comparator; bucket/counting sort; Dutch flag 3-way partition",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "howManyNumbersAreSmallerThanTheCurrentNumber",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

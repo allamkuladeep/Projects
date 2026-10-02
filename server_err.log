@@ -1,0 +1,11 @@
+127.0.0.1 - - [02/Oct/2026 13:16:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [02/Oct/2026 13:16:02] "GET /playground/playground.css HTTP/1.1" 200 -
+127.0.0.1 - - [02/Oct/2026 13:16:02] "GET /playground/editor.js HTTP/1.1" 200 -
+127.0.0.1 - - [02/Oct/2026 13:16:02] "GET /playground/playground.js HTTP/1.1" 200 -
+127.0.0.1 - - [02/Oct/2026 13:16:02] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [02/Oct/2026 13:16:27] "GET /vendor/monaco-editor-0.52.2/min/vs/editor/editor.main.css HTTP/1.1" 200 -
+127.0.0.1 - - [02/Oct/2026 13:16:27] "GET /vendor/monaco-editor-0.52.2/min/vs/loader.js HTTP/1.1" 200 -
+127.0.0.1 - - [02/Oct/2026 13:16:27] "GET /vendor/monaco-editor-0.52.2/min/vs/editor/editor.main.js HTTP/1.1" 200 -
+127.0.0.1 - - [02/Oct/2026 13:16:27] "GET /vendor/monaco-editor-0.52.2/min/vs/basic-languages/python/python.js HTTP/1.1" 200 -
+127.0.0.1 - - [02/Oct/2026 13:16:27] "GET /vendor/monaco-editor-0.52.2/min/vs/base/worker/workerMain.js HTTP/1.1" 200 -
+127.0.0.1 - - [02/Oct/2026 13:16:27] "GET /vendor/monaco-editor-0.52.2/min/vs/base/browser/ui/codicons/codicon/codicon.ttf HTTP/1.1" 200 -

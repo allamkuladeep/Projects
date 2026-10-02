@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "graphbfs-binary-matrix-path",
+ "title": "Shortest clear path in a binary matrix",
+ "track": "patterns",
+ "group": "GRAPHBFS",
+ "topic": "Graphs",
+ "pattern_ids": ["GRAPHBFS"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": ["BFS from (0, 0) over the 8 neighbours; the first time you pop (n-1, n-1) its distance is the answer.", "Return -1 immediately if the start or the end cell is blocked."],
+ "complexity": {"time": "O(n^2)", "space": "O(n^2)"},
+ "kind": "function",
+ "entry": "shortest_path_binary_matrix",
+ "params": ["grid"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"grid": [[0, 1], [1, 0]]}, "output": 2},
+  {"input": {"grid": [[0, 0, 0], [1, 1, 0], [1, 1, 0]]}, "output": 4},
+  {"input": {"grid": [[1, 0, 0], [1, 1, 0], [1, 1, 0]]}, "output": -1}
+ ],
+ "min_size": 1,
+ "max_size": 40
+}

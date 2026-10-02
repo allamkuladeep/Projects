@@ -1,0 +1,76 @@
+[
+ {
+  "input": {
+   "root": [
+    3,
+    5,
+    1,
+    6,
+    2,
+    0,
+    8,
+    null,
+    null,
+    7,
+    4
+   ],
+   "target": 5,
+   "k": 2
+  },
+  "output": [
+   7,
+   4,
+   1
+  ]
+ },
+ {
+  "input": {
+   "root": [
+    1
+   ],
+   "target": 1,
+   "k": 3
+  },
+  "output": []
+ },
+ {
+  "input": {
+   "root": [
+    3,
+    5,
+    1,
+    6,
+    2,
+    0,
+    8,
+    null,
+    null,
+    7,
+    4
+   ],
+   "target": 5,
+   "k": 0
+  },
+  "output": [
+   5
+  ],
+  "hidden": true
+ },
+ {
+  "input": {
+   "root": [
+    0,
+    1,
+    null,
+    3,
+    2
+   ],
+   "target": 2,
+   "k": 1
+  },
+  "output": [
+   1
+  ],
+  "hidden": true
+ }
+]

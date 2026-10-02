@@ -1,0 +1,84 @@
+[
+ {
+  "input": {
+   "ops": [
+    "HitCounter",
+    "hit",
+    "hit",
+    "hit",
+    "getHits",
+    "hit",
+    "getHits",
+    "getHits"
+   ],
+   "args": [
+    [],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ],
+    [
+     4
+    ],
+    [
+     300
+    ],
+    [
+     300
+    ],
+    [
+     301
+    ]
+   ]
+  },
+  "output": [
+   null,
+   null,
+   null,
+   null,
+   3,
+   null,
+   4,
+   3
+  ]
+ },
+ {
+  "input": {
+   "ops": [
+    "HitCounter",
+    "hit",
+    "hit",
+    "getHits",
+    "getHits"
+   ],
+   "args": [
+    [],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     301
+    ]
+   ]
+  },
+  "output": [
+   null,
+   null,
+   null,
+   2,
+   0
+  ],
+  "hidden": true
+ }
+]

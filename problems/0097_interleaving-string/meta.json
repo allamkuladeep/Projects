@@ -1,0 +1,25 @@
+{
+ "id": 97,
+ "title": "Interleaving String",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/interleaving-string",
+ "topic": "Dynamic Programming",
+ "pattern": "Two-string DP (edit distance / LCS / regex)",
+ "pattern_code": "DP2STR",
+ "technique": "dp[i][j] over prefixes; match/insert/delete/replace transitions; regex/wildcard",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "interleavingString",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

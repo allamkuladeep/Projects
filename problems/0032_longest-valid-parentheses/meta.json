@@ -1,0 +1,26 @@
+{
+ "id": 32,
+ "title": "Longest Valid Parentheses",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/longest-valid-parentheses",
+ "topic": "Stack & Queue",
+ "pattern": "Stack (matching / simulation)",
+ "pattern_code": "STACK",
+ "technique": "Push open, pop on match; simulate collisions, undo, path segments, decode",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "longestValidParentheses",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

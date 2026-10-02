@@ -1,0 +1,24 @@
+{
+ "id": 346,
+ "title": "Moving Average from Data Stream",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/moving-average-from-data-stream",
+ "topic": "Design & Simulation",
+ "pattern": "Iterators & stream processing",
+ "pattern_code": "ITER",
+ "technique": "Flatten nested iterator, peeking iterator, moving average",
+ "companies": {
+  "google": 12.5,
+  "meta": 50.0
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "movingAverageFromDataStream",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

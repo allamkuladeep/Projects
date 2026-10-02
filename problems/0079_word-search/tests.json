@@ -1,0 +1,105 @@
+[
+ {
+  "input": {
+   "board": [
+    [
+     "A",
+     "B",
+     "C",
+     "E"
+    ],
+    [
+     "S",
+     "F",
+     "C",
+     "S"
+    ],
+    [
+     "A",
+     "D",
+     "E",
+     "E"
+    ]
+   ],
+   "word": "ABCCED"
+  },
+  "output": true
+ },
+ {
+  "input": {
+   "board": [
+    [
+     "A",
+     "B",
+     "C",
+     "E"
+    ],
+    [
+     "S",
+     "F",
+     "C",
+     "S"
+    ],
+    [
+     "A",
+     "D",
+     "E",
+     "E"
+    ]
+   ],
+   "word": "SEE"
+  },
+  "output": true
+ },
+ {
+  "input": {
+   "board": [
+    [
+     "A",
+     "B",
+     "C",
+     "E"
+    ],
+    [
+     "S",
+     "F",
+     "C",
+     "S"
+    ],
+    [
+     "A",
+     "D",
+     "E",
+     "E"
+    ]
+   ],
+   "word": "ABCB"
+  },
+  "output": false
+ },
+ {
+  "input": {
+   "board": [
+    [
+     "a"
+    ]
+   ],
+   "word": "a"
+  },
+  "output": true,
+  "hidden": true
+ },
+ {
+  "input": {
+   "board": [
+    [
+     "a",
+     "a"
+    ]
+   ],
+   "word": "aaa"
+  },
+  "output": false,
+  "hidden": true
+ }
+]

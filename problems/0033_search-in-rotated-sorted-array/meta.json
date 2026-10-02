@@ -1,0 +1,28 @@
+{
+ "id": 33,
+ "title": "Search in Rotated Sorted Array",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
+ "topic": "Binary Search",
+ "pattern": "Classic Binary Search on index",
+ "pattern_code": "BINSEARCH",
+ "technique": "lo/hi invariants; first/last occurrence; rotated array pivot; peak",
+ "companies": {
+  "google": 50.0,
+  "amazon": 75.0,
+  "meta": 62.5,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "Amazon 2026 OA round; Microsoft 2026 (binary search in rotated array).",
+ "entry": "search",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "At each step one half [lo..mid] or [mid..hi] is sorted; check whether target lies in that sorted half."
+ ],
+ "complexity": "O(log n)",
+ "wrapper": ""
+}

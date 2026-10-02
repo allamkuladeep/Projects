@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "id": "btconstr-generate-parentheses",
+ "title": "Generate balanced parentheses",
+ "track": "patterns",
+ "group": "BTCONSTR",
+ "topic": "Backtracking",
+ "pattern_ids": [
+  "BTCONSTR"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "meta",
+  "microsoft",
+  "amazon"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Build the string one character at a time and track how many '(' and ')' you have used.",
+  "You may add '(' while open < n, and ')' only while close < open. Those two rules keep every prefix valid."
+ ],
+ "complexity": {
+  "time": "O(4^n / sqrt(n))",
+  "space": "O(n) besides the output"
+ },
+ "kind": "function",
+ "entry": "generate_parenthesis",
+ "params": [
+  "n"
+ ],
+ "compare": "unordered",
+ "samples": [
+  {
+   "input": {
+    "n": 3
+   },
+   "output": [
+    "((()))",
+    "(()())",
+    "(())()",
+    "()(())",
+    "()()()"
+   ]
+  },
+  {
+   "input": {
+    "n": 1
+   },
+   "output": [
+    "()"
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 8
+}

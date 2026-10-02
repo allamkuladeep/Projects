@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "id": "stack-valid-brackets",
+ "title": "Valid brackets",
+ "track": "patterns",
+ "group": "STACK",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "STACK"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "meta",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Push every opening bracket. A closing bracket must match the bracket on top of the stack.",
+  "A closer with an empty stack, or a mismatched top, means invalid. At the end the stack must be empty."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "is_valid",
+ "params": [
+  "s"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "s": "([]{})"
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "s": "([)]"
+   },
+   "output": false
+  },
+  {
+   "input": {
+    "s": ""
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "s": "(("
+   },
+   "output": false
+  }
+ ],
+ "min_size": 0,
+ "max_size": 10000,
+ "variation": {
+  "title": "Longest valid parentheses substring",
+  "hints": [
+   "Keep a stack of indices, seeded with -1 as the 'last unmatched position'.",
+   "On ')' pop; if the stack becomes empty push the current index as the new base, else the run length is i - stack[-1]."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(n)"
+  },
+  "kind": "function",
+  "entry": "longest_valid",
+  "params": [
+   "s"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "s": ")()())"
+    },
+    "output": 4
+   },
+   {
+    "input": {
+     "s": "(()"
+    },
+    "output": 2
+   },
+   {
+    "input": {
+     "s": ""
+    },
+    "output": 0
+   }
+  ],
+  "min_size": 0,
+  "max_size": 10000,
+  "covers": []
+ }
+}

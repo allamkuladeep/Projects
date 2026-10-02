@@ -1,0 +1,28 @@
+{
+ "id": 300,
+ "title": "Longest Increasing Subsequence",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/longest-increasing-subsequence",
+ "topic": "Dynamic Programming",
+ "pattern": "LIS / subsequence DP",
+ "pattern_code": "DPLIS",
+ "technique": "O(n^2) dp or patience sorting with binary search; envelopes, chains",
+ "companies": {
+  "google": 50.0,
+  "amazon": 37.5,
+  "meta": 25.0,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "lengthOfLIS",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Patience sorting: keep `tails`; for each x, bisect_left and replace (or append)."
+ ],
+ "complexity": "O(n log n)",
+ "wrapper": ""
+}

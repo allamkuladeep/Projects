@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "id": "math-fast-pow-mod",
+ "title": "Fast modular exponentiation",
+ "track": "patterns",
+ "group": "MATH",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["MATH"],
+ "covers": ["math.fast_pow_mod"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "apple", "microsoft", "amazon"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Write exp in binary: base^exp is the product of base^(2^k) over the set bits k.", "Loop while exp > 0: if the low bit is set multiply the answer by base; square base; shift exp right.", "Reduce modulo mod after every multiplication, and start from 1 % mod so mod == 1 gives 0."],
+ "complexity": {"time": "O(log exp)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "pow_mod",
+ "params": ["base", "exp", "mod"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"base": 2, "exp": 10, "mod": 1000}, "output": 24},
+  {"input": {"base": 3, "exp": 0, "mod": 7}, "output": 1},
+  {"input": {"base": 5, "exp": 3, "mod": 1}, "output": 0},
+  {"input": {"base": 7, "exp": 13, "mod": 1000000007}, "output": 889009735}
+ ],
+ "min_size": 0,
+ "max_size": 60,
+ "variation": {
+  "title": "n-th Fibonacci number mod 1e9+7 by matrix power",
+  "hints": ["[[F(n+1), F(n)], [F(n), F(n-1)]] = [[1, 1], [1, 0]]^n.", "Run the same square-and-multiply loop, but multiply 2x2 matrices mod 1e9+7."],
+  "complexity": {"time": "O(log n)", "space": "O(1)"},
+  "covers": ["math.fast_pow_mod"],
+  "kind": "function",
+  "entry": "fib_mod",
+  "params": ["n"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"n": 10}, "output": 55},
+   {"input": {"n": 0}, "output": 0},
+   {"input": {"n": 50}, "output": 586268941}
+  ],
+  "min_size": 0,
+  "max_size": 60
+ }
+}

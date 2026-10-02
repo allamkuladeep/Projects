@@ -1,0 +1,25 @@
+{
+ "id": 123,
+ "title": "Best Time to Buy and Sell Stock III",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii",
+ "topic": "Dynamic Programming",
+ "pattern": "State-machine DP (stock series)",
+ "pattern_code": "DPSTATE",
+ "technique": "States hold/cash/cooldown; k transactions; transaction fee",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 50.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "bestTimeToBuyAndSellStockIii",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

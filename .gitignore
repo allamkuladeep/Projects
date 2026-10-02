@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/progress.json
+problems/*/my_solution.py
+data/drill_progress.json
+data/drill_progress.json.tmp
+data/playground_work/

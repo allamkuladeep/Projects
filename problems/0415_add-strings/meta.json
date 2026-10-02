@@ -1,0 +1,25 @@
+{
+ "id": 415,
+ "title": "Add Strings",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/add-strings",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Math / Number handling",
+ "pattern_code": "MATH",
+ "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "addStrings",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "input": {
+   "s": "babad"
+  },
+  "output": [
+   "bab",
+   "aba"
+  ],
+  "compare": "any_of"
+ },
+ {
+  "input": {
+   "s": "cbbd"
+  },
+  "output": "bb"
+ },
+ {
+  "input": {
+   "s": "a"
+  },
+  "output": "a"
+ },
+ {
+  "input": {
+   "s": "forgeeksskeegfor"
+  },
+  "output": "geeksskeeg",
+  "hidden": true
+ },
+ {
+  "input": {
+   "s": "ac"
+  },
+  "output": [
+   "a",
+   "c"
+  ],
+  "compare": "any_of",
+  "hidden": true
+ }
+]

@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "id": "dpgrid-min-path-sum",
+ "title": "Minimum path sum (right / down moves)",
+ "track": "patterns",
+ "group": "DPGRID",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPGRID"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "dp[r][c] = grid[r][c] + min(dp[r-1][c], dp[r][c-1]); the first row and column have only one predecessor.",
+  "One row is enough: row[c] holds the value from above, row[c-1] the value from the left."
+ ],
+ "complexity": {"time": "O(m * n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "min_path_sum",
+ "params": ["grid"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"grid": [[1, 3, 1], [1, 5, 1], [4, 2, 1]]}, "output": 7},
+  {"input": {"grid": [[1, 2, 3], [4, 5, 6]]}, "output": 12},
+  {"input": {"grid": [[5]]}, "output": 5}
+ ],
+ "min_size": 1,
+ "max_size": 150,
+ "variation": {
+  "title": "Unique paths with obstacles",
+  "hints": ["Count instead of minimise: ways[c] += ways[c-1], and an obstacle cell resets ways[c] to 0."],
+  "complexity": {"time": "O(m * n)", "space": "O(n)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "unique_paths_with_obstacles",
+  "params": ["grid"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"grid": [[0, 0, 0], [0, 1, 0], [0, 0, 0]]}, "output": 2},
+   {"input": {"grid": [[0, 1], [0, 0]]}, "output": 1},
+   {"input": {"grid": [[1]]}, "output": 0}
+  ],
+  "min_size": 1,
+  "max_size": 150
+ }
+}

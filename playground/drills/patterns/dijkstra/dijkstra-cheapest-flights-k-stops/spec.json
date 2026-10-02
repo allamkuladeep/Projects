@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "dijkstra-cheapest-flights-k-stops",
+ "title": "Cheapest flights within K stops",
+ "track": "patterns",
+ "group": "DIJKSTRA",
+ "topic": "Graphs",
+ "pattern_ids": ["DIJKSTRA"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["amazon", "google", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": ["With at most k stops a route uses at most k + 1 flights: run k + 1 Bellman-Ford rounds.", "Relax every edge from a COPY of the previous round's distances, so one round adds at most one flight."],
+ "complexity": {"time": "O(k * E)", "space": "O(V)"},
+ "kind": "function",
+ "entry": "find_cheapest_price",
+ "params": ["n", "flights", "src", "dst", "k"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"n": 4, "flights": [[0, 1, 100], [1, 2, 100], [2, 0, 100], [1, 3, 600], [2, 3, 200]], "src": 0, "dst": 3, "k": 1}, "output": 700},
+  {"input": {"n": 3, "flights": [[0, 1, 100], [1, 2, 100], [0, 2, 500]], "src": 0, "dst": 2, "k": 1}, "output": 200},
+  {"input": {"n": 3, "flights": [[0, 1, 100], [1, 2, 100], [0, 2, 500]], "src": 0, "dst": 2, "k": 0}, "output": 500}
+ ],
+ "min_size": 2,
+ "max_size": 60
+}

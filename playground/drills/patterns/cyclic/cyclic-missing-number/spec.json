@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "id": "cyclic-missing-number",
+ "title": "Missing number in 0..n",
+ "track": "patterns",
+ "group": "CYCLIC",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "CYCLIC"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "meta",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Cyclic sort: value v belongs at index v. Swap nums[i] into its slot until nums[i] is home or out of range (v == n).",
+  "After placing, the first index i with nums[i] != i is the missing value; if none, the answer is n."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "missing_number",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     3,
+     0,
+     1
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "nums": [
+     0,
+     1
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "nums": [
+     9,
+     6,
+     4,
+     2,
+     3,
+     5,
+     7,
+     0,
+     1
+    ]
+   },
+   "output": 8
+  },
+  {
+   "input": {
+    "nums": []
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 15000,
+ "variation": {
+  "title": "All numbers that disappeared from 1..n",
+  "hints": [
+   "Use the sign of nums[|x| - 1] as a 'seen' flag for value |x|.",
+   "After marking, every index i that still holds a positive value means i + 1 never appeared."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(1) besides the output"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "find_disappeared",
+  "params": [
+   "nums"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "nums": [
+      4,
+      3,
+      2,
+      7,
+      8,
+      2,
+      3,
+      1
+     ]
+    },
+    "output": [
+     5,
+     6
+    ]
+   },
+   {
+    "input": {
+     "nums": [
+      1,
+      1
+     ]
+    },
+    "output": [
+     2
+    ]
+   },
+   {
+    "input": {
+     "nums": []
+    },
+    "output": []
+   }
+  ],
+  "min_size": 0,
+  "max_size": 15000
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "id": "strmatch-z-function",
+ "title": "Z-function",
+ "track": "patterns",
+ "group": "STRMATCH",
+ "topic": "Strings",
+ "pattern_ids": ["STRMATCH"],
+ "covers": ["strm.z_function"],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": ["google", "meta"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["z[i] = length of the longest common prefix of s and s[i:]. Keep the box [l, r) of the rightmost match found so far.", "Inside the box, s[i:r] equals s[i-l:r-l], so start z[i] at min(r - i, z[i - l]) and extend by direct comparison.", "Whenever i + z[i] > r, move the box to [i, i + z[i])."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "z_function",
+ "params": ["s"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "aaaaa"}, "output": [0, 4, 3, 2, 1]},
+  {"input": {"s": "aaabaab"}, "output": [0, 2, 1, 0, 2, 1, 0]},
+  {"input": {"s": ""}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 5000,
+ "variation": {
+  "title": "Smallest period of a string with the Z-function",
+  "hints": ["p is a period iff s[p:] is a prefix of s, i.e. p + z[p] == n.", "Scan p = 1, 2, ... and return the first p that satisfies it; if none, the period is n."],
+  "complexity": {"time": "O(n)", "space": "O(n)"},
+  "covers": ["strm.z_function"],
+  "kind": "function",
+  "entry": "smallest_period",
+  "params": ["s"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"s": "abcabcab"}, "output": 3},
+   {"input": {"s": "aaaa"}, "output": 1},
+   {"input": {"s": "abcd"}, "output": 4}
+  ],
+  "min_size": 1,
+  "max_size": 5000
+ }
+}

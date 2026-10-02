@@ -1,0 +1,28 @@
+{
+ "id": 71,
+ "title": "Simplify Path",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/simplify-path",
+ "topic": "Stack & Queue",
+ "pattern": "Stack (matching / simulation)",
+ "pattern_code": "STACK",
+ "technique": "Push open, pop on match; simulate collisions, undo, path segments, decode",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "meta": 75.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "simplifyPath",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "split('/'), skip '' and '.', pop on '..' if possible, push otherwise."
+ ],
+ "complexity": "O(n)",
+ "wrapper": ""
+}

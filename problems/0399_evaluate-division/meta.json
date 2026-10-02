@@ -1,0 +1,25 @@
+{
+ "id": 399,
+ "title": "Evaluate Division",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/evaluate-division",
+ "topic": "Graphs",
+ "pattern": "Union-Find (DSU)",
+ "pattern_code": "UNIONFIND",
+ "technique": "Path compression + union by rank; accounts merge, provinces, redundant edges",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "evaluateDivision",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

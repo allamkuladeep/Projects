@@ -1,0 +1,30 @@
+{
+ "id": 543,
+ "title": "Diameter of Binary Tree",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/diameter-of-binary-tree",
+ "topic": "Trees",
+ "pattern": "Tree DFS (recursive, bottom-up)",
+ "pattern_code": "TREEDFS",
+ "technique": "Return values up the recursion: depth, diameter, balanced, max path sum, subtree props",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "meta": 87.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "diameterOfBinaryTree",
+ "kind": "function",
+ "arg_types": {
+  "root": "tree"
+ },
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Post-order DFS returning height; at each node update best = max(best, hl + hr)."
+ ],
+ "complexity": "O(n)",
+ "wrapper": ""
+}

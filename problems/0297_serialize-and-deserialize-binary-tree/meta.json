@@ -1,0 +1,28 @@
+{
+ "id": 297,
+ "title": "Serialize and Deserialize Binary Tree",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree",
+ "topic": "Trees",
+ "pattern": "Construct / serialize tree",
+ "pattern_code": "TREEBUILD",
+ "technique": "Build from traversals with index map; serialize with null markers; flatten",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "meta": 25.0,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "Codec",
+ "kind": "class",
+ "arg_types": {},
+ "return_type": "tree",
+ "compare": "exact",
+ "hints": [
+  "Preorder with '#' for null and ',' separators; deserialize with an iterator."
+ ],
+ "complexity": "O(n)",
+ "wrapper": "from core.structures import to_tree, to_tree_list\n_orig_ser, _orig_de = Codec.serialize, Codec.deserialize\ndef _roundtrip(self, root_list):\n    return to_tree_list(_orig_de(self, _orig_ser(self, to_tree(root_list))))\nCodec.roundtrip = _roundtrip\n"
+}

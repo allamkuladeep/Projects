@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "id": "sortcustom-merge-sort",
+ "title": "Merge sort",
+ "track": "patterns",
+ "group": "SORTCUSTOM",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": ["SORTCUSTOM"],
+ "covers": ["sort.merge"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["microsoft", "amazon", "apple", "google"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Split in half, sort each half recursively, then merge the two sorted halves.", "Merge with two pointers: take the smaller head; on ties take from the left half to keep the sort stable.", "When one half runs out, append the rest of the other."],
+ "complexity": {"time": "O(n log n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "merge_sort",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [5, 2, 3, 1]}, "output": [1, 2, 3, 5]},
+  {"input": {"nums": []}, "output": []},
+  {"input": {"nums": [5, 1, 1, 2, 0, 0]}, "output": [0, 0, 1, 1, 2, 5]}
+ ],
+ "min_size": 0,
+ "max_size": 1500,
+ "variation": {
+  "title": "Count inversions with merge sort",
+  "hints": ["An inversion is a pair i < j with nums[i] > nums[j].", "While merging, when b[j] is taken before a[i], it is smaller than every remaining a[i:]: add len(a) - i."],
+  "complexity": {"time": "O(n log n)", "space": "O(n)"},
+  "covers": ["sort.merge"],
+  "kind": "function",
+  "entry": "count_inversions",
+  "params": ["nums"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"nums": [2, 4, 1, 3, 5]}, "output": 3},
+   {"input": {"nums": []}, "output": 0},
+   {"input": {"nums": [5, 4, 3, 2, 1]}, "output": 10}
+  ],
+  "min_size": 0,
+  "max_size": 1500
+ }
+}

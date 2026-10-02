@@ -1,0 +1,26 @@
+{
+ "id": 547,
+ "title": "Number of Provinces",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/number-of-provinces",
+ "topic": "Graphs",
+ "pattern": "Union-Find (DSU)",
+ "pattern_code": "UNIONFIND",
+ "technique": "Path compression + union by rank; accounts merge, provinces, redundant edges",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "numberOfProvinces",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

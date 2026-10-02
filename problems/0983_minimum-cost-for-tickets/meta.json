@@ -1,0 +1,24 @@
+{
+ "id": 983,
+ "title": "Minimum Cost For Tickets",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/minimum-cost-for-tickets",
+ "topic": "Dynamic Programming",
+ "pattern": "1-D DP (linear sequence)",
+ "pattern_code": "DP1D",
+ "technique": "dp[i] from dp[i-1], dp[i-2]; climbing stairs, house robber, decode ways, word break",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "minimumCostForTickets",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

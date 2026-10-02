@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "graphdfs-flood-fill",
+ "title": "Flood fill",
+ "track": "patterns",
+ "group": "GRAPHDFS",
+ "topic": "Graphs",
+ "pattern_ids": ["GRAPHDFS"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Easy",
+ "companies": ["amazon", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Remember the starting colour; if it already equals the new colour, return the image unchanged (otherwise you loop forever).", "Recolour a cell when you push it; only push neighbours that still have the starting colour."],
+ "complexity": {"time": "O(R * C)", "space": "O(R * C)"},
+ "kind": "function",
+ "entry": "flood_fill",
+ "params": ["image", "sr", "sc", "color"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"image": [[1, 1, 1], [1, 1, 0], [1, 0, 1]], "sr": 1, "sc": 1, "color": 2}, "output": [[2, 2, 2], [2, 2, 0], [2, 0, 1]]},
+  {"input": {"image": [[0, 0, 0], [0, 0, 0]], "sr": 0, "sc": 0, "color": 0}, "output": [[0, 0, 0], [0, 0, 0]]}
+ ],
+ "min_size": 1,
+ "max_size": 50
+}

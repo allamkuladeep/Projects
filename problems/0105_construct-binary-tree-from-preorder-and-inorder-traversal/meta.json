@@ -1,0 +1,28 @@
+{
+ "id": 105,
+ "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal",
+ "topic": "Trees",
+ "pattern": "Construct / serialize tree",
+ "pattern_code": "TREEBUILD",
+ "technique": "Build from traversals with index map; serialize with null markers; flatten",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "buildTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": "tree",
+ "compare": "exact",
+ "hints": [
+  "First preorder element is the root; find it in inorder (hash map of value -> index) to split left/right sizes. Recurse with index ranges, not slices."
+ ],
+ "complexity": "O(n)",
+ "wrapper": ""
+}

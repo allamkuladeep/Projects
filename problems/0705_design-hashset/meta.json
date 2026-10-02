@@ -1,0 +1,23 @@
+{
+ "id": 705,
+ "title": "Design HashSet",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/design-hashset",
+ "topic": "Design & Simulation",
+ "pattern": "Data-structure Design",
+ "pattern_code": "DESIGN",
+ "technique": "HashMap + doubly linked list (LRU/LFU), TreeMap/binary-search by time, O(1) random",
+ "companies": {
+  "google": 12.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "designHashset",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

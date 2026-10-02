@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DSA Practice · FAANG + Microsoft</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js"></script>
+<link rel="stylesheet" href="/playground/playground.css">
+<style>
+:root{--bg:#0f1115;--panel:#171a21;--panel2:#1e222b;--border:#2a2f3a;--text:#e6e8ee;--muted:#8b93a7;--accent:#4f8cff;--green:#2ecc71;--red:#ff5c5c;--yellow:#f5c542;--orange:#ff9f43}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{display:flex;align-items:center;gap:18px;padding:10px 18px;background:var(--panel);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:5}
+header h1{font-size:16px;margin:0;letter-spacing:.3px}header nav a{margin-right:14px;color:var(--muted);font-weight:600}header nav a.active{color:var(--text)}
+#next-btn{margin-left:auto}
+main{padding:18px;max-width:1500px;margin:0 auto}
+.btn{background:var(--panel2);border:1px solid var(--border);color:var(--text);padding:7px 13px;border-radius:7px;cursor:pointer;font-weight:600;font-size:13px}
+.btn:hover{border-color:var(--accent)}.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}.btn.green{background:#1f7a46;border-color:#1f7a46;color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+select,input[type=text],textarea{background:var(--panel2);border:1px solid var(--border);color:var(--text);padding:6px 9px;border-radius:7px;font-size:13px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:14px}
+.grid{display:grid;gap:14px}.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.g2{grid-template-columns:1fr 1fr}
+.kpi .n{font-size:28px;font-weight:700}.kpi .l{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+.bar{height:8px;background:var(--panel2);border-radius:4px;overflow:hidden}.bar>i{display:block;height:100%;background:var(--green)}
+table{width:100%;border-collapse:collapse}th,td{padding:7px 9px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.5px;cursor:pointer;user-select:none;white-space:nowrap}
+tr.row{cursor:pointer}tr.row:hover{background:var(--panel2)}
+.tag{display:inline-block;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:700;margin-right:4px;white-space:nowrap}
+.Easy{background:#163d2a;color:#5fe3a1}.Medium{background:#4a3b12;color:#ffd166}.Hard{background:#4a1c1c;color:#ff8a8a}
+.t1{background:#1f3b63;color:#9cc4ff}.t2{background:#27314a;color:#b7c4e6}.t3{background:#2b2b35;color:#c7c7d1}.t4{background:#2b2b35;color:#9a9aa5}
+.st-solved{color:var(--green)}.st-attempted{color:var(--yellow)}.st-review{color:var(--orange)}.st-todo{color:var(--muted)}
+.co{font-size:11px;color:var(--muted)}.co b{color:var(--text)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.filters input[type=text]{min-width:220px}
+.hidden{display:none!important}
+/* problem page */
+.split{display:grid;grid-template-columns:minmax(380px,46%) 1fr;gap:14px;align-items:start}
+@media(max-width:1000px){.split{grid-template-columns:1fr}}
+.statement{max-height:calc(100vh - 150px);overflow:auto}
+.statement h1{font-size:20px;margin:0 0 6px}.statement h3{font-size:14px;margin:14px 0 6px;color:var(--muted)}
+.statement pre{background:#0b0d12;border:1px solid var(--border);padding:10px;border-radius:7px;overflow:auto;font-size:13px}
+.statement code{background:#0b0d12;padding:1px 5px;border-radius:4px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px}
+.statement pre code{background:none;padding:0}
+.statement blockquote{border-left:3px solid var(--accent);margin:8px 0;padding:4px 12px;color:var(--muted)}
+.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.CodeMirror{height:460px;border:1px solid var(--border);border-radius:8px;font-size:13.5px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+textarea.fallback{width:100%;height:460px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+.results{margin-top:10px}.tc{border:1px solid var(--border);border-radius:8px;padding:9px 11px;margin-bottom:8px;background:var(--panel2);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;white-space:pre-wrap;word-break:break-word}
+.tc.pass{border-left:4px solid var(--green)}.tc.fail{border-left:4px solid var(--red)}
+.summary{font-weight:700;font-size:15px;margin:6px 0}
+.hint{border:1px dashed var(--border);border-radius:8px;padding:8px 11px;margin:6px 0;color:#d6dae5}
+.timer{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--muted)}
+.muted{color:var(--muted)}.small{font-size:12px}
+.pill{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:2px 9px;font-size:11px;color:var(--muted);margin:2px 3px 2px 0;cursor:pointer}
+.pill.on{border-color:var(--accent);color:var(--text)}
+.heat{display:grid;grid-template-columns:repeat(30,1fr);gap:3px}.heat i{display:block;aspect-ratio:1;border-radius:2px;background:var(--panel2)}
+.patrow{display:grid;grid-template-columns:230px 1fr 70px;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid var(--border);cursor:pointer}
+.patrow:hover{background:var(--panel2)}
+.toast{position:fixed;bottom:18px;right:18px;background:var(--panel2);border:1px solid var(--border);padding:10px 14px;border-radius:8px;opacity:0;transition:.25s}.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <h1>DSA Practice</h1>
+  <nav><a href="#/dashboard" data-nav="dashboard">Dashboard</a><a href="#/problems" data-nav="problems">Problems</a><a href="#/companies" data-nav="companies">Companies</a><a href="#/patterns" data-nav="patterns">Patterns</a><a href="#/playground" data-nav="playground">Playground</a></nav>
+  <button id="next-btn" class="btn primary" onclick="goNext()">▶ Next problem</button>
+</header>
+<main id="app"></main>
+<div id="toast" class="toast"></div>
+
+<script>
+// ------------------------------------------------------------------ state & utils
+const S = { problems: [], patterns: {}, companies: [], filters: JSON.parse(localStorage.getItem('filters') || '{}'), sort: {key: 'score', dir: -1} };
+const $ = (s, el=document) => el.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const api = async (url, body) => { const r = await fetch(url, body ? {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)} : {}); const j = await r.json(); if (!r.ok) throw new Error(j.error || r.statusText); return j; };
+const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'), 1800); };
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const fmtTime = s => s >= 3600 ? `${Math.floor(s/3600)}h ${Math.floor(s%3600/60)}m` : `${Math.floor(s/60)}m`;
+const CO_SHORT = {google:'G', amazon:'Amz', meta:'Meta', apple:'Apl', microsoft:'MS'};
+
+// minimal markdown -> html (headers, code fences, inline code, bold/italic, blockquote, lists, links)
+function md(src){
+  const lines = src.split('\n'); let out = '', inCode = false, inList = false, inQuote = false;
+  const inline = t => esc(t).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\*([^*]+)\*/g,'<i>$1</i>').replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank">$1</a>');
+  const closeAll = () => { if (inList) { out += '</ol>'; inList = false; } if (inQuote) { out += '</blockquote>'; inQuote = false; } };
+  for (const raw of lines){
+    if (raw.startsWith('```')) { if (inCode) { out += '</code></pre>'; inCode = false; } else { closeAll(); out += '<pre><code>'; inCode = true; } continue; }
+    if (inCode) { out += esc(raw) + '\n'; continue; }
+    const q = raw.match(/^>\s?(.*)$/); if (q) { if (inList) { out += '</ol>'; inList = false; } if (!inQuote) { out += '<blockquote>'; inQuote = true; } out += inline(q[1]) + '<br>'; continue; } else if (inQuote) { out += '</blockquote>'; inQuote = false; }
+    const li = raw.match(/^(\d+)\.\s+(.*)$/) || raw.match(/^[-•]\s+(.*)$/); if (li) { if (!inList) { out += '<ol>'; inList = true; } out += '<li>' + inline(li[li.length-1]) + '</li>'; continue; } else if (inList) { out += '</ol>'; inList = false; }
+    const h = raw.match(/^(#{1,3})\s+(.*)$/); if (h) { out += `<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`; continue; }
+    if (raw.trim() === '') { out += '<div style="height:6px"></div>'; continue; }
+    out += '<p style="margin:4px 0">' + inline(raw) + '</p>';
+  }
+  if (inCode) out += '</code></pre>'; closeAll(); return out;
+}
+
+async function loadAll(){ const d = await api('/api/problems'); S.problems = d.problems; S.patterns = d.patterns; S.companies = d.companies; }
+
+// ------------------------------------------------------------------ router
+window.addEventListener('hashchange', route); window.addEventListener('load', async () => { await loadAll(); route(); });
+let ROUTE_GEN = 0;
+async function route(){
+  ROUTE_GEN++;
+  $('#app').classList.remove('pg-wide'); if (window.PG) PG.leave();
+  const h = location.hash || '#/dashboard'; const [_, view, arg] = h.split('/');
+  document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === view));
+  if (view === 'playground') return PG.renderPicker();
+  if (view === 'drill') return PG.renderDrill(decodeURIComponent(arg || ''));
+  if (view === 'problem') return renderProblem(+arg);
+  const gen = ++ROUTE_GEN; await loadAll(); if (gen !== ROUTE_GEN) return;   // a newer navigation won the race
+  if (view === 'problems') return renderList();
+  if (view === 'companies') return renderCompanies();
+  if (view === 'patterns') return renderPatterns();
+  return renderDashboard();
+}
+async function goNext(){ const co = S.filters.company || ''; const d = await api('/api/next' + (co ? `?company=${co}` : '')); const p = d.review[0] || d.next[0]; if (!p) return toast('Nothing left with tests — add some!'); location.hash = `#/problem/${p.id}`; }
+
+// ------------------------------------------------------------------ dashboard
+async function renderDashboard(){
+  const gen = ROUTE_GEN; const s = await api('/api/stats'); const app = $('#app');
+  const pct = (a,b) => b ? Math.round(100*a/b) : 0;
+  const days = []; for (let i = 29; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate()-i); days.push(d.toISOString().slice(0,10)); }
+  const maxRuns = Math.max(1, ...days.map(d => (s.activity[d]||{}).runs||0));
+  const nextD = await api('/api/next'); if (gen !== ROUTE_GEN) return;
+  app.innerHTML = `
+  <div class="grid g4">
+    <div class="card kpi"><div class="l">Solved</div><div class="n">${s.solved} <span class="muted" style="font-size:14px">/ ${s.total}</span></div><div class="bar"><i style="width:${pct(s.solved,s.total)}%"></i></div></div>
+    <div class="card kpi"><div class="l">Runnable now (with tests)</div><div class="n">${s.with_tests}</div><div class="small muted">rest are stubs — add tests any time</div></div>
+    <div class="card kpi"><div class="l">Time practised</div><div class="n">${fmtTime(s.time_spent_s)}</div><div class="small muted">timer runs while a problem is open</div></div>
+    <div class="card kpi"><div class="l">By difficulty</div>${['Easy','Medium','Hard'].map(d => { const x = s.by_difficulty[d]||{total:0,solved:0}; return `<div class="small"><span class="tag ${d}">${d}</span>${x.solved}/${x.total}</div>`; }).join('')}</div>
+  </div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card"><h3 style="margin:0 0 8px">Up next</h3>
+      ${nextD.review.length ? `<div class="small muted" style="margin-bottom:4px">Due for review (marked review / low confidence)</div>` + nextD.review.map(p=>rowMini(p)).join('') : ''}
+      <div class="small muted" style="margin:8px 0 4px">Highest-value unsolved</div>${nextD.next.slice(0,7).map(p=>rowMini(p)).join('') || '<div class="muted">All runnable problems solved 🎉</div>'}
+    </div>
+    <div class="card"><h3 style="margin:0 0 8px">By company (solved / in their list)</h3>
+      ${S.companies.map(c => { const x = s.by_company[c]; return `<div class="patrow" onclick="location.hash='#/problems';setFilter('company','${c}')"><b>${cap(c)}</b><div class="bar"><i style="width:${pct(x.solved,x.total)}%"></i></div><span class="small">${x.solved}/${x.total}</span></div>`; }).join('')}
+      <h3 style="margin:14px 0 8px">By tier</h3>
+      ${[1,2,3,4].map(t => { const x = s.by_tier[t]||{total:0,solved:0}; return `<div class="patrow" onclick="location.hash='#/problems';setFilter('tier','${t}')"><span><span class="tag t${t}">Tier ${t}</span>${tierLabel(t)}</span><div class="bar"><i style="width:${pct(x.solved,x.total)}%"></i></div><span class="small">${x.solved}/${x.total}</span></div>`; }).join('')}
+    </div>
+  </div>
+  <div class="card" style="margin-top:14px"><h3 style="margin:0 0 8px">Last 30 days</h3><div class="heat">${days.map(d => { const a = s.activity[d]; const v = a ? a.runs/maxRuns : 0; return `<i title="${d}: ${a?a.runs:0} runs, ${a?a.passed:0} passed" style="background:${v ? `rgba(46,204,113,${0.25+0.75*v})` : ''}"></i>`; }).join('')}</div></div>
+  ${window.PG ? PG.dashboardCard(s.playground) : ''}
+  <div class="card" style="margin-top:14px"><h3 style="margin:0 0 8px">Pattern coverage — weakest first</h3>
+    ${Object.entries(s.by_pattern).sort((a,b)=> (a[1].solved/a[1].total) - (b[1].solved/b[1].total) || b[1].total - a[1].total).map(([name,x]) => `<div class="patrow" onclick="location.hash='#/problems';setFilter('pattern',${JSON.stringify(name).replace(/"/g,'&quot;')})"><span><span class="small muted">${x.topic} · </span>${name}</span><div class="bar"><i style="width:${pct(x.solved,x.total)}%"></i></div><span class="small">${x.solved}/${x.total}</span></div>`).join('')}
+  </div>`;
+}
+const tierLabel = t => ({1:'asked at all 5',2:'4 of 5 companies',3:'3 of 5 companies',4:'pattern / company pick'})[t];
+const rowMini = p => `<div class="patrow" onclick="location.hash='#/problem/${p.id}'"><span>${p.id}. ${esc(p.title)}</span><span class="small muted">${p.pattern}</span><span class="tag ${p.difficulty}">${p.difficulty}</span></div>`;
+
+// ------------------------------------------------------------------ list
+function setFilter(k, v){ S.filters[k] = v; localStorage.setItem('filters', JSON.stringify(S.filters)); if ((location.hash||'').startsWith('#/problems')) renderList(); }
+function renderList(){
+  const f = S.filters; const app = $('#app');
+  const topics = [...new Set(S.problems.map(p=>p.topic))];
+  const pats = [...new Set(S.problems.filter(p => !f.topic || p.topic === f.topic).map(p=>p.pattern))].sort();
+  let rows = S.problems.filter(p =>
+    (!f.company || p.companies[f.company]) && (!f.tier || String(p.tier) === f.tier) && (!f.diff || p.difficulty === f.diff) &&
+    (!f.topic || p.topic === f.topic) && (!f.pattern || p.pattern === f.pattern) && (!f.status || p.status === f.status) &&
+    (!f.tests || p.has_tests) && (!f.q || (p.title + ' ' + p.id).toLowerCase().includes(f.q.toLowerCase())));
+  const k = S.sort.key, dir = S.sort.dir;
+  rows.sort((a,b) => { let x = k === 'company' ? (a.companies[f.company]||0) : a[k], y = k === 'company' ? (b.companies[f.company]||0) : b[k]; if (typeof x === 'string') return dir * x.localeCompare(y); return dir * ((x??0) - (y??0)); });
+  const sel = (name, opts, label) => `<select onchange="setFilter('${name}', this.value)"><option value="">${label}</option>${opts.map(o => `<option value="${esc(o.v??o)}" ${String(f[name])===String(o.v??o)?'selected':''}>${esc(o.l??o)}</option>`).join('')}</select>`;
+  app.innerHTML = `
+  <div class="filters">
+    <input type="text" placeholder="Search title or #" value="${esc(f.q||'')}" oninput="setFilter('q', this.value)">
+    ${sel('company', S.companies.map(c=>({v:c,l:cap(c)})), 'All companies')}
+    ${sel('tier', [1,2,3,4].map(t=>({v:t,l:'Tier '+t+' — '+tierLabel(t)})), 'All tiers')}
+    ${sel('diff', ['Easy','Medium','Hard'], 'Any difficulty')}
+    ${sel('topic', topics, 'All topics')}
+    ${sel('pattern', pats, 'All patterns')}
+    ${sel('status', [{v:'todo',l:'Not started'},{v:'attempted',l:'Attempted'},{v:'solved',l:'Solved'},{v:'review',l:'Review'}], 'Any status')}
+    <label class="small"><input type="checkbox" ${f.tests?'checked':''} onchange="setFilter('tests', this.checked)"> runnable only</label>
+    <button class="btn" onclick="S.filters={};localStorage.removeItem('filters');renderList()">Clear</button>
+    <span class="muted small">${rows.length} problems</span>
+  </div>
+  <div class="card" style="padding:0;overflow:auto"><table>
+    <thead><tr>${[['id','#'],['title','Problem'],['difficulty','Diff'],['pattern','Pattern'],['tier','Tier'],['score','Score'],[f.company?'company':'score', f.company ? cap(f.company)+' %' : 'Companies'],['status','Status'],['attempts','Tries']].map(([key,l]) => `<th onclick="sortBy('${key}')">${l}${S.sort.key===key?(S.sort.dir<0?' ▼':' ▲'):''}</th>`).join('')}</tr></thead>
+    <tbody>${rows.map(p => `<tr class="row" onclick="location.hash='#/problem/${p.id}'">
+      <td class="muted">${p.id}</td><td><b>${esc(p.title)}</b>${p.has_tests?'':' <span class="muted small" title="stub: no tests yet">(stub)</span>'}${p.note?' <span title="'+esc(p.note)+'">💬</span>':''}</td>
+      <td><span class="tag ${p.difficulty}">${p.difficulty}</span></td><td class="small">${esc(p.pattern)}</td><td><span class="tag t${p.tier}">T${p.tier}</span></td><td class="muted">${p.score}</td>
+      <td class="co">${f.company ? `<b>${p.companies[f.company]||0}%</b>` : Object.entries(p.companies).sort((a,b)=>b[1]-a[1]).map(([c,v]) => `<b>${CO_SHORT[c]}</b> ${v}`).join(' · ')}</td>
+      <td class="st-${p.status}">${p.status === 'todo' ? '—' : p.status}${p.confidence ? ' ★'.repeat(p.confidence) : ''}</td><td class="muted">${p.attempts||''}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function sortBy(k){ if (S.sort.key === k) S.sort.dir *= -1; else S.sort = {key:k, dir: ['title','difficulty','pattern','status'].includes(k) ? 1 : -1}; renderList(); }
+
+// ------------------------------------------------------------------ companies & patterns
+function renderCompanies(){
+  $('#app').innerHTML = `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">${S.companies.map(c => {
+    const lst = S.problems.filter(p => p.companies[c]).sort((a,b) => b.companies[c] - a.companies[c] || b.score - a.score);
+    const solved = lst.filter(p => p.status === 'solved' || p.status === 'review').length;
+    return `<div class="card"><h3 style="margin:0 0 4px">${cap(c)} <span class="muted small">${solved}/${lst.length} solved</span></h3><div class="bar" style="margin-bottom:8px"><i style="width:${lst.length?Math.round(100*solved/lst.length):0}%"></i></div>
+      <div class="small muted" style="margin-bottom:6px">Top 25 by 6-month LeetCode frequency</div>
+      ${lst.slice(0,25).map(p => `<div class="patrow" style="grid-template-columns:1fr 50px 24px" onclick="location.hash='#/problem/${p.id}'"><span class="st-${p.status}">${p.id}. ${esc(p.title)}</span><span class="small muted">${p.companies[c]}%</span><span>${p.status==='solved'?'✓':''}</span></div>`).join('')}
+      <div style="margin-top:8px"><button class="btn" onclick="location.hash='#/problems';setFilter('company','${c}')">See all ${lst.length} →</button></div></div>`; }).join('')}</div>`;
+}
+function renderPatterns(){
+  const groups = {};
+  for (const p of S.problems) (groups[p.topic] ??= {})[p.pattern] ??= {tech: p.technique, items: []}, groups[p.topic][p.pattern].items.push(p);
+  $('#app').innerHTML = Object.entries(groups).map(([topic, pats]) => `<div class="card" style="margin-bottom:14px"><h3 style="margin:0 0 8px">${esc(topic)}</h3>
+    ${Object.entries(pats).map(([name, g]) => { const solved = g.items.filter(p=>p.status==='solved'||p.status==='review').length; g.items.sort((a,b)=>b.score-a.score);
+      return `<div style="padding:8px 0;border-bottom:1px solid var(--border)"><div style="display:flex;gap:10px;align-items:center"><b style="min-width:260px">${esc(name)}</b><div class="bar" style="flex:1"><i style="width:${Math.round(100*solved/g.items.length)}%"></i></div><span class="small muted">${solved}/${g.items.length}</span></div>
+        <div class="small muted" style="margin:3px 0 5px">${esc(g.tech)}</div>
+        <div>${g.items.map(p => `<span class="pill ${p.status==='solved'?'on':''}" onclick="location.hash='#/problem/${p.id}'" title="${esc(p.difficulty)} · score ${p.score}${p.has_tests?'':' · stub'}">${p.id} ${esc(p.title)}${p.has_tests?'':' ·'}</span>`).join('')}</div></div>`; }).join('')}</div>`).join('');
+}
+
+// ------------------------------------------------------------------ problem page
+let ED = null, TIMER = null, T0 = 0, HINT_I = 0, CUR = null;
+async function renderProblem(pid){
+  clearInterval(TIMER); const p = await api(`/api/problem/${pid}`); CUR = p;
+  const idx = S.problems.findIndex(x => x.id === pid); const prev = S.problems[idx-1], next = S.problems[idx+1];
+  const pr = p.progress || {}; HINT_I = 0;
+  $('#app').innerHTML = `
+  <div class="toolbar">
+    <a href="#/problems" class="btn">← List</a>
+    ${prev ? `<a href="#/problem/${prev.id}" class="btn" title="${esc(prev.title)}">‹ ${prev.id}</a>` : ''}${next ? `<a href="#/problem/${next.id}" class="btn" title="${esc(next.title)}">${next.id} ›</a>` : ''}
+    <span class="tag ${p.difficulty}">${p.difficulty}</span><span class="tag t${p.tier}">Tier ${p.tier}</span>
+    <span class="co">${Object.entries(p.companies).sort((a,b)=>b[1]-a[1]).map(([c,v]) => `<b>${cap(c)}</b> ${v}%`).join(' · ') || 'pattern pick'}</span>
+    <a href="${p.url}" target="_blank" class="small">LeetCode ↗</a>
+    <span style="margin-left:auto" class="timer" id="timer">00:00</span>
+    <select id="status" onchange="saveMeta()"><option value="todo">Not started</option><option value="attempted">Attempted</option><option value="solved">Solved</option><option value="review">Needs review</option></select>
+    <select id="conf" onchange="saveMeta()" title="Confidence"><option value="">confidence…</option><option value="1">★ needed solution</option><option value="2">★★ got there with hints</option><option value="3">★★★ clean, could redo cold</option></select>
+  </div>
+  <div class="split">
+    <div class="card statement" id="statement">${md(p.statement)}
+      ${p.note ? `<div class="hint" style="border-style:solid;border-color:#3b4a6b"><b>What 2026 candidates reported:</b> ${esc(p.note)}</div>` : ''}
+      <h3>Pattern</h3><div class="small"><b>${esc(p.pattern)}</b> — ${esc(p.technique)}</div>
+      ${p.complexity ? `<div class="small muted" style="margin-top:4px">Target complexity: ${esc(p.complexity)}</div>` : ''}
+      ${p.hints.length ? `<h3>Hints</h3><div id="hints"></div><button class="btn" id="hint-btn" onclick="showHint()">Show hint 1 of ${p.hints.length}</button>` : ''}
+      ${p.has_reference ? `<h3>Reference solution</h3><button class="btn" onclick="showRef(${pid})">Reveal (sets confidence to ★ unless already solved)</button><div id="ref"></div>` : ''}
+      <h3>Notes</h3><textarea id="notes" style="width:100%;height:70px" placeholder="Your takeaways, the trick, what you got wrong…" onchange="saveMeta()">${esc(pr.notes||'')}</textarea>
+      <div class="small muted" style="margin-top:8px">Folder: <code>problems/${esc(p.folder)}</code> · attempts ${pr.attempts||0} · ${pr.solved_at ? 'solved '+pr.solved_at.slice(0,10) : 'not solved yet'}</div>
+    </div>
+    <div>
+      <div class="toolbar">
+        <button class="btn green" id="run" onclick="runCode()" ${p.has_tests?'':'disabled title="No tests yet — see the statement for how to add them"'}>▶ Run tests ${p.n_tests?`(${p.n_tests})`:''}</button>
+        <button class="btn" onclick="saveCode()">Save</button>
+        <button class="btn" onclick="resetCode()">Reset to template</button>
+        <span class="small muted">Ctrl/Cmd+Enter runs · ${p.has_tests ? `${p.samples.length} sample + ${p.n_tests - p.samples.length} hidden tests` : 'stub problem (no tests)'}</span>
+      </div>
+      <div id="editor-wrap"></div>
+      <div class="results" id="results">${p.samples.length ? `<div class="small muted">Sample tests</div>` + p.samples.map(t => `<div class="tc">in: ${esc(JSON.stringify(t.input))}\nexpected: ${esc(JSON.stringify(t.output))}${t.compare?`   (compare: ${t.compare})`:''}</div>`).join('') : ''}</div>
+    </div>
+  </div>`;
+  $('#status').value = pr.status || 'todo'; $('#conf').value = pr.confidence || '';
+  mountEditor(p.user_code || p.template);
+  T0 = Date.now(); TIMER = setInterval(() => { const s = Math.floor((Date.now()-T0)/1000); $('#timer').textContent = `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`; }, 1000);
+}
+function mountEditor(code){
+  const wrap = $('#editor-wrap');
+  if (window.CodeMirror) { ED = CodeMirror(wrap, {value: code, mode: 'python', theme: 'material-darker', lineNumbers: true, indentUnit: 4, matchBrackets: true, autoCloseBrackets: true, extraKeys: {'Ctrl-Enter': runCode, 'Cmd-Enter': runCode, Tab: cm => cm.execCommand('indentMore'), 'Shift-Tab': cm => cm.execCommand('indentLess')}}); }
+  else { wrap.innerHTML = `<textarea class="fallback" id="ta">${esc(code)}</textarea>`; ED = {getValue: () => $('#ta').value, setValue: v => $('#ta').value = v}; $('#ta').addEventListener('keydown', e => { if ((e.ctrlKey||e.metaKey) && e.key === 'Enter') runCode(); }); }
+}
+const elapsed = () => Math.floor((Date.now()-T0)/1000);
+async function saveCode(){ await api(`/api/problem/${CUR.id}/save`, {code: ED.getValue()}); toast('Saved'); }
+async function resetCode(){ if (confirm('Replace your code with the starter template?')) { ED.setValue(CUR.template); await saveCode(); } }
+async function saveMeta(){ const body = {status: $('#status').value, notes: $('#notes').value}; const c = $('#conf').value; body.confidence = c ? +c : null; await api(`/api/problem/${CUR.id}/save`, body); toast('Progress saved'); }
+function showHint(){ const h = CUR.hints; if (HINT_I >= h.length) return; $('#hints').insertAdjacentHTML('beforeend', `<div class="hint">💡 ${esc(h[HINT_I])}</div>`); HINT_I++; const b = $('#hint-btn'); if (HINT_I >= h.length) b.classList.add('hidden'); else b.textContent = `Show hint ${HINT_I+1} of ${h.length}`; }
+async function showRef(pid){ const d = await api(`/api/problem/${pid}/reference`); $('#ref').innerHTML = `<pre><code>${esc(d.code)}</code></pre><button class="btn" onclick="ED.setValue(${JSON.stringify(d.code).replace(/"/g,'&quot;')})">Load into editor</button>`; if ((CUR.progress||{}).status !== 'solved') { $('#conf').value = '1'; await api(`/api/problem/${pid}/save`, {confidence: 1}); } }
+async function runCode(){
+  const btn = $('#run'); if (!btn || btn.disabled) return; btn.disabled = true; btn.textContent = 'Running…';
+  const res = $('#results'); res.innerHTML = '<div class="muted">Running in a sandboxed Python process…</div>';
+  try {
+    const r = await api(`/api/problem/${CUR.id}/run`, {code: ED.getValue(), elapsed_s: elapsed()}); T0 = Date.now();
+    if (r.status !== 'ok') { res.innerHTML = `<div class="summary" style="color:var(--red)">${r.status === 'timeout' ? '⏱ Time limit exceeded' : '💥 Error'}</div><div class="tc fail">${esc(r.error||'')}</div>`; }
+    else {
+      const ok = r.passed === r.total;
+      res.innerHTML = `<div class="summary" style="color:${ok?'var(--green)':'var(--red)'}">${ok ? '✅ Accepted' : '❌ Wrong answer'} — ${r.passed}/${r.total} passed · ${r.wall_ms} ms</div>` +
+        r.results.map(t => `<div class="tc ${t.passed?'pass':'fail'}"><b>Test ${t.index+1}${t.hidden?' (hidden)':''}</b> — ${t.passed?'passed':'FAILED'} · ${t.ms} ms\n` +
+          (t.hidden && t.passed ? '' : `in:       ${esc(JSON.stringify(t.input))}\nexpected: ${esc(JSON.stringify(t.expected))}\n${t.error ? 'error:\n' + esc(t.error) : 'got:      ' + esc(JSON.stringify(t.got))}${t.stdout ? '\nstdout: ' + esc(t.stdout) : ''}`) + `</div>`).join('');
+      if (ok && r.progress) { $('#status').value = r.progress.status; S.problems.find(x=>x.id===CUR.id).status = r.progress.status; toast('Solved! 🎉 Rate your confidence →'); }
+    }
+  } catch (e) { res.innerHTML = `<div class="tc fail">${esc(e.message)}</div>`; }
+  btn.disabled = false; btn.textContent = `▶ Run tests (${CUR.n_tests})`;
+}
+</script>
+<script src="/playground/editor.js"></script>
+<script src="/playground/playground.js"></script>
+</body>
+</html>

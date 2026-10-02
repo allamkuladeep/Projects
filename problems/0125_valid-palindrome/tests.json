@@ -1,0 +1,34 @@
+[
+ {
+  "input": {
+   "s": "A man, a plan, a canal: Panama"
+  },
+  "output": true
+ },
+ {
+  "input": {
+   "s": "race a car"
+  },
+  "output": false
+ },
+ {
+  "input": {
+   "s": " "
+  },
+  "output": true
+ },
+ {
+  "input": {
+   "s": "0P"
+  },
+  "output": false,
+  "hidden": true
+ },
+ {
+  "input": {
+   "s": "ab_a"
+  },
+  "output": true,
+  "hidden": true
+ }
+]

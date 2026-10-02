@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "id": "ds-lru-recency-order",
+ "title": "LRU cache from scratch: delete and recency order",
+ "track": "ds",
+ "group": "DS_LRU",
+ "topic": "Caches",
+ "pattern_ids": ["DESIGN", "LLBASIC"],
+ "covers": ["lru.hashmap_dll", "lru.get_put", "lru.eviction"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["amazon", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Write the two list primitives first: unlink(node) and push_front(node). Every operation is built from them.",
+  "keys() walks from head.next to tail, which is most recent to least recent.",
+  "delete removes the key from both the map and the list; it is not a use and evicts nothing."
+ ],
+ "complexity": {"time": "O(1) per op, O(n) keys", "space": "O(capacity)"},
+ "kind": "class",
+ "entry": "LRUCache",
+ "methods": ["get", "put", "delete", "keys"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["LRUCache", "put", "put", "put", "keys", "get", "keys", "delete", "put", "put", "keys", "delete"],
+             "args": [[3], [1, 1], [2, 2], [3, 3], [], [1], [], [3], [4, 4], [5, 5], [], [3]]},
+   "output": [null, null, null, null, [3, 2, 1], 1, [1, 3, 2], true, null, null, [5, 4, 1], false],
+   "note": "After delete(3) there is room for 4; put(5) then evicts 2, the least recently used."},
+  {"input": {"ops": ["LRUCache", "keys", "put", "put", "keys", "get"],
+             "args": [[1], [], [7, 1], [8, 2], [], [7]]},
+   "output": [null, [], null, null, [8], -1]}
+ ],
+ "min_size": 0,
+ "max_size": 1500
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "id": "ds-fenwick-range-sum",
+ "title": "Fenwick tree: assign a value, range sum",
+ "track": "ds",
+ "group": "DS_FENWICK",
+ "topic": "Range Queries",
+ "pattern_ids": ["SEGTREE"],
+ "covers": ["fenwick.range_query", "fenwick.point_update", "fenwick.prefix_query"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "meta", "amazon", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "A BIT only knows how to add. Turn set(i, val) into add(i, val - nums[i]) and keep a plain copy of nums.",
+  "sum(l, r) = prefix(r) - prefix(l - 1), where prefix(-1) = 0.",
+  "Build in O(n): tree[j] += nums[j-1]; then push tree[j] into tree[j + (j & -j)] if that index exists."
+ ],
+ "complexity": {"time": "O(n) build, O(log n) per op", "space": "O(n)"},
+ "kind": "class",
+ "entry": "NumArray",
+ "methods": ["update", "sum_range"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["NumArray", "sum_range", "update", "sum_range", "sum_range"],
+             "args": [[[1, 3, 5]], [0, 2], [1, 2], [0, 2], [1, 1]]},
+   "output": [null, 9, null, 8, 2]},
+  {"input": {"ops": ["NumArray", "sum_range", "update", "update", "sum_range", "sum_range"],
+             "args": [[[-2, 0, 3, -5, 2, -1]], [2, 5], [3, 5], [3, 5], [0, 5], [3, 3]]},
+   "output": [null, -1, null, null, 7, 5],
+   "note": "Setting the same value twice must not double-count."}
+ ],
+ "min_size": 0,
+ "max_size": 600,
+ "variation": {
+  "title": "Count inversions with a Fenwick tree",
+  "hints": [
+   "Compress values to ranks 1..k. Scan left to right; before adding nums[i], count how many earlier values are strictly greater.",
+   "Earlier-and-greater = (elements seen so far) - prefix(rank(nums[i]))."
+  ],
+  "complexity": {"time": "O(n log n)", "space": "O(n)"},
+  "covers": ["fenwick.point_update", "fenwick.prefix_query"],
+  "kind": "function",
+  "entry": "count_inversions",
+  "params": ["nums"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"nums": [3, 1, 2, 5, 4]}, "output": 3, "note": "(3,1), (3,2), (5,4)."},
+   {"input": {"nums": [2, 2, 1]}, "output": 2},
+   {"input": {"nums": []}, "output": 0}
+  ],
+  "min_size": 0,
+  "max_size": 5000
+ }
+}

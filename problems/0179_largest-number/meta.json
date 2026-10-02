@@ -1,0 +1,25 @@
+{
+ "id": 179,
+ "title": "Largest Number",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/largest-number",
+ "topic": "Arrays & Hashing",
+ "pattern": "Sorting & custom comparators",
+ "pattern_code": "SORTCUSTOM",
+ "technique": "Sort by key/comparator; bucket/counting sort; Dutch flag 3-way partition",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "microsoft": 50.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "largestNumber",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

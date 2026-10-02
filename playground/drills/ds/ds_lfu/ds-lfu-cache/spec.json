@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "id": "ds-lfu-cache",
+ "title": "LFU cache with O(1) get and put",
+ "track": "ds",
+ "group": "DS_LFU",
+ "topic": "Caches",
+ "pattern_ids": ["DESIGN"],
+ "covers": ["lfu.get_put", "lfu.freq_buckets", "lfu.lru_tiebreak"],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": ["amazon", "google", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Keep key -> (value, freq) and freq -> keys in recency order (an OrderedDict or a DLL per frequency).",
+  "A use moves the key from bucket f to the most-recent end of bucket f + 1. If bucket f empties and f was the minimum, the minimum becomes f + 1.",
+  "A brand-new key always has frequency 1, so after inserting it the minimum frequency is 1."
+ ],
+ "complexity": {"time": "O(1) per op", "space": "O(capacity)"},
+ "kind": "class",
+ "entry": "LFUCache",
+ "methods": ["get", "put"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["LFUCache", "put", "put", "get", "put", "get", "get", "put", "get", "get", "get"],
+             "args": [[2], [1, 1], [2, 2], [1], [3, 3], [2], [3], [4, 4], [1], [3], [4]]},
+   "output": [null, null, null, 1, null, -1, 3, null, -1, 3, 4],
+   "note": "put(4): keys 1 and 3 both have frequency 2; key 1 was used less recently, so it is evicted."},
+  {"input": {"ops": ["LFUCache", "put", "put", "get", "put", "get", "get"],
+             "args": [[1], [1, 10], [1, 11], [1], [2, 20], [1], [2]]},
+   "output": [null, null, null, 11, null, -1, 20]}
+ ],
+ "min_size": 0,
+ "max_size": 1500,
+ "variation": {
+  "title": "LFU cache with delete",
+  "hints": ["delete removes the key from its frequency bucket and drops the bucket if it empties; it frees a slot, so the next new key evicts nothing."],
+  "complexity": {"time": "O(1) per op", "space": "O(capacity)"},
+  "covers": ["lfu.get_put", "lfu.freq_buckets"],
+  "kind": "class",
+  "entry": "DeletableLFUCache",
+  "methods": ["get", "put", "delete"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"ops": ["DeletableLFUCache", "put", "put", "get", "delete", "put", "put", "get", "get", "delete", "get"],
+              "args": [[2], [1, 1], [2, 2], [2], [1], [3, 3], [4, 4], [3], [2], [5], [4]]},
+    "output": [null, null, null, 2, true, null, null, -1, 2, false, 4]},
+   {"input": {"ops": ["DeletableLFUCache", "delete", "put", "delete", "get", "put", "get"],
+              "args": [[1], [1], [1, 5], [1], [1], [2, 6], [2]]},
+    "output": [null, false, null, true, -1, null, 6]}
+  ],
+  "min_size": 0,
+  "max_size": 1500
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": 408,
+ "title": "Valid Word Abbreviation",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/valid-word-abbreviation",
+ "topic": "Strings",
+ "pattern": "String processing & simulation",
+ "pattern_code": "STRING",
+ "technique": "Two-pass build, reverse words, zigzag, justification, abbreviation",
+ "companies": {
+  "meta": 100.0
+ },
+ "tier": 4,
+ "note": "Meta 6-mo 100% \u2014 the #1 Meta-tagged problem right now.",
+ "entry": "validWordAbbreviation",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Two pointers i (word), j (abbr). On a digit: reject leading zero, parse the full number, advance i by it. On a letter: must match. End: both pointers at their ends."
+ ],
+ "complexity": "O(n + m) time",
+ "wrapper": ""
+}

@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "id": "greedy-gas-station",
+ "title": "Gas station: where to start the circuit",
+ "track": "patterns",
+ "group": "GREEDY",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "GREEDY"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "google",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "If sum(gas) < sum(cost) no start works. Otherwise some start does.",
+  "Drive from start keeping tank. If tank drops below 0 after station i, no station in start..i can be the start: restart at i + 1 with an empty tank."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "can_complete_circuit",
+ "params": [
+  "gas",
+  "cost"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "gas": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "cost": [
+     3,
+     4,
+     5,
+     1,
+     2
+    ]
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "gas": [
+     2,
+     3,
+     4
+    ],
+    "cost": [
+     3,
+     4,
+     3
+    ]
+   },
+   "output": -1
+  },
+  {
+   "input": {
+    "gas": [
+     5
+    ],
+    "cost": [
+     4
+    ]
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 1,
+ "max_size": 20000
+}

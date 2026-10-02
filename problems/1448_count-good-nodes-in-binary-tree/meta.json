@@ -1,0 +1,25 @@
+{
+ "id": 1448,
+ "title": "Count Good Nodes in Binary Tree",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree",
+ "topic": "Trees",
+ "pattern": "Root-to-leaf paths & LCA",
+ "pattern_code": "TREEPATH",
+ "technique": "Path sum backtracking, LCA via recursion / parent pointers, distance-K via graph conversion",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "countGoodNodesInBinaryTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "rangeprefix-2d-range-add",
+ "title": "Rectangle additions with a 2-D difference array",
+ "track": "patterns",
+ "group": "RANGEPREFIX",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": ["RANGEPREFIX"],
+ "covers": ["range.prefix_2d"],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["A rectangle add touches only four corners of a difference grid D of size (m+1) x (n+1).", "D[r1][c1] += v, D[r1][c2+1] -= v, D[r2+1][c1] -= v, D[r2+1][c2+1] += v.", "A 2-D prefix sum over D (row-wise then column-wise, or inclusion-exclusion) yields the final grid."],
+ "complexity": {"time": "O(mn + q)", "space": "O(mn)"},
+ "kind": "function",
+ "entry": "apply_rect_adds",
+ "params": ["m", "n", "updates"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"m": 3, "n": 3, "updates": [[0, 0, 1, 1, 1], [1, 1, 2, 2, 2]]}, "output": [[1, 1, 0], [1, 3, 2], [0, 2, 2]]},
+  {"input": {"m": 2, "n": 2, "updates": []}, "output": [[0, 0], [0, 0]]}
+ ],
+ "min_size": 1,
+ "max_size": 60
+}

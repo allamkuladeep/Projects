@@ -1,0 +1,26 @@
+{
+ "id": 498,
+ "title": "Diagonal Traverse",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/diagonal-traverse",
+ "topic": "Arrays & Hashing",
+ "pattern": "Matrix traversal & in-place transform",
+ "pattern_code": "MATRIX",
+ "technique": "Spiral/diagonal walk, rotate via transpose+reverse, layer bounds, marker rows",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "diagonalTraverse",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

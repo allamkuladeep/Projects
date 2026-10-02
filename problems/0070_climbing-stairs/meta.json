@@ -1,0 +1,28 @@
+{
+ "id": 70,
+ "title": "Climbing Stairs",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/climbing-stairs",
+ "topic": "Dynamic Programming",
+ "pattern": "1-D DP (linear sequence)",
+ "pattern_code": "DP1D",
+ "technique": "dp[i] from dp[i-1], dp[i-2]; climbing stairs, house robber, decode ways, word break",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 62.5,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "climbStairs",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "ways(n) = ways(n-1) + ways(n-2); two rolling variables."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

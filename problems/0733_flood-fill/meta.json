@@ -1,0 +1,26 @@
+{
+ "id": 733,
+ "title": "Flood Fill",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/flood-fill",
+ "topic": "Graphs",
+ "pattern": "Grid / Graph DFS & Flood Fill",
+ "pattern_code": "GRAPHDFS",
+ "technique": "Visited set, 4-dir neighbors, count components, island sizes, clone graph",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "floodFill",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

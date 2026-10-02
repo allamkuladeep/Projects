@@ -1,0 +1,28 @@
+{
+ "id": 739,
+ "title": "Daily Temperatures",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/daily-temperatures",
+ "topic": "Stack & Queue",
+ "pattern": "Monotonic Stack",
+ "pattern_code": "MONOSTACK",
+ "technique": "Next greater/smaller; histogram area; stock span; sum of subarray minimums",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "dailyTemperatures",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Monotonic decreasing stack of indices; when a warmer day arrives, pop and fill answers."
+ ],
+ "complexity": "O(n) time",
+ "wrapper": ""
+}

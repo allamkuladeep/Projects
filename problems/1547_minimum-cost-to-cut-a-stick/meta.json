@@ -1,0 +1,25 @@
+{
+ "id": 1547,
+ "title": "Minimum Cost to Cut a Stick",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick",
+ "topic": "Dynamic Programming",
+ "pattern": "Interval / partition DP",
+ "pattern_code": "DPINTERVAL",
+ "technique": "dp[i][j] over ranges: burst balloons, palindrome partition II, cut stick, job schedule",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "minimumCostToCutAStick",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

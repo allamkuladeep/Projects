@@ -1,0 +1,25 @@
+{
+ "id": 448,
+ "title": "Find All Numbers Disappeared in an Array",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array",
+ "topic": "Arrays & Hashing",
+ "pattern": "Cyclic Sort / index-as-hash",
+ "pattern_code": "CYCLIC",
+ "technique": "Values in 1..n: swap into place or negate index to find missing/duplicate in O(1) space",
+ "companies": {
+  "google": 37.5,
+  "meta": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "findAllNumbersDisappearedInAnArray",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

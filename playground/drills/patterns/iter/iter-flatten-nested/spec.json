@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "iter-flatten-nested",
+ "title": "Flatten a nested list iterator (lazy, stack-based)",
+ "track": "patterns",
+ "group": "ITER",
+ "topic": "Design & Simulation",
+ "pattern_ids": ["ITER"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "meta", "apple", "amazon"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Keep a stack of iterators; the top one is the list you are currently reading.", "has_next does the work: pull from the top iterator; on StopIteration pop it; on a sub-list push iter(sub); on an int cache it and stop.", "next calls has_next first, then hands out the cached int."],
+ "complexity": {"time": "O(1) amortized per op", "space": "O(depth)"},
+ "kind": "class",
+ "entry": "NestedIterator",
+ "methods": ["next", "has_next"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["NestedIterator", "next", "next", "next", "next", "next", "has_next"], "args": [[[[1, 1], 2, [1, 1]]], [], [], [], [], [], []]}, "output": [null, 1, 1, 2, 1, 1, false]},
+  {"input": {"ops": ["NestedIterator", "has_next", "next", "has_next"], "args": [[[[], [[]], [[[4]]]]], [], [], []]}, "output": [null, true, 4, false]}
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

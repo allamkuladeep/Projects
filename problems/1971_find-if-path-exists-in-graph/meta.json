@@ -1,0 +1,26 @@
+{
+ "id": 1971,
+ "title": "Find if Path Exists in Graph",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/find-if-path-exists-in-graph",
+ "topic": "Graphs",
+ "pattern": "Grid / Graph DFS & Flood Fill",
+ "pattern_code": "GRAPHDFS",
+ "technique": "Visited set, 4-dir neighbors, count components, island sizes, clone graph",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "findIfPathExistsInGraph",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

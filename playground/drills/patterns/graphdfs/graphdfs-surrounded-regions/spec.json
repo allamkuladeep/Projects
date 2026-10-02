@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "graphdfs-surrounded-regions",
+ "title": "Surrounded regions",
+ "track": "patterns",
+ "group": "GRAPHDFS",
+ "topic": "Graphs",
+ "pattern_ids": ["GRAPHDFS"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Think in reverse: an 'O' survives only if it connects to the border.", "Flood from every border 'O' and mark those cells safe; then flip every other 'O' to 'X' and restore the safe ones."],
+ "complexity": {"time": "O(R * C)", "space": "O(R * C)"},
+ "kind": "function",
+ "entry": "solve",
+ "params": ["board"],
+ "output_from": "arg:board",
+ "compare": "exact",
+ "samples": [
+  {"input": {"board": [["X", "X", "X", "X"], ["X", "O", "O", "X"], ["X", "X", "O", "X"], ["X", "O", "X", "X"]]}, "output": [["X", "X", "X", "X"], ["X", "X", "X", "X"], ["X", "X", "X", "X"], ["X", "O", "X", "X"]]},
+  {"input": {"board": [["X"]]}, "output": [["X"]]}
+ ],
+ "min_size": 1,
+ "max_size": 50
+}

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "id": "ds-trie-count-prefix",
+ "title": "Counting trie: words equal to and starting with",
+ "track": "ds",
+ "group": "DS_TRIE",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["TRIE"],
+ "covers": ["trie.count_prefix", "trie.delete"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Give every node two counters: pass_count (words whose path goes through this node) and end_count (words that end here).",
+  "insert increments pass_count on every node of the path and end_count on the last one.",
+  "erase does the reverse, but only if count_equal(word) > 0. When a child's pass_count drops to 0, delete that child and stop."
+ ],
+ "complexity": {"time": "O(L) per operation", "space": "O(total characters stored)"},
+ "kind": "class",
+ "entry": "WordCounter",
+ "methods": ["insert", "count_equal", "count_prefix", "erase"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["WordCounter", "insert", "insert", "insert", "count_equal", "count_prefix", "erase", "count_equal", "count_prefix", "count_prefix"],
+             "args": [[], ["apple"], ["apple"], ["app"], ["apple"], ["app"], ["apple"], ["apple"], ["app"], ["b"]]},
+   "output": [null, null, null, null, 2, 3, null, 1, 2, 0]},
+  {"input": {"ops": ["WordCounter", "count_prefix", "erase", "count_equal", "insert", "erase", "erase", "count_prefix"],
+             "args": [[], ["a"], ["a"], ["a"], ["ab"], ["a"], ["ab"], ["a"]]},
+   "output": [null, 0, null, 0, null, null, null, 0]}
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

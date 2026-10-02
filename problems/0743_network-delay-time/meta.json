@@ -1,0 +1,24 @@
+{
+ "id": 743,
+ "title": "Network Delay Time",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/network-delay-time",
+ "topic": "Graphs",
+ "pattern": "Dijkstra / weighted shortest path",
+ "pattern_code": "DIJKSTRA",
+ "technique": "Min-heap of (dist,node); k-stops = Bellman-Ford; grid effort = Dijkstra on cells",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "networkDelayTime",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

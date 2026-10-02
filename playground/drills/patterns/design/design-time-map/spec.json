@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "id": "design-time-map",
+ "title": "Time-based key-value store",
+ "track": "patterns",
+ "group": "DESIGN",
+ "topic": "Design & Simulation",
+ "pattern_ids": ["DESIGN"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Per key keep two parallel lists: timestamps (increasing, because sets arrive in time order) and values.", "get(key, t): bisect_right(times, t) - 1 is the latest set at or before t; if it is -1 return \"\"."],
+ "complexity": {"time": "O(1) set, O(log n) get", "space": "O(n)"},
+ "kind": "class",
+ "entry": "TimeMap",
+ "methods": ["set", "get"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["TimeMap", "set", "get", "get", "set", "get", "get"], "args": [[], ["foo", "bar", 1], ["foo", 1], ["foo", 3], ["foo", "bar2", 4], ["foo", 4], ["foo", 5]]}, "output": [null, null, "bar", "bar", null, "bar2", "bar2"]},
+  {"input": {"ops": ["TimeMap", "get", "set", "get"], "args": [[], ["a", 5], ["a", "x", 10], ["a", 9]]}, "output": [null, "", null, ""]}
+ ],
+ "min_size": 1,
+ "max_size": 1000,
+ "variation": {
+  "title": "Time-based store with out-of-order sets",
+  "hints": ["Sets may arrive in any time order now: insert each (timestamp, value) at its sorted position with bisect.", "A set at an existing (key, timestamp) overwrites that value instead of inserting a duplicate."],
+  "complexity": {"time": "O(n) set, O(log n) get", "space": "O(n)"},
+  "covers": [],
+  "kind": "class",
+  "entry": "TimeMapAnyOrder",
+  "methods": ["set", "get"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"ops": ["TimeMapAnyOrder", "set", "set", "get", "get", "get"], "args": [[], ["k", "late", 10], ["k", "early", 2], ["k", 5], ["k", 1], ["k", 10]]}, "output": [null, null, null, "early", "", "late"]},
+   {"input": {"ops": ["TimeMapAnyOrder", "set", "set", "get"], "args": [[], ["k", "a", 3], ["k", "b", 3], ["k", 3]]}, "output": [null, null, null, "b"]}
+  ],
+  "min_size": 1,
+  "max_size": 1000
+ }
+}

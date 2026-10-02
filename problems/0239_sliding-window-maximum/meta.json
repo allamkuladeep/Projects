@@ -1,0 +1,28 @@
+{
+ "id": 239,
+ "title": "Sliding Window Maximum",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/sliding-window-maximum",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Monotonic Deque (window max/min)",
+ "pattern_code": "SWMONO",
+ "technique": "Deque of indices keeps decreasing values; front is window max",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "Microsoft 2026: \"sliding window problems with max heap\".",
+ "entry": "maxSlidingWindow",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Monotonic deque of indices with decreasing values; pop back while smaller than the new value; pop front when it leaves the window; front is the max."
+ ],
+ "complexity": "O(n) time, O(k) space",
+ "wrapper": ""
+}

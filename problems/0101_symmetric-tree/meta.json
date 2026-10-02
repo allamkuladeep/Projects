@@ -1,0 +1,26 @@
+{
+ "id": 101,
+ "title": "Symmetric Tree",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/symmetric-tree",
+ "topic": "Trees",
+ "pattern": "Tree DFS (recursive, bottom-up)",
+ "pattern_code": "TREEDFS",
+ "technique": "Return values up the recursion: depth, diameter, balanced, max path sum, subtree props",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "meta": 37.5,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "symmetricTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

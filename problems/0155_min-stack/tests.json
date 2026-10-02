@@ -1,0 +1,75 @@
+[
+ {
+  "input": {
+   "ops": [
+    "MinStack",
+    "push",
+    "push",
+    "push",
+    "getMin",
+    "pop",
+    "top",
+    "getMin"
+   ],
+   "args": [
+    [],
+    [
+     -2
+    ],
+    [
+     0
+    ],
+    [
+     -3
+    ],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  "output": [
+   null,
+   null,
+   null,
+   null,
+   -3,
+   null,
+   0,
+   -2
+  ]
+ },
+ {
+  "input": {
+   "ops": [
+    "MinStack",
+    "push",
+    "push",
+    "getMin",
+    "pop",
+    "getMin"
+   ],
+   "args": [
+    [],
+    [
+     5
+    ],
+    [
+     5
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  "output": [
+   null,
+   null,
+   null,
+   5,
+   null,
+   5
+  ],
+  "hidden": true
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "id": 21,
+ "title": "Merge Two Sorted Lists",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/merge-two-sorted-lists",
+ "topic": "Linked List",
+ "pattern": "Merge / sort linked lists",
+ "pattern_code": "LLMERGE",
+ "technique": "Two-list merge, merge sort on list, add-two-numbers with carry",
+ "companies": {
+  "google": 62.5,
+  "amazon": 62.5,
+  "meta": 62.5,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "mergeTwoLists",
+ "kind": "function",
+ "arg_types": {
+  "list1": "list",
+  "list2": "list"
+ },
+ "return_type": "list",
+ "compare": "exact",
+ "hints": [
+  "Dummy head + tail pointer; attach the smaller node each step; attach the remainder."
+ ],
+ "complexity": "O(m+n)",
+ "wrapper": ""
+}

@@ -1,0 +1,29 @@
+{
+ "id": 210,
+ "title": "Course Schedule II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/course-schedule-ii",
+ "topic": "Graphs",
+ "pattern": "Topological Sort (Kahn / DFS colors)",
+ "pattern_code": "TOPO",
+ "technique": "Indegree queue or DFS cycle detection; alien dictionary builds graph first",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "apple": 75.0,
+  "microsoft": 50.0
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "findOrder",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Kahn's algorithm; the pop order is the answer."
+ ],
+ "complexity": "O(V+E)",
+ "wrapper": "def _wrap(fn):\n    def inner(self, numCourses, prerequisites):\n        order = fn(self, numCourses, prerequisites)\n        if not order: return []\n        pos = {c: i for i, c in enumerate(order)}\n        if len(order) != numCourses or set(order) != set(range(numCourses)): return \"INVALID: not a permutation\"\n        for a, b in prerequisites:\n            if pos[b] > pos[a]: return f\"INVALID: {b} must come before {a}\"\n        return \"VALID_ORDER\"\n    return inner\nSolution.findOrder = _wrap(Solution.findOrder)\n"
+}

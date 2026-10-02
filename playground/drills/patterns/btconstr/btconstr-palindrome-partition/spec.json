@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "id": "btconstr-palindrome-partition",
+ "title": "Palindrome partitioning",
+ "track": "patterns",
+ "group": "BTCONSTR",
+ "topic": "Backtracking",
+ "pattern_ids": [
+  "BTCONSTR"
+ ],
+ "covers": [],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "google",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "From position start, try every end so that s[start:end] is a palindrome, then recurse from end.",
+  "When start reaches len(s), the current path of pieces is one answer."
+ ],
+ "complexity": {
+  "time": "O(n * 2^n)",
+  "space": "O(n) besides the output"
+ },
+ "kind": "function",
+ "entry": "partition",
+ "params": [
+  "s"
+ ],
+ "compare": "unordered",
+ "samples": [
+  {
+   "input": {
+    "s": "aab"
+   },
+   "output": [
+    [
+     "a",
+     "a",
+     "b"
+    ],
+    [
+     "aa",
+     "b"
+    ]
+   ]
+  },
+  {
+   "input": {
+    "s": "a"
+   },
+   "output": [
+    [
+     "a"
+    ]
+   ]
+  },
+  {
+   "input": {
+    "s": "aba"
+   },
+   "output": [
+    [
+     "a",
+     "b",
+     "a"
+    ],
+    [
+     "aba"
+    ]
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 12
+}

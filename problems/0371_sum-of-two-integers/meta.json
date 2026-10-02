@@ -1,0 +1,25 @@
+{
+ "id": 371,
+ "title": "Sum of Two Integers",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/sum-of-two-integers",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Bit Manipulation",
+ "pattern_code": "BIT",
+ "technique": "XOR cancels pairs, n&(n-1), count bits, add without +, single number II",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "sumOfTwoIntegers",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}
