@@ -1,0 +1,24 @@
+{
+ "id": 1268,
+ "title": "Search Suggestions System",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/search-suggestions-system",
+ "topic": "Trees",
+ "pattern": "Trie (prefix tree)",
+ "pattern_code": "TRIE",
+ "technique": "Char-indexed children; insert/search/prefix; word search II pruning; wildcard",
+ "companies": {
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "searchSuggestionsSystem",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,26 @@
+{
+ "id": 118,
+ "title": "Pascal's Triangle",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/pascals-triangle",
+ "topic": "Dynamic Programming",
+ "pattern": "1-D DP (linear sequence)",
+ "pattern_code": "DP1D",
+ "technique": "dp[i] from dp[i-1], dp[i-2]; climbing stairs, house robber, decode ways, word break",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 37.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "pascalSTriangle",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

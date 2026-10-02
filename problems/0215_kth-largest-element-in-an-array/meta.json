@@ -1,0 +1,30 @@
+{
+ "id": 215,
+ "title": "Kth Largest Element in an Array",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
+ "topic": "Heap / Priority Queue",
+ "pattern": "Top-K / Kth element",
+ "pattern_code": "HEAP",
+ "technique": "Min-heap of size k or quickselect; bucket sort for frequencies",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 87.5,
+  "apple": 50.0,
+  "microsoft": 50.0
+ },
+ "tier": 1,
+ "note": "Meta 6-mo 87.5%. Know quickselect AND heap; discuss average vs worst case.",
+ "entry": "findKthLargest",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Min-heap of size k: O(n log k).",
+  "Quickselect: average O(n), worst O(n^2) unless you randomise the pivot."
+ ],
+ "complexity": "O(n) average (quickselect) or O(n log k) (heap)",
+ "wrapper": ""
+}

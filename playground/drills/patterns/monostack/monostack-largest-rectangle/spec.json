@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "id": "monostack-largest-rectangle",
+ "title": "Largest rectangle in a histogram",
+ "track": "patterns",
+ "group": "MONOSTACK",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "MONOSTACK"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Keep bar indices with increasing heights. A bar is popped when a lower bar arrives: that lower bar is its right limit.",
+  "After popping index j, the new top is its left limit, so width = i - stack[-1] - 1 (or i when the stack is empty).",
+  "Append a sentinel height 0 at the end so every bar gets popped."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "largest_rectangle",
+ "params": [
+  "heights"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "heights": [
+     2,
+     1,
+     5,
+     6,
+     2,
+     3
+    ]
+   },
+   "output": 10
+  },
+  {
+   "input": {
+    "heights": [
+     2,
+     4
+    ]
+   },
+   "output": 4
+  },
+  {
+   "input": {
+    "heights": []
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 10000
+}

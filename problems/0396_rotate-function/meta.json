@@ -1,0 +1,26 @@
+{
+ "id": 396,
+ "title": "Rotate Function",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/rotate-function",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Math / Number handling",
+ "pattern_code": "MATH",
+ "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "meta": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "rotateFunction",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,29 @@
+{
+ "id": 208,
+ "title": "Implement Trie (Prefix Tree)",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
+ "topic": "Trees",
+ "pattern": "Trie (prefix tree)",
+ "pattern_code": "TRIE",
+ "technique": "Char-indexed children; insert/search/prefix; word search II pruning; wildcard",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "meta": 25.0,
+  "apple": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 1,
+ "note": "Google 2026 round 1: hierarchical strings (domains/paths) with values, sum over ancestors -> Trie. Candidate hadn't practiced tries.",
+ "entry": "Trie",
+ "kind": "class",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Node = dict of children + end flag. Walk characters; create nodes on insert, fail fast on search."
+ ],
+ "complexity": "O(L) per operation",
+ "wrapper": ""
+}

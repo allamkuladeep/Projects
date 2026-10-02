@@ -1,0 +1,30 @@
+{
+ "id": 124,
+ "title": "Binary Tree Maximum Path Sum",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum",
+ "topic": "Trees",
+ "pattern": "Tree DFS (recursive, bottom-up)",
+ "pattern_code": "TREEDFS",
+ "technique": "Return values up the recursion: depth, diameter, balanced, max path sum, subtree props",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "maxPathSum",
+ "kind": "function",
+ "arg_types": {
+  "root": "tree"
+ },
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "DFS returns the best *downward* gain from a node: node.val + max(0, gainL, gainR). Update the global best with node.val + gainL + gainR."
+ ],
+ "complexity": "O(n)",
+ "wrapper": ""
+}

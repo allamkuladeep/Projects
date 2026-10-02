@@ -1,0 +1,26 @@
+{
+ "id": 3507,
+ "title": "Minimum Pair Removal to Sort Array I",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/minimum-pair-removal-to-sort-array-i",
+ "topic": "Design & Simulation",
+ "pattern": "Simulation / game board",
+ "pattern_code": "SIM",
+ "technique": "Game of life in-place states, tic-tac-toe counters, robot walk, candy crush",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 50.0,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "minimumPairRemovalToSortArrayI",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

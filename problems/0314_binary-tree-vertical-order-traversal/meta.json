@@ -1,0 +1,28 @@
+{
+ "id": 314,
+ "title": "Binary Tree Vertical Order Traversal",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/binary-tree-vertical-order-traversal",
+ "topic": "Trees",
+ "pattern": "Tree BFS / level order",
+ "pattern_code": "TREEBFS",
+ "technique": "Queue by level: right side view, zigzag, level max/sum, vertical order with columns",
+ "companies": {
+  "meta": 75.0,
+  "apple": 37.5
+ },
+ "tier": 4,
+ "note": "Meta 6-mo 75%.",
+ "entry": "verticalOrder",
+ "kind": "function",
+ "arg_types": {
+  "root": "tree"
+ },
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "BFS with (node, col); dict col -> list; track min/max col to avoid sorting keys."
+ ],
+ "complexity": "O(n)",
+ "wrapper": ""
+}

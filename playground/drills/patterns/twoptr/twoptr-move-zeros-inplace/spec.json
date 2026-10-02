@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "id": "twoptr-move-zeros-inplace",
+ "title": "Move zeros to the end in place",
+ "track": "patterns",
+ "group": "TWOPTR",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": ["TWOPTR"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Easy",
+ "companies": ["meta", "amazon", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Keep a write pointer w: everything left of w is the non-zero prefix in original order.",
+  "Scan with r; when nums[r] != 0, swap it into nums[w] and advance w. Swapping (not overwriting) leaves the zeros behind."
+ ],
+ "complexity": {"time": "O(n)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "move_zeros",
+ "params": ["nums"],
+ "output_from": "arg:nums",
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [0, 1, 0, 3, 12]}, "output": [1, 3, 12, 0, 0]},
+  {"input": {"nums": [1, 2, 0]}, "output": [1, 2, 0]},
+  {"input": {"nums": [0, 0, 7]}, "output": [7, 0, 0]}
+ ],
+ "min_size": 0,
+ "max_size": 10000
+}

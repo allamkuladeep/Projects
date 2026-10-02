@@ -1,0 +1,28 @@
+{
+ "id": 981,
+ "title": "Time Based Key-Value Store",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/time-based-key-value-store",
+ "topic": "Design & Simulation",
+ "pattern": "Data-structure Design",
+ "pattern_code": "DESIGN",
+ "technique": "HashMap + doubly linked list (LRU/LFU), TreeMap/binary-search by time, O(1) random",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "apple": 50.0,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "Apple 6-mo 50%; Amazon 2026 intern asked to build custom time-keyed DS with eviction.",
+ "entry": "TimeMap",
+ "kind": "class",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "dict key -> list of (timestamp, value) (already sorted since timestamps increase); bisect_right on timestamps for get."
+ ],
+ "complexity": "O(1) set, O(log n) get",
+ "wrapper": ""
+}

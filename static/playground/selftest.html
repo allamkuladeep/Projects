@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Playground editor self-test</title>
+<link rel="stylesheet" href="/playground/playground.css">
+<style>
+:root{--bg:#0f1115;--panel:#171a21;--panel2:#1e222b;--border:#2a2f3a;--text:#e6e8ee;--muted:#8b93a7;--accent:#4f8cff;--green:#2ecc71;--red:#ff5c5c;--yellow:#f5c542}
+body{margin:0;padding:18px;background:var(--bg);color:var(--text);font:14px/1.45 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+h1{font-size:18px;margin:0 0 4px}
+table{border-collapse:collapse;width:100%;margin-top:12px}
+td,th{border-bottom:1px solid var(--border);padding:5px 8px;text-align:left;vertical-align:top;font-size:13px}
+th{color:var(--muted);font-size:12px;text-transform:uppercase}
+.PASS{color:#5fe3a1;font-weight:700}.FAIL{color:#ff8a8a;font-weight:700}.SKIP{color:#ffd166;font-weight:700}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#c7cbe0}
+#eds{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+#eds>div{height:180px;border:1px solid var(--border)}
+#summary{font-weight:700;margin-top:8px}
+</style>
+</head>
+<body>
+<h1>Playground editor self-test</h1>
+<div style="color:var(--muted)">Runs every AC19 key behaviour on a real Monaco instance (vendored 0.52.2). Rows marked SKIP need the manual checklist in the README.</div>
+<div id="summary" role="status">Running…</div>
+<table><thead><tr><th>#</th><th>Behaviour</th><th>Result</th><th>Detail</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="pg-ws" id="ws" style="height:auto;padding:0;background:none">
+  <div id="eds"><div id="ed1"></div><div id="ed2"></div></div>
+</div>
+<script src="/playground/editor.js"></script>
+<script>
+(async function () {
+  const rows = document.getElementById('rows');
+  const results = [];
+  const esc = s => String(s).replace(/[&<>]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;'}[c]));
+  function row(name, status, detail) {
+    results.push({name, status, detail});
+    rows.insertAdjacentHTML('beforeend', `<tr data-status="${status}"><td>${results.length}</td><td>${esc(name)}</td><td class="${status}">${status}</td><td><code>${esc(detail || '')}</code></td></tr>`);
+  }
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  let monaco;
+  try { monaco = await PGEditor.load(); }
+  catch (e) { row('Monaco loads from /vendor', 'FAIL', e.message); document.getElementById('summary').textContent = 'FAILED: Monaco did not load'; return; }
+  row('Monaco loads from /vendor (no network)', 'PASS', 'monaco ' + (monaco.editor ? 'ok' : '?'));
+
+  const calls = {run: 0, submit: 0};
+  const ws = document.getElementById('ws');
+  const W = PGEditor.create(document.getElementById('ed1'), {
+    values: {template: ''}, level: 'template',
+    onRun: () => calls.run++, onSubmit: () => calls.submit++, onSave: () => {}, onChange: () => {},
+  });
+  ws.addEventListener('keydown', PGEditor.makeWorkspaceKeyHandler({onRun: () => calls.run++, onSubmit: () => calls.submit++, onSave: () => {}}));
+  const ed = W.editor, model = ed.getModel();
+  const R = PGEditor.rules;
+
+  const set = (text, line, col) => { model.setValue(text); ed.setPosition({lineNumber: line || 1, column: col || 1}); ed.focus(); };
+  const type = t => ed.trigger('keyboard', 'type', {text: t});
+  const enter = () => type('\n');
+  const col0 = () => ed.getPosition().column - 1;
+  const pos = () => `line ${ed.getPosition().lineNumber}, col ${col0()}`;
+  const check = (name, ok, detail) => row(name, ok ? 'PASS' : 'FAIL', detail);
+  const safe = async (name, fn) => { try { await fn(); } catch (e) { row(name, 'FAIL', 'threw: ' + e.message); } };
+  const fireKey = (target, key, code, keyCode, mods = {}) => {
+    const ev = new KeyboardEvent('keydown', {key, code, bubbles: true, cancelable: true, ...mods});
+    Object.defineProperty(ev, 'keyCode', {get: () => keyCode});
+    Object.defineProperty(ev, 'which', {get: () => keyCode});
+    target.dispatchEvent(ev);
+    return ev;
+  };
+  const textareaOf = e => e.getDomNode().querySelector('textarea');
+
+  await sleep(100);
+  await safe('language config race guard', () => {
+    check('Model language is pg-python after 100 ms', model.getLanguageId() === R.languageId, model.getLanguageId());
+  });
+
+  await safe('Enter after def', () => { set(''); type('def f(x):'); enter();
+    check('Typing `def f(x):` then Enter → column 4', col0() === 4 && model.getLineContent(1) === 'def f(x):', `${pos()} · line1=${JSON.stringify(model.getLineContent(1))}`); });
+  await safe('Enter keeps indent', () => { set('    x = 1', 1, 10); enter();
+    check('Enter on an indented non-colon line keeps the indentation', col0() === 4, pos()); });
+  await safe('Enter after return', () => { set('        return x', 1, 17); enter();
+    check('Enter after `        return x` → column 4', col0() === 4, pos()); });
+  await safe('Enter after pass/break', () => {
+    const out = [];
+    for (const kw of ['pass', 'break', 'continue', 'raise ValueError()']) { set('        ' + kw, 1, 9 + kw.length); enter(); out.push(`${kw}:${col0()}`); }
+    check('Enter after pass / break / continue / raise → dedent 4', out.every(s => s.endsWith(':4')), out.join(' '));
+  });
+  await safe('Enter after comment colon', () => { set('x = f()  # note:', 1, 17); enter();
+    check('Enter after `x = f()  # note:` keeps column 0', col0() === 0, pos()); });
+  await safe('Enter at col 0 return', () => { set('return', 1, 7); enter();
+    check('Dedent clamps at 0 (`return` at top level)', col0() === 0, pos()); });
+
+  await safe('Tab', () => {
+    set('', 1, 1); R.tab(ed); const a = col0(), t1 = model.getValue();
+    set('ab', 1, 3); R.tab(ed); const b = col0(), t2 = model.getValue();
+    check('Tab at column 0 inserts 4 spaces', a === 4 && t1 === '    ', `col ${a} ${JSON.stringify(t1)}`);
+    check('Tab at column 2 → column 6 (exactly 4 spaces)', b === 6 && t2 === 'ab    ', `col ${b} ${JSON.stringify(t2)}`);
+    set('a\nb\nc'); ed.setSelection(new monaco.Selection(1, 1, 3, 2)); R.tab(ed);
+    check('Tab with a 3-line selection indents every line by 4', model.getValue() === '    a\n    b\n    c', JSON.stringify(model.getValue()));
+    check('No \\t in the code after Tab', !model.getValue().includes('\t'), '');
+  });
+  await safe('Shift+Tab', () => {
+    set('        x', 1, 9); ed.trigger('keyboard', 'outdent', null);
+    const one = model.getValue();
+    set('    a\n    b'); ed.setSelection(new monaco.Selection(1, 1, 2, 6)); ed.trigger('keyboard', 'outdent', null);
+    check('Shift+Tab (outdent) dedents the line / selection by 4', one === '    x' && model.getValue() === 'a\nb', `${JSON.stringify(one)} / ${JSON.stringify(model.getValue())}`);
+  });
+
+  await safe('rules.backspace', () => {
+    set('        ', 1, 9); const r1 = R.backspace(ed); const c1 = col0();
+    set('()', 1, 2); const r2 = R.backspace(ed); const v2 = model.getValue();
+    check('rules.backspace at col 8 returns true, cursor col 4', r1 === true && c1 === 4, `ret ${r1}, col ${c1}`);
+    check('rules.backspace between () returns false, no change', r2 === false && v2 === '()', `ret ${r2}, ${JSON.stringify(v2)}`);
+  });
+  await safe('handlers.backspace', () => {
+    set('        ', 1, 9); W.handlers.backspace(); const a = col0();
+    set('      ', 1, 7); W.handlers.backspace(); const b = col0();
+    set('', 1, 1); type('('); const paired = model.getValue(); W.handlers.backspace(); const c = model.getValue();
+    set('x = 1', 1, 6); W.handlers.backspace(); const d = model.getValue();
+    check('Backspace handler: col 8 → col 4 (not 0)', a === 4, `col ${a}`);
+    check('Backspace handler: col 6 → col 4', b === 4, `col ${b}`);
+    check('Backspace handler: `(|)` removes both characters', paired === '()' && c === '', `${JSON.stringify(paired)} → ${JSON.stringify(c)}`);
+    check('Backspace handler: `x = 1|` deletes one character', d === 'x = ', JSON.stringify(d));
+  });
+  let synthOk = null;
+  await safe('real Backspace key path', async () => {
+    set('        ', 1, 9); await sleep(20);
+    const before = model.getValue();
+    fireKey(textareaOf(ed), 'Backspace', 'Backspace', 8);
+    await sleep(20);
+    if (model.getValue() === before) { synthOk = false; row('Real key path: Backspace at col 8 → col 4 (no double delete)', 'SKIP', 'SKIP: synthetic keys not processed, use the README checklist'); return; }
+    synthOk = true;
+    check('Real key path: Backspace at col 8 → col 4 (no double delete)', col0() === 4 && model.getValue() === '    ', `${pos()} ${JSON.stringify(model.getValue())}`);
+  });
+
+  await safe('auto-close', () => {
+    set('', 1, 1); type('('); const a = model.getValue(), ca = col0(); type(')'); const b = model.getValue(), cb = col0();
+    check('Typing `(` gives `()` with the cursor between', a === '()' && ca === 1, `${JSON.stringify(a)} col ${ca}`);
+    check('Typing `)` steps over the auto-inserted closer', b === '()' && cb === 2, `${JSON.stringify(b)} col ${cb}`);
+    const pairs = [];
+    for (const [o, c] of [['[', ']'], ['{', '}'], ["'", "'"], ['"', '"']]) { set('', 1, 1); type(o); const v1 = model.getValue(); type(c); pairs.push(v1 === o + c && model.getValue() === o + c && col0() === 2); }
+    check('Auto-close + step-over for [] {} \'\' ""', pairs.every(Boolean), pairs.join(','));
+    set('', 1, 1); type('if y:'); enter(); type('z'); type('(');
+    check('`(` auto-closes right after Enter (no tokenizer race)', model.getLineContent(2) === '    z()', JSON.stringify(model.getLineContent(2)));
+  });
+
+  await safe('comment', () => {
+    set('a = 1\nb = 2\nc = 3'); ed.setSelection(new monaco.Selection(1, 1, 3, 6));
+    ed.trigger('keyboard', 'editor.action.commentLine', null); const on = model.getValue();
+    ed.trigger('keyboard', 'editor.action.commentLine', null); const off = model.getValue();
+    check('Ctrl+/ toggles `# ` on all selected lines', on === '# a = 1\n# b = 2\n# c = 3' && off === 'a = 1\nb = 2\nc = 3', `${JSON.stringify(on)} / ${JSON.stringify(off)}`);
+  });
+
+  await safe('else dedent', async () => {
+    set('if x:\n    y = 1\n    ', 3, 5); type('else:'); await sleep(30);
+    check('Typing `else:` over-indented auto-dedents to its `if` (should-have)', model.getLineContent(3) === 'else:', JSON.stringify(model.getLineContent(3)));
+  });
+  await safe('else stays in loop', async () => {
+    set('def f(nums):\n    for x in nums:\n        if x > 0:\n            return x\n        ', 5, 9); type('else:'); await sleep(30);
+    check('def → for → if → return → `else:` at col 8 stays at col 8 (not for/else)', model.getLineContent(5) === '        else:', JSON.stringify(model.getLineContent(5)));
+  });
+  await safe('elif stays nested', async () => {
+    set('if a:\n    if b:\n        return 1\n    ', 4, 5); type('elif c:'); await sleep(30);
+    check('if → if → return → `elif c:` at col 4 stays at col 4', model.getLineContent(4) === '    elif c:', JSON.stringify(model.getLineContent(4)));
+  });
+  await safe('Enter after colon with # in string', () => {
+    set("    if ch == '#':", 1, 18); enter(); const a = col0();
+    set("for part in s.split('#'):  # split", 1, 35); enter(); const b = col0();
+    check("Enter after `if ch == '#':` / `s.split('#'):  # c` → +4", a === 8 && b === 4, `cols ${a}, ${b}`);
+  });
+
+  await safe('run/submit actions', () => {
+    calls.run = calls.submit = 0;
+    set('x', 1, 2); ed.trigger('keyboard', W.actionIds.run, null); ed.trigger('keyboard', W.actionIds.submit, null);
+    check('Ctrl+Enter action runs onRun, Ctrl+\' action runs onSubmit (once each)', calls.run === 1 && calls.submit === 1, `run ${calls.run}, submit ${calls.submit}`);
+  });
+
+  // two-editor isolation (reference viewer has no key bindings)
+  const V = PGEditor.createViewer(document.getElementById('ed2'), 'def f():\n    return 1\n');
+  await sleep(50);
+  await safe('isolation a', async () => {
+    calls.run = 0; set('x', 1, 2); await sleep(10);
+    ed.trigger('keyboard', W.actionIds.run, null);
+    const viaTrigger = calls.run;
+    calls.run = 0;
+    fireKey(textareaOf(ed), 'Enter', 'Enter', 13, {ctrlKey: true}); await sleep(20);
+    const viaKey = calls.run;
+    if (synthOk === false && viaKey === 0) row('Isolation (a): Ctrl+Enter in main editor calls onRun once', viaTrigger === 1 ? 'SKIP' : 'FAIL', `trigger ${viaTrigger}; synthetic keys not processed — use the README checklist`);
+    else check('Isolation (a): Ctrl+Enter in main editor calls onRun exactly once', viaTrigger === 1 && viaKey === 1, `trigger ${viaTrigger}, key ${viaKey}`);
+  });
+  await safe('isolation b', async () => {
+    set('abc', 1, 4); const mainBefore = model.getValue(), mainPos = ed.getPosition().column;
+    V.editor.focus(); V.editor.setPosition({lineNumber: 1, column: 1}); await sleep(10);
+    const vBefore = V.editor.getValue();
+    fireKey(textareaOf(V.editor), 'Tab', 'Tab', 9); await sleep(20);
+    const okv = V.editor.getValue() === vBefore, okm = model.getValue() === mainBefore && ed.getPosition().column === mainPos;
+    if (synthOk === false) row('Isolation (b): Tab in viewer changes neither editor', 'SKIP', 'synthetic keys not processed — use the README checklist');
+    else check('Isolation (b): Tab in viewer changes neither editor', okv && okm, `viewer ${okv ? 'unchanged' : 'CHANGED'}, main ${okm ? 'unchanged' : 'CHANGED'}`);
+  });
+  await safe('isolation c', async () => {
+    calls.run = 0; V.editor.focus(); await sleep(10);
+    fireKey(textareaOf(V.editor), 'Enter', 'Enter', 13, {ctrlKey: true}); await sleep(20);
+    if (synthOk === false && calls.run === 0) row('Isolation (c): Ctrl+Enter in viewer calls onRun at most once', 'SKIP', 'synthetic keys not processed — use the README checklist');
+    else check('Isolation (c): Ctrl+Enter in viewer calls onRun at most once (workspace listener), never twice', calls.run <= 1, `onRun calls ${calls.run}`);
+    check('Viewer is read-only', V.editor.getOption(monaco.editor.EditorOption.readOnly) === true, '');
+  });
+
+  const fails = results.filter(r => r.status === 'FAIL').length, skips = results.filter(r => r.status === 'SKIP').length;
+  const s = document.getElementById('summary');
+  s.textContent = fails ? `FAILED: ${fails} of ${results.length} checks failed${skips ? `, ${skips} skipped` : ''}` : `ALL PASSED: ${results.length - skips} passed${skips ? `, ${skips} skipped` : ''}`;
+  s.className = fails ? 'FAIL' : 'PASS';
+  document.body.dataset.done = fails ? 'fail' : 'pass';
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+ "id": 1,
+ "title": "Two Sum",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/two-sum",
+ "topic": "Arrays & Hashing",
+ "pattern": "Hash Map / Set lookup",
+ "pattern_code": "HASH",
+ "technique": "Trade O(n) space for O(1) lookups; count, group, dedupe, complement lookup",
+ "companies": {
+  "google": 100.0,
+  "amazon": 100.0,
+  "meta": 100.0,
+  "apple": 75.0,
+  "microsoft": 100.0
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "twoSum",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "unordered",
+ "hints": [
+  "Brute force is O(n^2). What do you need to know about the *complement* target - x while scanning?",
+  "One pass: before inserting x into a hash map (value -> index), check whether target - x is already there."
+ ],
+ "complexity": "O(n) time, O(n) space",
+ "wrapper": ""
+}

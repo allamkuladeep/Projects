@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "id": "binsearch-peak-element",
+ "title": "Find a peak element",
+ "track": "patterns",
+ "group": "BINSEARCH",
+ "topic": "Binary Search",
+ "pattern_ids": [
+  "BINSEARCH"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "meta",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "If nums[mid] < nums[mid + 1] you are on an upward slope, so a peak exists to the right of mid.",
+  "Otherwise mid itself or something left of it is a peak. Shrink [lo, hi] until lo == hi."
+ ],
+ "complexity": {
+  "time": "O(log n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "find_peak",
+ "params": [
+  "nums"
+ ],
+ "compare": "custom",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     1,
+     3,
+     5,
+     6,
+     4
+    ]
+   },
+   "output": 5
+  },
+  {
+   "input": {
+    "nums": [
+     7
+    ]
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 1,
+ "max_size": 10000
+}

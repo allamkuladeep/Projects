@@ -1,0 +1,53 @@
+[
+ {
+  "input": {
+   "words": [
+    "wrt",
+    "wrf",
+    "er",
+    "ett",
+    "rftt"
+   ]
+  },
+  "output": "VALID_ORDER"
+ },
+ {
+  "input": {
+   "words": [
+    "z",
+    "x"
+   ]
+  },
+  "output": "VALID_ORDER"
+ },
+ {
+  "input": {
+   "words": [
+    "z",
+    "x",
+    "z"
+   ]
+  },
+  "output": ""
+ },
+ {
+  "input": {
+   "words": [
+    "abc",
+    "ab"
+   ]
+  },
+  "output": "",
+  "hidden": true
+ },
+ {
+  "input": {
+   "words": [
+    "ab",
+    "adc"
+   ]
+  },
+  "output": "VALID_ORDER",
+  "hidden": true
+ }
+]

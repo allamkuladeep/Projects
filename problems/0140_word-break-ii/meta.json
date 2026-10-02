@@ -1,0 +1,25 @@
+{
+ "id": 140,
+ "title": "Word Break II",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/word-break-ii",
+ "topic": "Backtracking",
+ "pattern": "Constraint backtracking (board / string)",
+ "pattern_code": "BTCONSTR",
+ "technique": "N-Queens, Sudoku, word search, palindrome partition, generate parentheses",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "wordBreakIi",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,151 @@
+{
+ "schema": 1,
+ "id": "kway-merge-k-sorted-arrays",
+ "title": "Merge k sorted arrays with a heap of heads",
+ "track": "patterns",
+ "group": "KWAY",
+ "topic": "Heap / Priority Queue",
+ "pattern_ids": [
+  "KWAY"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "meta",
+  "apple",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Seed a min-heap with (lists[i][0], i, 0) for every non-empty list.",
+  "Pop the smallest head, append it, and push the next element from the same list (if any).",
+  "The heap never holds more than k entries, so each of the N values costs O(log k)."
+ ],
+ "complexity": {
+  "time": "O(N log k)",
+  "space": "O(k) besides the output"
+ },
+ "kind": "function",
+ "entry": "merge_k_sorted",
+ "params": [
+  "lists"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "lists": [
+     [
+      1,
+      4,
+      5
+     ],
+     [
+      1,
+      3,
+      4
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "output": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "input": {
+    "lists": []
+   },
+   "output": []
+  },
+  {
+   "input": {
+    "lists": [
+     [],
+     [
+      0
+     ]
+    ]
+   },
+   "output": [
+    0
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 10000,
+ "variation": {
+  "title": "Kth smallest element in a sorted matrix",
+  "hints": [
+   "Each row is a sorted list: run the same heap-of-heads merge over the rows.",
+   "You only need the k-th popped value, so stop after k pops; the heap holds at most n entries."
+  ],
+  "complexity": {
+   "time": "O(k log n)",
+   "space": "O(n)"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "kth_smallest",
+  "params": [
+   "matrix",
+   "k"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "matrix": [
+      [
+       1,
+       5,
+       9
+      ],
+      [
+       10,
+       11,
+       13
+      ],
+      [
+       12,
+       13,
+       15
+      ]
+     ],
+     "k": 8
+    },
+    "output": 13
+   },
+   {
+    "input": {
+     "matrix": [
+      [
+       -5
+      ]
+     ],
+     "k": 1
+    },
+    "output": -5
+   }
+  ],
+  "min_size": 1,
+  "max_size": 100
+ }
+}

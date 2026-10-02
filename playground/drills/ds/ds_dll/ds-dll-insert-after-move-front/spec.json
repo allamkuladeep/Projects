@@ -1,0 +1,292 @@
+{
+ "schema": 1,
+ "id": "ds-dll-insert-after-move-front",
+ "title": "Doubly linked list: insert after a node and move to front",
+ "track": "ds",
+ "group": "DS_DLL",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "LLBASIC",
+  "DESIGN"
+ ],
+ "covers": [
+  "dll.insert_after",
+  "dll.move_to_front",
+  "dll.sentinels"
+ ],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Look the target node up in the key -> node dict; inserting after it is inserting between target and target.next.",
+  "Move-to-front is unlink + insert between the head sentinel and head.next. The node object is reused, so the dict needs no update."
+ ],
+ "complexity": {
+  "time": "O(1) per op, O(n) to_list",
+  "space": "O(n)"
+ },
+ "kind": "class",
+ "entry": "DoublyLinkedList",
+ "methods": [
+  "insert_tail",
+  "insert_after",
+  "move_to_front",
+  "to_list",
+  "to_list_reverse"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "DoublyLinkedList",
+     "insert_tail",
+     "insert_tail",
+     "insert_after",
+     "insert_after",
+     "insert_after",
+     "move_to_front",
+     "to_list",
+     "to_list_reverse",
+     "move_to_front",
+     "move_to_front",
+     "insert_after"
+    ],
+    "args": [
+     [],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      6
+     ],
+     [],
+     [],
+     [
+      6
+     ],
+     [
+      4
+     ],
+     [
+      6,
+      1
+     ]
+    ]
+   },
+   "output": [
+    null,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    [
+     6,
+     1,
+     5,
+     2
+    ],
+    [
+     2,
+     5,
+     1,
+     6
+    ],
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "DoublyLinkedList",
+     "move_to_front",
+     "insert_tail",
+     "insert_after",
+     "to_list_reverse"
+    ],
+    "args": [
+     [],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     []
+    ]
+   },
+   "output": [
+    null,
+    false,
+    true,
+    true,
+    [
+     2,
+     1
+    ]
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 1000,
+ "variation": {
+  "title": "Doubly linked list: insert before, move to back, pop front",
+  "hints": [
+   "Inserting before target is inserting between target.prev and target.",
+   "pop_front unlinks head.next (when it is not the tail sentinel) and removes its key from the dict."
+  ],
+  "complexity": {
+   "time": "O(1) per op, O(n) to_list",
+   "space": "O(n)"
+  },
+  "covers": [
+   "dll.delete_node"
+  ],
+  "kind": "class",
+  "entry": "DoublyLinkedList",
+  "methods": [
+   "insert_tail",
+   "insert_before",
+   "move_to_back",
+   "pop_front",
+   "to_list",
+   "to_list_reverse"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "ops": [
+      "DoublyLinkedList",
+      "insert_tail",
+      "insert_tail",
+      "insert_before",
+      "insert_before",
+      "move_to_back",
+      "to_list",
+      "pop_front",
+      "pop_front",
+      "to_list_reverse",
+      "insert_before"
+     ],
+     "args": [
+      [],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       0
+      ],
+      [],
+      [],
+      [],
+      [],
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    "output": [
+     null,
+     true,
+     true,
+     true,
+     true,
+     true,
+     [
+      1,
+      5,
+      2,
+      0
+     ],
+     1,
+     5,
+     [
+      0,
+      2
+     ],
+     false
+    ]
+   },
+   {
+    "input": {
+     "ops": [
+      "DoublyLinkedList",
+      "pop_front",
+      "move_to_back",
+      "insert_tail",
+      "pop_front",
+      "pop_front"
+     ],
+     "args": [
+      [],
+      [],
+      [
+       3
+      ],
+      [
+       3
+      ],
+      [],
+      []
+     ]
+    },
+    "output": [
+     null,
+     null,
+     false,
+     true,
+     3,
+     null
+    ]
+   }
+  ],
+  "min_size": 0,
+  "max_size": 1000
+ }
+}

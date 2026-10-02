@@ -1,0 +1,29 @@
+{
+ "id": 3,
+ "title": "Longest Substring Without Repeating Characters",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (variable size)",
+ "pattern_code": "SWVAR",
+ "technique": "Expand right, shrink left while invalid; longest/shortest substring with constraint",
+ "companies": {
+  "google": 62.5,
+  "amazon": 75.0,
+  "meta": 62.5,
+  "apple": 62.5,
+  "microsoft": 87.5
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "lengthOfLongestSubstring",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Variable sliding window with a last-seen index map; when s[r] was seen at index >= l, jump l past it."
+ ],
+ "complexity": "O(n) time, O(min(n, alphabet)) space",
+ "wrapper": ""
+}

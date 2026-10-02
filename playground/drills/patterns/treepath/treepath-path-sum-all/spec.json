@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "treepath-path-sum-all",
+ "title": "All root-to-leaf paths with a target sum",
+ "track": "patterns",
+ "group": "TREEPATH",
+ "topic": "Trees",
+ "pattern_ids": ["TREEPATH"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Keep one shared `path` list: append on the way down, pop on the way back (backtracking).", "Only a leaf (no children) can end a path; record a copy, `path[:]`, not the list itself."],
+ "complexity": {"time": "O(n * h)", "space": "O(h)"},
+ "kind": "function",
+ "entry": "path_sum",
+ "params": ["root", "target"],
+ "arg_types": {"root": "tree"},
+ "compare": "unordered",
+ "samples": [
+  {"input": {"root": [5, 4, 8, 11, null, 13, 4, 7, 2, null, null, 5, 1], "target": 22}, "output": [[5, 4, 11, 2], [5, 8, 4, 5]]},
+  {"input": {"root": [1, 2, 3], "target": 5}, "output": []},
+  {"input": {"root": [1, 2], "target": 3}, "output": [[1, 2]]}
+ ],
+ "min_size": 0,
+ "max_size": 2000
+}

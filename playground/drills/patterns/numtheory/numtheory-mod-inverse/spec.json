@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "id": "numtheory-mod-inverse",
+ "title": "Modular inverse with extended Euclid",
+ "track": "patterns",
+ "group": "NUMTHEORY",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["NUMTHEORY"],
+ "covers": ["math.mod_inverse"],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Extended Euclid keeps a coefficient s with a * s ≡ r (mod m) for every remainder r.", "Update (old_s, s) = (s, old_s - q * s) exactly like (old_r, r) = (r, old_r - q * r).", "If the final old_r (the gcd) is not 1 there is no inverse; otherwise return old_s % m."],
+ "complexity": {"time": "O(log m)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "mod_inverse",
+ "params": ["a", "m"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"a": 3, "m": 11}, "output": 4},
+  {"input": {"a": 6, "m": 9}, "output": -1},
+  {"input": {"a": 10, "m": 17}, "output": 12},
+  {"input": {"a": 1, "m": 2}, "output": 1}
+ ],
+ "min_size": 0,
+ "max_size": 30,
+ "variation": {
+  "title": "Inverses of 1..n modulo a prime in O(n)",
+  "hints": ["Write p = (p // i) * i + p % i and reduce mod p: inv[i] = -(p // i) * inv[p % i] mod p.", "p % i < i, so inv[p % i] is already known when you reach i."],
+  "complexity": {"time": "O(n)", "space": "O(n)"},
+  "covers": ["math.mod_inverse"],
+  "kind": "function",
+  "entry": "inverse_table",
+  "params": ["n", "p"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"n": 4, "p": 7}, "output": [1, 4, 5, 2]},
+   {"input": {"n": 1, "p": 2}, "output": [1]}
+  ],
+  "min_size": 1,
+  "max_size": 5000
+ }
+}

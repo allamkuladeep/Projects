@@ -1,0 +1,25 @@
+{
+ "id": 3129,
+ "title": "Find All Possible Stable Binary Arrays I",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/find-all-possible-stable-binary-arrays-i",
+ "topic": "Dynamic Programming",
+ "pattern": "Bitmask / memoized state DP",
+ "pattern_code": "DPBITMASK",
+ "technique": "Memo on (index, mask) or (index, remaining); partition to k subsets, target sum",
+ "companies": {
+  "google": 25.0,
+  "amazon": 12.5,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "findAllPossibleStableBinaryArraysI",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

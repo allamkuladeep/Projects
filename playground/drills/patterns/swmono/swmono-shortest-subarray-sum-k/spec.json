@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "swmono-shortest-subarray-sum-k",
+ "title": "Shortest subarray with sum at least k (negatives allowed)",
+ "track": "patterns",
+ "group": "SWMONO",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": ["SWMONO"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Use prefix sums P; a subarray (i, j] has sum P[j] - P[i]. Keep a deque of indices with increasing P.", "For each j: while P[j] - P[front] >= k, record j - front and pop the front (no later j can do better with it).", "Then pop from the back while P[back] >= P[j]: j is a later and smaller start, so it dominates."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "shortest_subarray",
+ "params": ["nums", "k"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [2, -1, 2], "k": 3}, "output": 3},
+  {"input": {"nums": [1, 2], "k": 4}, "output": -1},
+  {"input": {"nums": [84, -37, 32, 40, 95], "k": 167}, "output": 3},
+  {"input": {"nums": [1], "k": 1}, "output": 1}
+ ],
+ "min_size": 1,
+ "max_size": 2500
+}

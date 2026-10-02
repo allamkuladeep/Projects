@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "id": "treebfs-right-side-view",
+ "title": "Binary tree right side view",
+ "track": "patterns",
+ "group": "TREEBFS",
+ "topic": "Trees",
+ "pattern_ids": ["TREEBFS"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["meta", "amazon", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Process the queue one level at a time: record len(q) before the inner loop.", "The node popped last in a level is the one visible from the right."],
+ "complexity": {"time": "O(n)", "space": "O(w)"},
+ "kind": "function",
+ "entry": "right_side_view",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [1, 2, 3, null, 5, null, 4]}, "output": [1, 3, 4]},
+  {"input": {"root": [1, 2]}, "output": [1, 2]},
+  {"input": {"root": []}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 3000,
+ "variation": {
+  "title": "Average of each level",
+  "hints": ["Same level loop; sum the values of the level and divide by its size."],
+  "complexity": {"time": "O(n)", "space": "O(w)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "average_of_levels",
+  "params": ["root"],
+  "arg_types": {"root": "tree"},
+  "compare": "float_list",
+  "samples": [
+   {"input": {"root": [3, 9, 20, null, null, 15, 7]}, "output": [3.0, 14.5, 11.0]},
+   {"input": {"root": [1, 2]}, "output": [1.0, 2.0]}
+  ],
+  "min_size": 0,
+  "max_size": 3000
+ }
+}

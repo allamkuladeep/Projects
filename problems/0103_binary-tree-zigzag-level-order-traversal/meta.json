@@ -1,0 +1,25 @@
+{
+ "id": 103,
+ "title": "Binary Tree Zigzag Level Order Traversal",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal",
+ "topic": "Trees",
+ "pattern": "Tree BFS / level order",
+ "pattern_code": "TREEBFS",
+ "technique": "Queue by level: right side view, zigzag, level max/sum, vertical order with columns",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "microsoft": 50.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "binaryTreeZigzagLevelOrderTraversal",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

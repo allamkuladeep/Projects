@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "id": "ds-segtree-lazy-range-add",
+ "title": "Lazy segment tree: range add, range sum",
+ "track": "ds",
+ "group": "DS_SEGTREE",
+ "topic": "Range Queries",
+ "pattern_ids": ["SEGTREE"],
+ "covers": ["segtree.lazy_range_update", "segtree.range_query", "segtree.build"],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "microsoft", "amazon"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "A node fully inside the update range takes the update itself (sum += delta * length) and records lazy += delta; its children are not touched.",
+  "Before descending through a node with a pending tag, push it: apply it to both children and clear it.",
+  "After recursing in range_add, recompute the node's sum from its children."
+ ],
+ "complexity": {"time": "O(n) build, O(log n) per op", "space": "O(n)"},
+ "kind": "class",
+ "entry": "LazySegmentTree",
+ "methods": ["range_add", "range_sum"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["LazySegmentTree", "range_sum", "range_add", "range_sum", "range_sum", "range_add", "range_sum", "range_sum"],
+             "args": [[[1, 2, 3, 4, 5]], [0, 4], [1, 3, 10], [0, 4], [2, 2], [0, 2, -1], [0, 1], [3, 4]]},
+   "output": [null, 15, null, 45, 13, null, 11, 19]},
+  {"input": {"ops": ["LazySegmentTree", "range_add", "range_add", "range_sum"],
+             "args": [[[0]], [0, 0, 5], [0, 0, -7], [0, 0]]},
+   "output": [null, null, null, -2]}
+ ],
+ "min_size": 0,
+ "max_size": 600
+}

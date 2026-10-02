@@ -1,0 +1,26 @@
+{
+ "id": 443,
+ "title": "String Compression",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/string-compression",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Read/Write pointers (in-place)",
+ "pattern_code": "FASTSLOW",
+ "technique": "In-place overwrite with write index; remove/dedupe/move zeroes/compress",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "stringCompression",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

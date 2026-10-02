@@ -1,0 +1,26 @@
+{
+ "id": 68,
+ "title": "Text Justification",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/text-justification",
+ "topic": "Strings",
+ "pattern": "String processing & simulation",
+ "pattern_code": "STRING",
+ "technique": "Two-pass build, reverse words, zigzag, justification, abbreviation",
+ "companies": {
+  "google": 37.5,
+  "amazon": 12.5,
+  "apple": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "textJustification",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

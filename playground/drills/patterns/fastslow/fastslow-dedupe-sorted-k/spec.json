@@ -1,0 +1,166 @@
+{
+ "schema": 1,
+ "id": "fastslow-dedupe-sorted-k",
+ "title": "Keep at most k copies (sorted, in place)",
+ "track": "patterns",
+ "group": "FASTSLOW",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": [
+  "FASTSLOW"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "In a sorted list, x may be written when fewer than k values are written so far, or when nums[w - k] != x.",
+  "Compare with the WRITTEN prefix (nums[w - k]), not with the original neighbours."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "keep_at_most_k",
+ "params": [
+  "nums",
+  "k"
+ ],
+ "output_from": "arg:nums",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     3
+    ],
+    "k": 2
+   },
+   "output": [
+    1,
+    1,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3
+    ],
+    "k": 2
+   },
+   "output": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     1
+    ],
+    "k": 1
+   },
+   "output": [
+    1
+   ]
+  },
+  {
+   "input": {
+    "nums": [],
+    "k": 3
+   },
+   "output": []
+  }
+ ],
+ "min_size": 0,
+ "max_size": 20000,
+ "variation": {
+  "title": "Dedupe an unsorted list, keeping first occurrences",
+  "hints": [
+   "The list is not sorted, so remember what was written in a set.",
+   "Same read/write loop: write x only the first time it is seen, then truncate."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(n)"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "dedupe_keep_first",
+  "params": [
+   "nums"
+  ],
+  "output_from": "arg:nums",
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "nums": [
+      3,
+      1,
+      3,
+      2,
+      1
+     ]
+    },
+    "output": [
+     3,
+     1,
+     2
+    ]
+   },
+   {
+    "input": {
+     "nums": [
+      5,
+      5
+     ]
+    },
+    "output": [
+     5
+    ]
+   },
+   {
+    "input": {
+     "nums": []
+    },
+    "output": []
+   }
+  ],
+  "min_size": 0,
+  "max_size": 20000
+ }
+}

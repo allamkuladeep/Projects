@@ -1,0 +1,80 @@
+[
+ {
+  "input": {
+   "nums": [
+    2,
+    0,
+    2,
+    1,
+    1,
+    0
+   ]
+  },
+  "output": null,
+  "expect_arg": {
+   "nums": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2
+   ]
+  }
+ },
+ {
+  "input": {
+   "nums": [
+    2,
+    0,
+    1
+   ]
+  },
+  "output": null,
+  "expect_arg": {
+   "nums": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ {
+  "input": {
+   "nums": [
+    1
+   ]
+  },
+  "output": null,
+  "expect_arg": {
+   "nums": [
+    1
+   ]
+  },
+  "hidden": true
+ },
+ {
+  "input": {
+   "nums": [
+    2,
+    2,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  "output": null,
+  "expect_arg": {
+   "nums": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  "hidden": true
+ }
+]

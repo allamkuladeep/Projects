@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "id": "kadane-stock-one-trade",
+ "title": "Best time to buy and sell once",
+ "track": "patterns",
+ "group": "KADANE",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "KADANE"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "meta",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Keep the lowest price seen so far; selling today earns price - lowest.",
+  "Update the best profit before (or regardless of) lowering the minimum; the answer is never negative."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "max_profit",
+ "params": [
+  "prices"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "prices": [
+     7,
+     1,
+     5,
+     3,
+     6,
+     4
+    ]
+   },
+   "output": 5
+  },
+  {
+   "input": {
+    "prices": [
+     7,
+     6,
+     4,
+     3,
+     1
+    ]
+   },
+   "output": 0
+  },
+  {
+   "input": {
+    "prices": []
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 20000
+}

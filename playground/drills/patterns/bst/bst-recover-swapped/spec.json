@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "bst-recover-swapped",
+ "title": "Recover a BST with two swapped values",
+ "track": "patterns",
+ "group": "BST",
+ "topic": "Trees",
+ "pattern_ids": ["BST"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["microsoft", "amazon", "google"],
+ "levels": ["skeleton", "template"],
+ "hints": ["An inorder walk of a BST is increasing; a swap creates one or two 'drops' where prev.val > cur.val.", "first = prev at the first drop; second = cur at the last drop. Swap their values."],
+ "complexity": {"time": "O(n)", "space": "O(h)"},
+ "kind": "function",
+ "entry": "recover_tree",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "output_from": "arg:root",
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [1, 3, null, null, 2]}, "output": [3, 1, null, null, 2]},
+  {"input": {"root": [3, 1, 4, null, null, 2]}, "output": [2, 1, 4, null, null, 3]}
+ ],
+ "min_size": 2,
+ "max_size": 3000
+}

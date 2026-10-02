@@ -1,0 +1,146 @@
+{
+ "schema": 1,
+ "id": "ds-sll-reverse",
+ "title": "Reverse a singly linked list (iterative)",
+ "track": "ds",
+ "group": "DS_SLL",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "LLBASIC"
+ ],
+ "covers": [
+  "sll.reverse_iter"
+ ],
+ "order": 2,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Walk with prev = None and cur = head. Save nxt = cur.next before you overwrite cur.next.",
+  "Each step: cur.next = prev, prev = cur, cur = nxt. When cur is None, prev is the new head."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "reverse_list",
+ "params": [
+  "head"
+ ],
+ "arg_types": {
+  "head": "list"
+ },
+ "return_type": "list",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "output": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "input": {
+    "head": []
+   },
+   "output": []
+  },
+  {
+   "input": {
+    "head": [
+     7,
+     7,
+     8
+    ]
+   },
+   "output": [
+    8,
+    7,
+    7
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 5000,
+ "variation": {
+  "title": "Reverse a singly linked list (recursive)",
+  "hints": [
+   "Base case: an empty list or a single node is already reversed.",
+   "Reverse head.next recursively; afterwards head.next is the tail of the reversed part, so set head.next.next = head and head.next = None."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(n) recursion stack"
+  },
+  "covers": [
+   "sll.reverse_rec"
+  ],
+  "kind": "function",
+  "entry": "reverse_recursive",
+  "params": [
+   "head"
+  ],
+  "arg_types": {
+   "head": "list"
+  },
+  "return_type": "list",
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "head": [
+      1,
+      2,
+      3
+     ]
+    },
+    "output": [
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "input": {
+     "head": [
+      4
+     ]
+    },
+    "output": [
+     4
+    ]
+   },
+   {
+    "input": {
+     "head": []
+    },
+    "output": []
+   }
+  ],
+  "min_size": 0,
+  "max_size": 5000
+ }
+}

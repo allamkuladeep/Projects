@@ -1,0 +1,28 @@
+{
+ "id": 1631,
+ "title": "Path With Minimum Effort",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/path-with-minimum-effort",
+ "topic": "Graphs",
+ "pattern": "Dijkstra / weighted shortest path",
+ "pattern_code": "DIJKSTRA",
+ "technique": "Min-heap of (dist,node); k-stops = Bellman-Ford; grid effort = Dijkstra on cells",
+ "companies": {
+  "google": 12.5,
+  "meta": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "Microsoft SDE2 India 2026: \"shortest path in a weighted grid with constraints\" (Dijkstra on grid). Amazon OA Feb 2026 also Dijkstra-based.",
+ "entry": "minimumEffortPath",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Dijkstra where the path cost is max(edge) instead of sum.",
+  "Alternative: binary search the answer + BFS feasibility."
+ ],
+ "complexity": "O(mn log(mn))",
+ "wrapper": ""
+}

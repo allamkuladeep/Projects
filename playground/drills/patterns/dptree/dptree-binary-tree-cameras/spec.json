@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "id": "dptree-binary-tree-cameras",
+ "title": "Binary tree cameras",
+ "track": "patterns",
+ "group": "DPTREE",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPTREE", "TREEDFS"],
+ "covers": ["dp.tree"],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Three states per node: it has a camera; no camera but covered by a child; no camera and waiting for its parent.",
+  "cam = 1 + sum(min of all three) over children; waiting = sum(covered) over children; covered = sum(min(cam, covered)) plus the cheapest way to force one child camera."
+ ],
+ "complexity": {"time": "O(n)", "space": "O(h)"},
+ "kind": "function",
+ "entry": "min_camera_cover",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [0, 0, null, 0, 0]}, "output": 1},
+  {"input": {"root": [0, 0, null, 0, null, 0, null, null, 0]}, "output": 2},
+  {"input": {"root": [0]}, "output": 1}
+ ],
+ "min_size": 1,
+ "max_size": 2000
+}

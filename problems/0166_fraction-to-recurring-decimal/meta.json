@@ -1,0 +1,23 @@
+{
+ "id": 166,
+ "title": "Fraction to Recurring Decimal",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/fraction-to-recurring-decimal",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Math / Number handling",
+ "pattern_code": "MATH",
+ "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division",
+ "companies": {
+  "google": 12.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "fractionToRecurringDecimal",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

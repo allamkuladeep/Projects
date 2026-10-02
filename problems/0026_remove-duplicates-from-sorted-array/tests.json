@@ -1,0 +1,61 @@
+[
+ {
+  "input": {
+   "nums": [
+    1,
+    1,
+    2
+   ]
+  },
+  "output": 2,
+  "expect_arg": {
+   "nums": [
+    1,
+    2
+   ]
+  },
+  "k_prefix": true
+ },
+ {
+  "input": {
+   "nums": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  "output": 5,
+  "expect_arg": {
+   "nums": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "k_prefix": true
+ },
+ {
+  "input": {
+   "nums": [
+    7
+   ]
+  },
+  "output": 1,
+  "expect_arg": {
+   "nums": [
+    7
+   ]
+  },
+  "k_prefix": true,
+  "hidden": true
+ }
+]

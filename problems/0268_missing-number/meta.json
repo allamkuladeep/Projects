@@ -1,0 +1,25 @@
+{
+ "id": 268,
+ "title": "Missing Number",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/missing-number",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Bit Manipulation",
+ "pattern_code": "BIT",
+ "technique": "XOR cancels pairs, n&(n-1), count bits, add without +, single number II",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "missingNumber",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

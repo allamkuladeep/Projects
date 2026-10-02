@@ -1,0 +1,30 @@
+{
+ "id": 347,
+ "title": "Top K Frequent Elements",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/top-k-frequent-elements",
+ "topic": "Heap / Priority Queue",
+ "pattern": "Top-K / Kth element",
+ "pattern_code": "HEAP",
+ "technique": "Min-heap of size k or quickselect; bucket sort for frequencies",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 75.0,
+  "apple": 62.5,
+  "microsoft": 50.0
+ },
+ "tier": 1,
+ "note": "Apple L4 Hyderabad; asked to give two approaches (heap vs bucket sort).",
+ "entry": "topKFrequent",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "unordered",
+ "hints": [
+  "Count with a dict. Heap of size k -> O(n log k).",
+  "Bucket sort by frequency (index = count) -> O(n)."
+ ],
+ "complexity": "O(n) with buckets, O(n log k) with a heap",
+ "wrapper": ""
+}

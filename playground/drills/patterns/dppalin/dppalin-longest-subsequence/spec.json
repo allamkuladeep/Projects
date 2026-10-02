@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dppalin-longest-subsequence",
+ "title": "Longest palindromic subsequence",
+ "track": "patterns",
+ "group": "DPPALIN",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPPALIN"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "best[i][j] = longest palindromic subsequence inside s[i..j]; best[i][i] = 1.",
+  "Equal ends: best[i+1][j-1] + 2. Otherwise max(best[i+1][j], best[i][j-1]). Fill i from right to left."
+ ],
+ "complexity": {"time": "O(n^2)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "longest_palindrome_subseq",
+ "params": ["s"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "bbbab"}, "output": 4},
+  {"input": {"s": "cbbd"}, "output": 2},
+  {"input": {"s": "a"}, "output": 1}
+ ],
+ "min_size": 1,
+ "max_size": 300
+}

@@ -1,0 +1,29 @@
+{
+ "id": 36,
+ "title": "Valid Sudoku",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/valid-sudoku",
+ "topic": "Arrays & Hashing",
+ "pattern": "Matrix traversal & in-place transform",
+ "pattern_code": "MATRIX",
+ "technique": "Spiral/diagonal walk, rotate via transpose+reverse, layer bounds, marker rows",
+ "companies": {
+  "google": 25.0,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "apple": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "isValidSudoku",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "One pass; for each digit record (row, d), (col, d), (box, d) in a set; a repeat means invalid. Box id = (r//3)*3 + c//3."
+ ],
+ "complexity": "O(81)",
+ "wrapper": ""
+}

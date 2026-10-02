@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dp1d-decode-ways",
+ "title": "Decode ways (mod 10^9 + 7)",
+ "track": "patterns",
+ "group": "DP1D",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DP1D"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "ways[i] (prefix of length i) gets ways[i-1] if s[i-1] is not '0', plus ways[i-2] if s[i-2:i] is between 10 and 26.",
+  "Only the last two values are needed; keep them in two variables and reduce mod 10^9 + 7."
+ ],
+ "complexity": {"time": "O(n)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "num_decodings",
+ "params": ["s"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "226"}, "output": 3},
+  {"input": {"s": "06"}, "output": 0},
+  {"input": {"s": "11106"}, "output": 2}
+ ],
+ "min_size": 1,
+ "max_size": 10000
+}

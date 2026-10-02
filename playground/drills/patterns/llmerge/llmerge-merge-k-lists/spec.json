@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "id": "llmerge-merge-k-lists",
+ "title": "Merge k sorted lists (divide and conquer)",
+ "track": "patterns",
+ "group": "LLMERGE",
+ "topic": "Linked List",
+ "pattern_ids": [
+  "LLMERGE",
+  "DIVCONQ"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": [
+  "amazon",
+  "google",
+  "meta",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Merging the lists one by one into an accumulator costs O(k * N). Pair them up instead.",
+  "Each round merges list i with list i + step for i = 0, 2*step, 4*step, ...; double step until it reaches k. That is log k rounds of O(N) work.",
+  "Empty input (k == 0) returns None; empty lists inside the input are just None heads."
+ ],
+ "complexity": {
+  "time": "O(N log k)",
+  "space": "O(1) besides the input list"
+ },
+ "kind": "function",
+ "entry": "merge_k",
+ "params": [
+  "lists"
+ ],
+ "return_type": "list",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "lists": [
+     [
+      1,
+      4,
+      5
+     ],
+     [
+      1,
+      3,
+      4
+     ],
+     [
+      2,
+      6
+     ]
+    ]
+   },
+   "output": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "input": {
+    "lists": []
+   },
+   "output": []
+  },
+  {
+   "input": {
+    "lists": [
+     [],
+     [
+      -1,
+      7
+     ],
+     []
+    ]
+   },
+   "output": [
+    -1,
+    7
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 5000
+}

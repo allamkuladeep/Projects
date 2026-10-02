@@ -1,0 +1,31 @@
+{
+ "id": 2,
+ "title": "Add Two Numbers",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/add-two-numbers",
+ "topic": "Linked List",
+ "pattern": "Merge / sort linked lists",
+ "pattern_code": "LLMERGE",
+ "technique": "Two-list merge, merge sort on list, add-two-numbers with carry",
+ "companies": {
+  "google": 75.0,
+  "amazon": 75.0,
+  "meta": 75.0,
+  "microsoft": 87.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "addTwoNumbers",
+ "kind": "function",
+ "arg_types": {
+  "l1": "list",
+  "l2": "list"
+ },
+ "return_type": "list",
+ "compare": "exact",
+ "hints": [
+  "Walk both lists with a carry; loop while either list or carry remains."
+ ],
+ "complexity": "O(max(m,n))",
+ "wrapper": ""
+}

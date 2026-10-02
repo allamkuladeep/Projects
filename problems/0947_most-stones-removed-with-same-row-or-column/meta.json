@@ -1,0 +1,25 @@
+{
+ "id": 947,
+ "title": "Most Stones Removed with Same Row or Column",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column",
+ "topic": "Graphs",
+ "pattern": "Union-Find (DSU)",
+ "pattern_code": "UNIONFIND",
+ "technique": "Path compression + union by rank; accounts merge, provinces, redundant edges",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "mostStonesRemovedWithSameRowOrColumn",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

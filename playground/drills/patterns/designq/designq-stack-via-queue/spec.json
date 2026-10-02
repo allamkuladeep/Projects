@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "id": "designq-stack-via-queue",
+ "title": "Stack using a single queue",
+ "track": "patterns",
+ "group": "DESIGNQ",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "DESIGNQ"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Easy",
+ "companies": [
+  "amazon",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "After appending x to the back, rotate the older elements: popleft and append them len - 1 times.",
+  "Now the front of the queue is always the top of the stack, so pop/top are popleft/[0]."
+ ],
+ "complexity": {
+  "time": "push O(n), pop/top/empty O(1)",
+  "space": "O(n)"
+ },
+ "kind": "class",
+ "entry": "QueueStack",
+ "methods": [
+  "push",
+  "pop",
+  "top",
+  "empty"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "QueueStack",
+     "push",
+     "push",
+     "top",
+     "pop",
+     "empty",
+     "pop",
+     "empty"
+    ],
+    "args": [
+     [],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    2,
+    2,
+    false,
+    1,
+    true
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "QueueStack",
+     "pop",
+     "top",
+     "push",
+     "push",
+     "push",
+     "pop",
+     "top"
+    ],
+    "args": [
+     [],
+     [],
+     [],
+     [
+      4
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    6,
+    5
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

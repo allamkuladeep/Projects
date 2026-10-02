@@ -1,0 +1,26 @@
+{
+ "id": 713,
+ "title": "Subarray Product Less Than K",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/subarray-product-less-than-k",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (variable size)",
+ "pattern_code": "SWVAR",
+ "technique": "Expand right, shrink left while invalid; longest/shortest substring with constraint",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 37.5,
+  "apple": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "subarrayProductLessThanK",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "id": "ds-hashmap-resize",
+ "title": "Growable hash map with load-factor rehash",
+ "track": "ds",
+ "group": "DS_HASHMAP",
+ "topic": "Hashing",
+ "pattern_ids": ["HASH", "DESIGN"],
+ "covers": ["hashmap.resize", "hashmap.chaining", "hashmap.put", "hashmap.get", "hashmap.remove"],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["amazon", "meta", "google"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Check the load factor right after inserting a NEW key: grow when 4 * size > 3 * capacity.",
+  "Rehash means re-bucketing every pair with key % new_capacity; copying the old bucket list is wrong.",
+  "Overwriting an existing key or removing a key never resizes in this drill."
+ ],
+ "complexity": {"time": "O(1) amortised per op", "space": "O(n)"},
+ "kind": "class",
+ "entry": "ResizingHashMap",
+ "methods": ["put", "get", "remove", "size", "capacity", "chain_length"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["ResizingHashMap", "put", "put", "put", "put", "put", "put", "capacity", "chain_length", "put", "capacity", "chain_length", "chain_length", "get", "size"],
+             "args": [[], [0, 1], [8, 2], [16, 3], [1, 4], [2, 5], [3, 6], [], [0], [4, 7], [], [0], [8], [16], []]},
+   "output": [null, null, null, null, null, null, null, 8, 3, null, 16, 2, 1, 3, 7],
+   "note": "The 7th key makes 4*7 > 3*8, so the table doubles to 16 and 0,8,16 split into buckets 0 and 8."},
+  {"input": {"ops": ["ResizingHashMap", "put", "put", "remove", "remove", "get", "size", "capacity"],
+             "args": [[], [5, 50], [5, 51], [5], [5], [5], [], []]},
+   "output": [null, null, null, true, false, -1, 0, 8]}
+ ],
+ "min_size": 0,
+ "max_size": 1500
+}

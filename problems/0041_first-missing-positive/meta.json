@@ -1,0 +1,26 @@
+{
+ "id": 41,
+ "title": "First Missing Positive",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/first-missing-positive",
+ "topic": "Arrays & Hashing",
+ "pattern": "Cyclic Sort / index-as-hash",
+ "pattern_code": "CYCLIC",
+ "technique": "Values in 1..n: swap into place or negate index to find missing/duplicate in O(1) space",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "firstMissingPositive",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

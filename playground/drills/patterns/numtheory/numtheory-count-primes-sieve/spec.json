@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "id": "numtheory-count-primes-sieve",
+ "title": "Count primes below n (sieve of Eratosthenes)",
+ "track": "patterns",
+ "group": "NUMTHEORY",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["NUMTHEORY"],
+ "covers": ["math.sieve"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["amazon", "microsoft", "apple", "google"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Keep a boolean table; for each prime p with p * p < n, cross out p*p, p*p + p, ...", "Start crossing at p * p: smaller multiples were already crossed out by smaller primes.", "Slice assignment is_prime[p*p::p] = ... is the fast way to cross out in Python."],
+ "complexity": {"time": "O(n log log n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "count_primes",
+ "params": ["n"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"n": 10}, "output": 4},
+  {"input": {"n": 0}, "output": 0},
+  {"input": {"n": 3}, "output": 1},
+  {"input": {"n": 100}, "output": 25}
+ ],
+ "min_size": 0,
+ "max_size": 100000,
+ "variation": {
+  "title": "Factorize many numbers with a smallest-prime-factor sieve",
+  "hints": ["Sieve once: spf[x] = smallest prime dividing x.", "Factorize x by repeatedly appending spf[x] and dividing x by it until x == 1."],
+  "complexity": {"time": "O(M log log M + total factors)", "space": "O(M)"},
+  "covers": ["math.sieve"],
+  "kind": "function",
+  "entry": "factorize_all",
+  "params": ["nums"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"nums": [12, 1, 7]}, "output": [[2, 2, 3], [], [7]]},
+   {"input": {"nums": [10000]}, "output": [[2, 2, 2, 2, 5, 5, 5, 5]]}
+  ],
+  "min_size": 0,
+  "max_size": 1000
+ }
+}

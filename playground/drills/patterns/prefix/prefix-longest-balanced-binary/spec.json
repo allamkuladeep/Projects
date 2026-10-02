@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "id": "prefix-longest-balanced-binary",
+ "title": "Longest subarray with equal 0s and 1s",
+ "track": "patterns",
+ "group": "PREFIX",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "PREFIX"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "meta",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Map 0 to -1 and 1 to +1. A subarray is balanced exactly when its sum is 0.",
+  "Two equal prefix sums bound a balanced subarray; store the FIRST index of each prefix sum to maximise the length."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "find_max_length",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     0,
+     1
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "nums": [
+     0,
+     1,
+     0
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "nums": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "output": 6
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     1
+    ]
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 20000
+}

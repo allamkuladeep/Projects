@@ -1,0 +1,47 @@
+[
+ {
+  "input": {
+   "root": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "output": 3
+ },
+ {
+  "input": {
+   "root": [
+    1,
+    2
+   ]
+  },
+  "output": 1
+ },
+ {
+  "input": {
+   "root": [
+    1
+   ]
+  },
+  "output": 0
+ },
+ {
+  "input": {
+   "root": [
+    1,
+    2,
+    null,
+    3,
+    null,
+    4,
+    null,
+    5
+   ]
+  },
+  "output": 4,
+  "hidden": true
+ }
+]

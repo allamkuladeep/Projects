@@ -1,0 +1,28 @@
+{
+ "id": 20,
+ "title": "Valid Parentheses",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/valid-parentheses",
+ "topic": "Stack & Queue",
+ "pattern": "Stack (matching / simulation)",
+ "pattern_code": "STACK",
+ "technique": "Push open, pop on match; simulate collisions, undo, path segments, decode",
+ "companies": {
+  "google": 62.5,
+  "amazon": 62.5,
+  "meta": 75.0,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "isValid",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Stack: push opens; on a close, the top must be the matching open. Empty stack at the end."
+ ],
+ "complexity": "O(n) time, O(n) space",
+ "wrapper": ""
+}

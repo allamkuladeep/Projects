@@ -1,0 +1,25 @@
+{
+ "id": 3010,
+ "title": "Divide an Array Into Subarrays With Minimum Cost I",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/divide-an-array-into-subarrays-with-minimum-cost-i",
+ "topic": "Arrays & Hashing",
+ "pattern": "Greedy",
+ "pattern_code": "GREEDY",
+ "technique": "Sort + local optimal choice; prove exchange argument; jump reach, gas, cookies, boats",
+ "companies": {
+  "google": 25.0,
+  "amazon": 50.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "divideAnArrayIntoSubarraysWithMinimumCostI",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

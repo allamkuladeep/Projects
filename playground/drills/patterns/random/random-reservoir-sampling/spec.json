@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "id": "random-reservoir-sampling",
+ "title": "Reservoir sampling (k items from a stream)",
+ "track": "patterns",
+ "group": "RANDOM",
+ "topic": "Design & Simulation",
+ "pattern_ids": ["RANDOM"],
+ "covers": ["rand.reservoir"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "meta", "microsoft", "amazon"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Fill the reservoir with the first k items.", "For item i >= k (0-based) draw j = rng.randint(0, i); if j < k replace reservoir[j] with the item. Each item ends up kept with probability k / n.", "Read the stream once, left to right, as if you could not know its length in advance."],
+ "complexity": {"time": "O(n)", "space": "O(k)"},
+ "kind": "function",
+ "entry": "reservoir_sample",
+ "params": ["stream", "k"],
+ "compare": "custom",
+ "rng_param": "rng",
+ "samples": [
+  {"input": {"stream": [1, 2, 3, 4, 5], "k": 2}, "output": [1, 4], "note": "any 2 values drawn from distinct stream positions are accepted"},
+  {"input": {"stream": [7, 7, 8], "k": 5}, "output": [7, 7, 8]},
+  {"input": {"stream": [], "k": 3}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 2000,
+ "variation": {
+  "title": "Random index of a target value (reservoir of size 1)",
+  "hints": ["Count matches as you scan; on the c-th match replace the answer with probability 1 / c (rng.randint(1, c) == 1).", "This picks each matching index with equal probability without storing them."],
+  "complexity": {"time": "O(n)", "space": "O(1)"},
+  "covers": ["rand.reservoir"],
+  "kind": "function",
+  "entry": "pick_index",
+  "params": ["nums", "target"],
+  "compare": "custom",
+  "rng_param": "rng",
+  "samples": [
+   {"input": {"nums": [1, 2, 3, 3, 3], "target": 3}, "output": 2, "note": "2, 3 or 4 is accepted"},
+   {"input": {"nums": [5], "target": 5}, "output": 0}
+  ],
+  "min_size": 1,
+  "max_size": 2000
+ }
+}

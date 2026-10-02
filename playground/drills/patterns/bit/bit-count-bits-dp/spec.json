@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "id": "bit-count-bits-dp",
+ "title": "Count set bits for every number 0..n",
+ "track": "patterns",
+ "group": "BIT",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["BIT"],
+ "covers": ["bitm.popcount"],
+ "order": 4,
+ "difficulty": "Easy",
+ "companies": ["apple", "amazon", "google"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["i & (i - 1) clears the lowest set bit of i, so it has exactly one fewer 1-bit.", "ans[i] = ans[i & (i - 1)] + 1, filled left to right."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "count_bits",
+ "params": ["n"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"n": 5}, "output": [0, 1, 1, 2, 1, 2]},
+  {"input": {"n": 0}, "output": [0]}
+ ],
+ "min_size": 0,
+ "max_size": 5000,
+ "variation": {
+  "title": "Total Hamming distance over all pairs",
+  "hints": ["Count bit by bit instead of pair by pair.", "If c values have bit b set, that bit contributes c * (n - c) differing pairs."],
+  "complexity": {"time": "O(30 n)", "space": "O(1)"},
+  "covers": ["bitm.popcount"],
+  "kind": "function",
+  "entry": "total_hamming",
+  "params": ["nums"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"nums": [4, 14, 2]}, "output": 6},
+   {"input": {"nums": [1]}, "output": 0}
+  ],
+  "min_size": 0,
+  "max_size": 1000
+ }
+}

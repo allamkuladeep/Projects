@@ -1,0 +1,28 @@
+{
+ "id": 494,
+ "title": "Target Sum",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/target-sum",
+ "topic": "Dynamic Programming",
+ "pattern": "Bitmask / memoized state DP",
+ "pattern_code": "DPBITMASK",
+ "technique": "Memo on (index, mask) or (index, remaining); partition to k subsets, target sum",
+ "companies": {
+  "google": 25.0,
+  "amazon": 12.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "Microsoft 2026: \"Target Sum variations\".",
+ "entry": "findTargetSumWays",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Let P = sum of positives; need P - (S - P) = target -> P = (S+target)/2 -> count subsets with that sum (0/1 knapsack counting).",
+  "Or memoised recursion on (index, running sum)."
+ ],
+ "complexity": "O(n * sum)",
+ "wrapper": ""
+}

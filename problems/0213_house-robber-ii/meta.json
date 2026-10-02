@@ -1,0 +1,26 @@
+{
+ "id": 213,
+ "title": "House Robber II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/house-robber-ii",
+ "topic": "Dynamic Programming",
+ "pattern": "1-D DP (linear sequence)",
+ "pattern_code": "DP1D",
+ "technique": "dp[i] from dp[i-1], dp[i-2]; climbing stairs, house robber, decode ways, word break",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0
+ },
+ "tier": 4,
+ "note": "Apple 2026: \"stickler thief in a circular array\" with modifications.",
+ "entry": "rob",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Answer = max(rob(nums[:-1]), rob(nums[1:])); handle n == 1."
+ ],
+ "complexity": "O(n)",
+ "wrapper": ""
+}

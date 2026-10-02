@@ -1,0 +1,23 @@
+{
+ "id": 886,
+ "title": "Possible Bipartition",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/possible-bipartition",
+ "topic": "Graphs",
+ "pattern": "Advanced graph (bipartite, MST, bridges, Euler)",
+ "pattern_code": "GRAPHADV",
+ "technique": "2-coloring, Kruskal/Prim, Tarjan low-link, Hierholzer",
+ "companies": {
+  "amazon": 12.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "possibleBipartition",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

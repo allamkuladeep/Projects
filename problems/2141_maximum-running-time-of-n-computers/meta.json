@@ -1,0 +1,25 @@
+{
+ "id": 2141,
+ "title": "Maximum Running Time of N Computers",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/maximum-running-time-of-n-computers",
+ "topic": "Binary Search",
+ "pattern": "Binary Search on Answer space",
+ "pattern_code": "BSANSWER",
+ "technique": "Monotonic feasibility check f(x); minimize max / maximize min (Koko, ship packages)",
+ "companies": {
+  "google": 25.0,
+  "amazon": 12.5,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "maximumRunningTimeOfNComputers",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

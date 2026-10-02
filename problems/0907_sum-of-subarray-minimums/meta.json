@@ -1,0 +1,25 @@
+{
+ "id": 907,
+ "title": "Sum of Subarray Minimums",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/sum-of-subarray-minimums",
+ "topic": "Stack & Queue",
+ "pattern": "Monotonic Stack",
+ "pattern_code": "MONOSTACK",
+ "technique": "Next greater/smaller; histogram area; stock span; sum of subarray minimums",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "sumOfSubarrayMinimums",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

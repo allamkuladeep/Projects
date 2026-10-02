@@ -1,0 +1,26 @@
+{
+ "id": 83,
+ "title": "Remove Duplicates from Sorted List",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list",
+ "topic": "Linked List",
+ "pattern": "Linked List manipulation",
+ "pattern_code": "LLBASIC",
+ "technique": "Dummy head, prev/curr/next rewiring, reverse (whole/k-group/range), reorder",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "removeDuplicatesFromSortedList",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

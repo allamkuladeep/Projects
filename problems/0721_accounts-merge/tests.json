@@ -1,0 +1,73 @@
+[
+ {
+  "input": {
+   "accounts": [
+    [
+     "John",
+     "johnsmith@mail.com",
+     "john_newyork@mail.com"
+    ],
+    [
+     "John",
+     "johnsmith@mail.com",
+     "john00@mail.com"
+    ],
+    [
+     "Mary",
+     "mary@mail.com"
+    ],
+    [
+     "John",
+     "johnnybravo@mail.com"
+    ]
+   ]
+  },
+  "output": [
+   [
+    "John",
+    "john00@mail.com",
+    "john_newyork@mail.com",
+    "johnsmith@mail.com"
+   ],
+   [
+    "Mary",
+    "mary@mail.com"
+   ],
+   [
+    "John",
+    "johnnybravo@mail.com"
+   ]
+  ]
+ },
+ {
+  "input": {
+   "accounts": [
+    [
+     "A",
+     "a@x.com"
+    ],
+    [
+     "B",
+     "b@x.com"
+    ],
+    [
+     "A",
+     "a@x.com",
+     "c@x.com"
+    ]
+   ]
+  },
+  "output": [
+   [
+    "A",
+    "a@x.com",
+    "c@x.com"
+   ],
+   [
+    "B",
+    "b@x.com"
+   ]
+  ],
+  "hidden": true
+ }
+]

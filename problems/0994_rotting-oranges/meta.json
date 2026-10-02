@@ -1,0 +1,28 @@
+{
+ "id": 994,
+ "title": "Rotting Oranges",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/rotting-oranges",
+ "topic": "Graphs",
+ "pattern": "BFS shortest path (unweighted / multi-source)",
+ "pattern_code": "GRAPHBFS",
+ "technique": "Level BFS from all sources at once; word ladder; knight moves; 01 matrix",
+ "companies": {
+  "google": 37.5,
+  "amazon": 75.0,
+  "meta": 50.0,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "orangesRotting",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Multi-source BFS: enqueue all rotten cells at t=0; count fresh; the answer is the last level reached."
+ ],
+ "complexity": "O(mn)",
+ "wrapper": ""
+}

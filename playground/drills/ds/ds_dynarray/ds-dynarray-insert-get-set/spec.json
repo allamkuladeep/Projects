@@ -1,0 +1,153 @@
+{
+ "schema": 1,
+ "id": "ds-dynarray-insert-get-set",
+ "title": "Dynamic array: insert at index, get and set",
+ "track": "ds",
+ "group": "DS_DYNARRAY",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "DESIGN"
+ ],
+ "covers": [
+  "dynarray.insert_at",
+  "dynarray.get_set"
+ ],
+ "order": 2,
+ "difficulty": "Easy",
+ "companies": [
+  "amazon",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Validate the index first: insert allows 0 <= i <= size, get/set allow 0 <= i < size.",
+  "Grow before shifting, then move data[i:size] one slot to the right (from the end backwards) and write x at i."
+ ],
+ "complexity": {
+  "time": "O(n) insert, O(1) get/set",
+  "space": "O(capacity)"
+ },
+ "kind": "class",
+ "entry": "DynArray",
+ "methods": [
+  "append",
+  "insert",
+  "get",
+  "set",
+  "size",
+  "capacity"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "DynArray",
+     "append",
+     "append",
+     "insert",
+     "insert",
+     "get",
+     "set",
+     "get",
+     "insert",
+     "set",
+     "size",
+     "capacity"
+    ],
+    "args": [
+     [],
+     [
+      1
+     ],
+     [
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      3
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      4,
+      1
+     ],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    true,
+    true,
+    2,
+    true,
+    9,
+    false,
+    false,
+    4,
+    4
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "DynArray",
+     "insert",
+     "get",
+     "get",
+     "set"
+    ],
+    "args": [
+     [],
+     [
+      0,
+      7
+     ],
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      -1,
+      3
+     ]
+    ]
+   },
+   "output": [
+    null,
+    true,
+    7,
+    null,
+    false
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 1000
+}

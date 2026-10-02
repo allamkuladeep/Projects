@@ -1,0 +1,154 @@
+{
+ "schema": 1,
+ "id": "hash-two-sum-first-pair",
+ "title": "Two sum: first pair by index",
+ "track": "patterns",
+ "group": "HASH",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "HASH"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "meta",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Scan left to right. For nums[j], the partner it needs is target - nums[j]; ask a dict whether it was seen.",
+  "Store only the first index of each value (setdefault) so the returned i is the smallest one."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "two_sum",
+ "params": [
+  "nums",
+  "target"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     2,
+     7,
+     11,
+     15
+    ],
+    "target": 9
+   },
+   "output": [
+    0,
+    1
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     3,
+     2,
+     4
+    ],
+    "target": 6
+   },
+   "output": [
+    1,
+    2
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     3,
+     3,
+     4,
+     3
+    ],
+    "target": 6
+   },
+   "output": [
+    0,
+    1
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3
+    ],
+    "target": 10
+   },
+   "output": []
+  }
+ ],
+ "min_size": 0,
+ "max_size": 20000,
+ "variation": {
+  "title": "Count pairs with a given sum",
+  "hints": [
+   "Keep a count of every value seen so far; nums[j] pairs with each earlier copy of target - nums[j]."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(n)"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "count_pairs_with_sum",
+  "params": [
+   "nums",
+   "target"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "nums": [
+      1,
+      5,
+      7,
+      -1,
+      5
+     ],
+     "target": 6
+    },
+    "output": 3
+   },
+   {
+    "input": {
+     "nums": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "target": 2
+    },
+    "output": 6
+   },
+   {
+    "input": {
+     "nums": [],
+     "target": 0
+    },
+    "output": 0
+   }
+  ],
+  "min_size": 0,
+  "max_size": 20000
+ }
+}

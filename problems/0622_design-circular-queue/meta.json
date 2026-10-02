@@ -1,0 +1,26 @@
+{
+ "id": 622,
+ "title": "Design Circular Queue",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/design-circular-queue",
+ "topic": "Stack & Queue",
+ "pattern": "Queue / Stack design",
+ "pattern_code": "DESIGNQ",
+ "technique": "Circular queue, queue via stacks, min stack with aux stack, hit counter",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "apple": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "designCircularQueue",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

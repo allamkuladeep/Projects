@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "id": "ds-avl-rotations",
+ "title": "Single rotations: rotate left and rotate right",
+ "track": "ds",
+ "group": "DS_AVL",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["BST"],
+ "covers": ["avl.rotate_left", "avl.rotate_right"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "microsoft", "amazon"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Rotate left at x: y = x.right becomes the new root; y's old left subtree becomes x's new right subtree; x becomes y's left child.",
+  "Rotate right is the mirror: x = y.left becomes the root, x.right moves under y as its left child, y becomes x's right child.",
+  "Only three pointers change. Return the new subtree root."
+ ],
+ "complexity": {"time": "O(1)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "rotate",
+ "params": ["root", "direction"],
+ "arg_types": {"root": "tree"},
+ "return_type": "tree",
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [2, 1, 4, null, null, 3, 5], "direction": "left"}, "output": [4, 2, 5, 1, 3]},
+  {"input": {"root": [3, 2, null, 1], "direction": "right"}, "output": [2, 1, 3]},
+  {"input": {"root": [1, null, 2], "direction": "left"}, "output": [2, 1]}
+ ],
+ "min_size": 2,
+ "max_size": 2000,
+ "variation": {
+  "title": "Double rotations: left-right and right-left",
+  "hints": [
+   "left_right: first rotate root.left to the left, then rotate root to the right.",
+   "right_left: first rotate root.right to the right, then rotate root to the left.",
+   "Write rotate_left and rotate_right helpers once and compose them."
+  ],
+  "complexity": {"time": "O(1)", "space": "O(1)"},
+  "covers": ["avl.rotate_left_right", "avl.rotate_right_left"],
+  "kind": "function",
+  "entry": "rotate_double",
+  "params": ["root", "direction"],
+  "arg_types": {"root": "tree"},
+  "return_type": "tree",
+  "compare": "exact",
+  "samples": [
+   {"input": {"root": [5, 2, null, 1, 3], "direction": "left_right"}, "output": [3, 2, 5, 1]},
+   {"input": {"root": [1, null, 4, 3, 5], "direction": "right_left"}, "output": [3, 1, 4, null, null, null, 5]},
+   {"input": {"root": [3, 1, null, null, 2], "direction": "left_right"}, "output": [2, 1, 3]}
+  ],
+  "min_size": 3,
+  "max_size": 2000
+ }
+}

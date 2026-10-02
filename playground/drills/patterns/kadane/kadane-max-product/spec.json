@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "id": "kadane-max-product",
+ "title": "Maximum product subarray",
+ "track": "patterns",
+ "group": "KADANE",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "KADANE"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "meta",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "A negative value turns the smallest product into the largest one, so track both hi and lo ending here.",
+  "At each x the candidates are x, hi * x and lo * x; take max for hi and min for lo (compute both before assigning)."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "max_product",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     2,
+     3,
+     -2,
+     4
+    ]
+   },
+   "output": 6
+  },
+  {
+   "input": {
+    "nums": [
+     -2,
+     0,
+     -1
+    ]
+   },
+   "output": 0
+  },
+  {
+   "input": {
+    "nums": [
+     -2,
+     3,
+     -4
+    ]
+   },
+   "output": 24
+  }
+ ],
+ "min_size": 1,
+ "max_size": 15000
+}

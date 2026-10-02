@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "bit-set-clear-toggle-test",
+ "title": "Set, clear, toggle and test single bits",
+ "track": "patterns",
+ "group": "BIT",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["BIT"],
+ "covers": ["bitm.set_clear_toggle_test"],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": ["apple", "microsoft", "google"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Build the mask 1 << i once per op.", "set: x | mask; clear: x & ~mask; toggle: x ^ mask; test: (x >> i) & 1."],
+ "complexity": {"time": "O(len(ops))", "space": "O(len(ops))"},
+ "kind": "function",
+ "entry": "bit_ops",
+ "params": ["x", "ops"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"x": 5, "ops": [["test", 0], ["set", 1], ["clear", 0], ["toggle", 3], ["test", 2]]}, "output": [1, 7, 6, 14, 1]},
+  {"input": {"x": 0, "ops": []}, "output": []},
+  {"input": {"x": 8, "ops": [["clear", 3], ["test", 3], ["toggle", 0]]}, "output": [0, 0, 1]}
+ ],
+ "min_size": 0,
+ "max_size": 2000
+}

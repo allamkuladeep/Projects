@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "id": "dp2str-wildcard-match",
+ "title": "Wildcard matching (? and *)",
+ "track": "patterns",
+ "group": "DP2STR",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DP2STR"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "ok[i][j] = s[:i] matches p[:j]; ok[0][j] is True only while p[:j] is all '*'.",
+  "'*' matches empty (ok[i][j-1]) or one more character (ok[i-1][j]); '?' or an equal char copies the diagonal."
+ ],
+ "complexity": {"time": "O(n * m)", "space": "O(m)"},
+ "kind": "function",
+ "entry": "is_match",
+ "params": ["s", "p"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "adceb", "p": "*a*b"}, "output": true},
+  {"input": {"s": "aa", "p": "a"}, "output": false},
+  {"input": {"s": "cb", "p": "?a"}, "output": false},
+  {"input": {"s": "aa", "p": "*"}, "output": true}
+ ],
+ "min_size": 0,
+ "max_size": 200
+}

@@ -1,0 +1,53 @@
+[
+ {
+  "input": {
+   "head": [
+    3,
+    2,
+    0,
+    -4
+   ],
+   "pos": 1
+  },
+  "output": true
+ },
+ {
+  "input": {
+   "head": [
+    1,
+    2
+   ],
+   "pos": 0
+  },
+  "output": true
+ },
+ {
+  "input": {
+   "head": [
+    1
+   ],
+   "pos": -1
+  },
+  "output": false
+ },
+ {
+  "input": {
+   "head": [],
+   "pos": -1
+  },
+  "output": false,
+  "hidden": true
+ },
+ {
+  "input": {
+   "head": [
+    1,
+    2,
+    3
+   ],
+   "pos": 2
+  },
+  "output": true,
+  "hidden": true
+ }
+]

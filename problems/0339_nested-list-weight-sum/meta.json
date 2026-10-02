@@ -1,0 +1,23 @@
+{
+ "id": 339,
+ "title": "Nested List Weight Sum",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/nested-list-weight-sum",
+ "topic": "Trees",
+ "pattern": "Tree DFS (recursive, bottom-up)",
+ "pattern_code": "TREEDFS",
+ "technique": "Return values up the recursion: depth, diameter, balanced, max path sum, subtree props",
+ "companies": {
+  "meta": 75.0
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "nestedListWeightSum",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

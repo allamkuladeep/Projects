@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dpinterval-burst-balloons",
+ "title": "Burst balloons",
+ "track": "patterns",
+ "group": "DPINTERVAL",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPINTERVAL"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Pad with 1 on both ends. Think of k as the LAST balloon burst inside the open interval (l, r).",
+  "best[l][r] = max over l < k < r of best[l][k] + best[k][r] + v[l] * v[k] * v[r]; fill by increasing r - l."
+ ],
+ "complexity": {"time": "O(n^3)", "space": "O(n^2)"},
+ "kind": "function",
+ "entry": "max_coins",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [3, 1, 5, 8]}, "output": 167},
+  {"input": {"nums": [1, 5]}, "output": 10},
+  {"input": {"nums": []}, "output": 0}
+ ],
+ "min_size": 0,
+ "max_size": 60
+}

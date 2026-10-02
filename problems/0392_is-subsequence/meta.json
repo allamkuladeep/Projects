@@ -1,0 +1,25 @@
+{
+ "id": 392,
+ "title": "Is Subsequence",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/is-subsequence",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Two Pointers (opposite ends)",
+ "pattern_code": "TWOPTR",
+ "technique": "Sorted array or palindrome: l/r converge; 3Sum fixes one then two-pointer",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "isSubsequence",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

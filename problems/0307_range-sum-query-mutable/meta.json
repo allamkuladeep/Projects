@@ -1,0 +1,21 @@
+{
+ "id": 307,
+ "title": "Range Sum Query - Mutable",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/range-sum-query-mutable",
+ "topic": "Advanced",
+ "pattern": "Segment Tree / Fenwick (BIT)",
+ "pattern_code": "SEGTREE",
+ "technique": "Range sum/min with point updates; count smaller after self via BIT or merge sort",
+ "companies": {},
+ "tier": 4,
+ "note": "",
+ "entry": "rangeSumQueryMutable",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

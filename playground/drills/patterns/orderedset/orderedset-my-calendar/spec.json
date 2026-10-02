@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "id": "orderedset-my-calendar",
+ "title": "Calendar booking without double bookings",
+ "track": "patterns",
+ "group": "ORDEREDSET",
+ "topic": "Binary Search",
+ "pattern_ids": [
+  "ORDEREDSET",
+  "INTERVAL"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Accepted bookings never overlap, so sorted by start they are also sorted by end. Keep parallel sorted lists of starts and ends.",
+  "i = bisect_right(starts, start). Only the neighbours i - 1 (must end <= start) and i (must start >= end) can conflict."
+ ],
+ "complexity": {
+  "time": "O(log n) search + O(n) insert shift",
+  "space": "O(n)"
+ },
+ "kind": "class",
+ "entry": "MyCalendar",
+ "methods": [
+  "book"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "MyCalendar",
+     "book",
+     "book",
+     "book",
+     "book"
+    ],
+    "args": [
+     [],
+     [
+      10,
+      20
+     ],
+     [
+      15,
+      25
+     ],
+     [
+      20,
+      30
+     ],
+     [
+      5,
+      10
+     ]
+    ]
+   },
+   "output": [
+    null,
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "MyCalendar",
+     "book",
+     "book",
+     "book"
+    ],
+    "args": [
+     [],
+     [
+      0,
+      100
+     ],
+     [
+      50,
+      51
+     ],
+     [
+      100,
+      101
+     ]
+    ]
+   },
+   "output": [
+    null,
+    true,
+    false,
+    true
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

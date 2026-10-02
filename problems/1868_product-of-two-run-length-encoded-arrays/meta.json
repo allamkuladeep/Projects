@@ -1,0 +1,23 @@
+{
+ "id": 1868,
+ "title": "Product of Two Run-Length Encoded Arrays",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/product-of-two-run-length-encoded-arrays",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Two Pointers (opposite ends)",
+ "pattern_code": "TWOPTR",
+ "technique": "Sorted array or palindrome: l/r converge; 3Sum fixes one then two-pointer",
+ "companies": {
+  "meta": 37.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "productOfTwoRunLengthEncodedArrays",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

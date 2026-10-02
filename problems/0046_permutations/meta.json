@@ -1,0 +1,28 @@
+{
+ "id": 46,
+ "title": "Permutations",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/permutations",
+ "topic": "Backtracking",
+ "pattern": "Subsets / Permutations / Combinations",
+ "pattern_code": "BACKTRACK",
+ "technique": "Choose-explore-unchoose; sort + skip duplicates; start index to avoid reuse",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "permute",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "unordered",
+ "hints": [
+  "Backtrack with a used[] array, or swap-in-place at position i."
+ ],
+ "complexity": "O(n * n!)",
+ "wrapper": ""
+}

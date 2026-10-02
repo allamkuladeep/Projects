@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "id": "majority-vote",
+ "title": "Majority element (Boyer-Moore vote)",
+ "track": "patterns",
+ "group": "MAJORITY",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "MAJORITY"
+ ],
+ "covers": [
+  "misc.boyer_moore"
+ ],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Keep a candidate and a counter. A value equal to the candidate adds 1; a different value cancels 1.",
+  "When the counter is 0, the next value becomes the candidate. The true majority survives all cancellations."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "majority_element",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     3,
+     2,
+     3
+    ]
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "nums": [
+     2,
+     2,
+     1,
+     1,
+     1,
+     2,
+     2
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "nums": [
+     4,
+     4,
+     1,
+     4,
+     2
+    ]
+   },
+   "output": 4
+  },
+  {
+   "input": {
+    "nums": [
+     7
+    ]
+   },
+   "output": 7
+  }
+ ],
+ "min_size": 1,
+ "max_size": 15000
+}

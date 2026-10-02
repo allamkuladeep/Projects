@@ -1,0 +1,50 @@
+[
+ {
+  "input": {
+   "strs": [
+    "flower",
+    "flow",
+    "flight"
+   ]
+  },
+  "output": "fl"
+ },
+ {
+  "input": {
+   "strs": [
+    "dog",
+    "racecar",
+    "car"
+   ]
+  },
+  "output": ""
+ },
+ {
+  "input": {
+   "strs": [
+    "a"
+   ]
+  },
+  "output": "a"
+ },
+ {
+  "input": {
+   "strs": [
+    "ab",
+    "a"
+   ]
+  },
+  "output": "a",
+  "hidden": true
+ },
+ {
+  "input": {
+   "strs": [
+    "",
+    ""
+   ]
+  },
+  "output": "",
+  "hidden": true
+ }
+]

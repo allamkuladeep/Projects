@@ -1,0 +1,24 @@
+{
+ "id": 442,
+ "title": "Find All Duplicates in an Array",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/find-all-duplicates-in-an-array",
+ "topic": "Arrays & Hashing",
+ "pattern": "Cyclic Sort / index-as-hash",
+ "pattern_code": "CYCLIC",
+ "technique": "Values in 1..n: swap into place or negate index to find missing/duplicate in O(1) space",
+ "companies": {
+  "google": 37.5,
+  "amazon": 12.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "findAllDuplicatesInAnArray",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

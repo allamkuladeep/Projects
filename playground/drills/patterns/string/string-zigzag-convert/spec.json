@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "string-zigzag-convert",
+ "title": "Zigzag conversion",
+ "track": "patterns",
+ "group": "STRING",
+ "topic": "Strings",
+ "pattern_ids": ["STRING"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["amazon", "apple", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Keep one buffer per row and walk the rows 0, 1, ..., R-1, R-2, ..., 1, 0, ...", "Flip the direction when you hit row 0 or row R-1. With one row (or R >= len(s)) return s."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "convert",
+ "params": ["s", "num_rows"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "PAYPALISHIRING", "num_rows": 3}, "output": "PAHNAPLSIIGYIR"},
+  {"input": {"s": "PAYPALISHIRING", "num_rows": 4}, "output": "PINALSIGYAHRPI"},
+  {"input": {"s": "AB", "num_rows": 1}, "output": "AB"}
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

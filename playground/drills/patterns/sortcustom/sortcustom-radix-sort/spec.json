@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "sortcustom-radix-sort",
+ "title": "LSD radix sort",
+ "track": "patterns",
+ "group": "SORTCUSTOM",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": ["SORTCUSTOM"],
+ "covers": ["sort.radix"],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Sort by the last digit, then the tens digit, and so on: each pass is a stable bucket pass on (x // exp) % 10.", "Stability is what makes it work: ties on the current digit keep the order from earlier (less significant) digits.", "Stop once exp exceeds the maximum value."],
+ "complexity": {"time": "O(d (n + 10))", "space": "O(n)"},
+ "kind": "function",
+ "entry": "radix_sort",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [170, 45, 75, 90, 802, 24, 2, 66]}, "output": [2, 24, 45, 66, 75, 90, 170, 802]},
+  {"input": {"nums": []}, "output": []},
+  {"input": {"nums": [0, 0]}, "output": [0, 0]}
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

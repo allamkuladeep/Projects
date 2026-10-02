@@ -1,0 +1,30 @@
+{
+ "id": 207,
+ "title": "Course Schedule",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/course-schedule",
+ "topic": "Graphs",
+ "pattern": "Topological Sort (Kahn / DFS colors)",
+ "pattern_code": "TOPO",
+ "technique": "Indegree queue or DFS cycle detection; alien dictionary builds graph first",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 62.5,
+  "apple": 62.5,
+  "microsoft": 62.5
+ },
+ "tier": 1,
+ "note": "Microsoft 2026: \"Topological sort variations\". Apple 6-mo 62.5%/210 at 75%.",
+ "entry": "canFinish",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Kahn's algorithm: indegree array + queue of zero-indegree nodes; finished == numCourses iff no cycle.",
+  "Or DFS with 3 colours (white/grey/black); a grey neighbour = cycle."
+ ],
+ "complexity": "O(V+E)",
+ "wrapper": ""
+}

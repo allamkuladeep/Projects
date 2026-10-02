@@ -1,0 +1,23 @@
+{
+ "id": 1046,
+ "title": "Last Stone Weight",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/last-stone-weight",
+ "topic": "Heap / Priority Queue",
+ "pattern": "Top-K / Kth element",
+ "pattern_code": "HEAP",
+ "technique": "Min-heap of size k or quickselect; bucket sort for frequencies",
+ "companies": {
+  "amazon": 25.0
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "lastStoneWeight",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

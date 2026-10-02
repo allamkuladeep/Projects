@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "id": "ds-fenwick-range-add",
+ "title": "Fenwick tree: range add, point query",
+ "track": "ds",
+ "group": "DS_FENWICK",
+ "topic": "Range Queries",
+ "pattern_ids": ["SEGTREE", "RANGEPREFIX"],
+ "covers": ["fenwick.range_update_point_query"],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Store the difference array d in the BIT, where nums[i] = d[0] + ... + d[i].",
+  "range_add(l, r, delta) is two point updates on d: +delta at l and -delta at r + 1 (skip it when r + 1 == n).",
+  "point_query(i) is then just prefix(i) on the BIT, plus the original nums[i]."
+ ],
+ "complexity": {"time": "O(log n) per op", "space": "O(n)"},
+ "kind": "class",
+ "entry": "RangeAddBIT",
+ "methods": ["range_add", "point_query"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["RangeAddBIT", "point_query", "range_add", "range_add", "point_query", "point_query", "point_query", "point_query"],
+             "args": [[[5, 5, 5, 5]], [2], [1, 2, 10], [0, 3, -1], [0], [1], [2], [3]]},
+   "output": [null, 5, null, null, 4, 14, 14, 4]},
+  {"input": {"ops": ["RangeAddBIT", "range_add", "point_query", "range_add", "point_query"],
+             "args": [[[0, 7]], [1, 1, 3], [1], [0, 1, 2], [0]]},
+   "output": [null, null, 10, null, 2],
+   "note": "range_add ending at the last index has no r + 1 position to cancel."}
+ ],
+ "min_size": 0,
+ "max_size": 600
+}

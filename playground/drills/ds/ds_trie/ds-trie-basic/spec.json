@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "id": "ds-trie-basic",
+ "title": "Trie: insert, search, starts_with",
+ "track": "ds",
+ "group": "DS_TRIE",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["TRIE"],
+ "covers": ["trie.insert", "trie.search", "trie.starts_with"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft", "meta", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Each node holds a dict children (char -> node) and a boolean end flag.",
+  "insert walks the word, creating missing children, and sets end on the last node.",
+  "search and starts_with share one walk helper: search also requires end on the last node, starts_with doesn't."
+ ],
+ "complexity": {"time": "O(L) per operation", "space": "O(total characters inserted)"},
+ "kind": "class",
+ "entry": "Trie",
+ "methods": ["insert", "search", "starts_with"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["Trie", "insert", "search", "search", "starts_with", "insert", "search"],
+             "args": [[], ["apple"], ["apple"], ["app"], ["app"], ["app"], ["app"]]},
+   "output": [null, null, true, false, true, null, true]},
+  {"input": {"ops": ["Trie", "search", "starts_with", "insert", "starts_with", "search"],
+             "args": [[], ["a"], ["a"], ["ab"], ["abc"], ["a"]]},
+   "output": [null, false, false, null, false, false]}
+ ],
+ "min_size": 1,
+ "max_size": 1000,
+ "variation": {
+  "title": "Trie with delete and pruning",
+  "hints": [
+   "Walk the word while recording the path of nodes. If the word isn't there (missing node or end is False), return False.",
+   "Clear end on the last node, then walk the path backwards removing each child that has no end flag and no children of its own.",
+   "Pruning matters: starts_with must return False for a prefix whose only word was deleted."
+  ],
+  "complexity": {"time": "O(L) per operation", "space": "O(total characters stored)"},
+  "covers": ["trie.delete"],
+  "kind": "class",
+  "entry": "Trie",
+  "methods": ["insert", "search", "starts_with", "delete"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"ops": ["Trie", "insert", "insert", "delete", "search", "search", "starts_with", "delete"],
+              "args": [[], ["app"], ["apple"], ["app"], ["app"], ["apple"], ["app"], ["app"]]},
+    "output": [null, null, null, true, false, true, true, false]},
+   {"input": {"ops": ["Trie", "insert", "delete", "starts_with", "search", "delete"],
+              "args": [[], ["ab"], ["ab"], ["a"], ["ab"], ["zz"]]},
+    "output": [null, null, true, false, false, false]}
+  ],
+  "min_size": 1,
+  "max_size": 1000
+ }
+}

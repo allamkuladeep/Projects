@@ -1,0 +1,25 @@
+{
+ "id": 274,
+ "title": "H-Index",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/h-index",
+ "topic": "Arrays & Hashing",
+ "pattern": "Sorting & custom comparators",
+ "pattern_code": "SORTCUSTOM",
+ "technique": "Sort by key/comparator; bucket/counting sort; Dutch flag 3-way partition",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "hIndex",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

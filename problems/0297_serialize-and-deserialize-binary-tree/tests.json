@@ -1,0 +1,83 @@
+[
+ {
+  "input": {
+   "ops": [
+    "Codec",
+    "roundtrip"
+   ],
+   "args": [
+    [],
+    [
+     [
+      1,
+      2,
+      3,
+      null,
+      null,
+      4,
+      5
+     ]
+    ]
+   ]
+  },
+  "output": [
+   null,
+   [
+    1,
+    2,
+    3,
+    null,
+    null,
+    4,
+    5
+   ]
+  ]
+ },
+ {
+  "input": {
+   "ops": [
+    "Codec",
+    "roundtrip"
+   ],
+   "args": [
+    [],
+    [
+     []
+    ]
+   ]
+  },
+  "output": [
+   null,
+   []
+  ]
+ },
+ {
+  "input": {
+   "ops": [
+    "Codec",
+    "roundtrip"
+   ],
+   "args": [
+    [],
+    [
+     [
+      -5,
+      null,
+      7,
+      1
+     ]
+    ]
+   ]
+  },
+  "output": [
+   null,
+   [
+    -5,
+    null,
+    7,
+    1
+   ]
+  ],
+  "hidden": true
+ }
+]

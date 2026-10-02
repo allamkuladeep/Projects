@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "math-integer-sqrt",
+ "title": "Integer square root by binary search",
+ "track": "patterns",
+ "group": "MATH",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["MATH"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Easy",
+ "companies": ["amazon", "apple", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": ["The answer is the largest r with r * r <= x; the predicate is monotone in r.", "Search lo..hi with mid = (lo + hi + 1) // 2 so lo = mid always makes progress."],
+ "complexity": {"time": "O(log x)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "int_sqrt",
+ "params": ["x"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"x": 8}, "output": 2},
+  {"input": {"x": 0}, "output": 0},
+  {"input": {"x": 16}, "output": 4},
+  {"input": {"x": 4611686018427387904}, "output": 2147483648}
+ ],
+ "min_size": 0,
+ "max_size": 62
+}

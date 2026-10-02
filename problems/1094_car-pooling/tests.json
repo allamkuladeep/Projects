@@ -1,0 +1,80 @@
+[
+ {
+  "input": {
+   "trips": [
+    [
+     2,
+     1,
+     5
+    ],
+    [
+     3,
+     3,
+     7
+    ]
+   ],
+   "capacity": 4
+  },
+  "output": false
+ },
+ {
+  "input": {
+   "trips": [
+    [
+     2,
+     1,
+     5
+    ],
+    [
+     3,
+     3,
+     7
+    ]
+   ],
+   "capacity": 5
+  },
+  "output": true
+ },
+ {
+  "input": {
+   "trips": [
+    [
+     2,
+     1,
+     5
+    ],
+    [
+     3,
+     5,
+     7
+    ]
+   ],
+   "capacity": 3
+  },
+  "output": true
+ },
+ {
+  "input": {
+   "trips": [
+    [
+     3,
+     2,
+     7
+    ],
+    [
+     3,
+     7,
+     9
+    ],
+    [
+     8,
+     3,
+     9
+    ]
+   ],
+   "capacity": 11
+  },
+  "output": true,
+  "hidden": true
+ }
+]

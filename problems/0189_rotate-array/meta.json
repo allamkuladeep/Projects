@@ -1,0 +1,29 @@
+{
+ "id": 189,
+ "title": "Rotate Array",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/rotate-array",
+ "topic": "Arrays & Hashing",
+ "pattern": "Matrix traversal & in-place transform",
+ "pattern_code": "MATRIX",
+ "technique": "Spiral/diagonal walk, rotate via transpose+reverse, layer bounds, marker rows",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "apple": 50.0,
+  "microsoft": 62.5
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "rotate",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "k %= n. Reverse whole array, then reverse first k, then reverse the rest - O(1) space."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

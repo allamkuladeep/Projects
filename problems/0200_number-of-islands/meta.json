@@ -1,0 +1,30 @@
+{
+ "id": 200,
+ "title": "Number of Islands",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/number-of-islands",
+ "topic": "Graphs",
+ "pattern": "Grid / Graph DFS & Flood Fill",
+ "pattern_code": "GRAPHDFS",
+ "technique": "Visited set, 4-dir neighbors, count components, island sizes, clone graph",
+ "companies": {
+  "google": 62.5,
+  "amazon": 75.0,
+  "meta": 75.0,
+  "apple": 75.0,
+  "microsoft": 75.0
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "numIslands",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "For each unvisited land cell, run DFS/BFS to sink the whole island; count starts.",
+  "Follow-ups: count island *sizes*, or Union-Find for a streaming version."
+ ],
+ "complexity": "O(mn)",
+ "wrapper": ""
+}

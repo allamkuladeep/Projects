@@ -1,0 +1,25 @@
+{
+ "id": 973,
+ "title": "K Closest Points to Origin",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/k-closest-points-to-origin",
+ "topic": "Heap / Priority Queue",
+ "pattern": "Top-K / Kth element",
+ "pattern_code": "HEAP",
+ "technique": "Min-heap of size k or quickselect; bucket sort for frequencies",
+ "companies": {
+  "meta": 62.5
+ },
+ "tier": 4,
+ "note": "Meta 6-mo 62.5%.",
+ "entry": "kClosest",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "unordered",
+ "hints": [
+  "Max-heap of size k keyed by -(x^2+y^2); or quickselect for average O(n)."
+ ],
+ "complexity": "O(n log k)",
+ "wrapper": ""
+}

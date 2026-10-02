@@ -1,0 +1,25 @@
+{
+ "id": 653,
+ "title": "Two Sum IV - Input is a BST",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst",
+ "topic": "Trees",
+ "pattern": "BST properties & inorder",
+ "pattern_code": "BST",
+ "technique": "Inorder is sorted: validate with bounds, kth smallest, iterator, recover swapped",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "twoSumIvInputIsABst",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

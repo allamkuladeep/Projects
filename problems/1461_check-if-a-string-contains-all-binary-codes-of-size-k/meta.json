@@ -1,0 +1,25 @@
+{
+ "id": 1461,
+ "title": "Check If a String Contains All Binary Codes of Size K",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (fixed size)",
+ "pattern_code": "SWFIXED",
+ "technique": "Maintain window of k; add right, remove left; freq map compare for anagrams",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "checkIfAStringContainsAllBinaryCodesOfSizeK",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

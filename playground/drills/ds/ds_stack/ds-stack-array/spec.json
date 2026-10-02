@@ -1,0 +1,258 @@
+{
+ "schema": 1,
+ "id": "ds-stack-array",
+ "title": "Fixed-capacity array stack",
+ "track": "ds",
+ "group": "DS_STACK",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "DESIGNQ",
+  "STACK"
+ ],
+ "covers": [
+  "stack.array"
+ ],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Preallocate [None] * capacity and keep top = number of stored items; the top item is data[top - 1].",
+  "push writes data[top] then increments; pop decrements then reads data[top]. Check full/empty first."
+ ],
+ "complexity": {
+  "time": "O(1) per op",
+  "space": "O(capacity)"
+ },
+ "kind": "class",
+ "entry": "ArrayStack",
+ "methods": [
+  "push",
+  "pop",
+  "peek",
+  "is_empty",
+  "is_full",
+  "size"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "ArrayStack",
+     "push",
+     "push",
+     "push",
+     "is_full",
+     "peek",
+     "pop",
+     "pop",
+     "pop",
+     "is_empty",
+     "size"
+    ],
+    "args": [
+     [
+      2
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    true,
+    true,
+    false,
+    true,
+    2,
+    2,
+    1,
+    null,
+    true,
+    0
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "ArrayStack",
+     "is_empty",
+     "pop",
+     "push",
+     "peek",
+     "size"
+    ],
+    "args": [
+     [
+      3
+     ],
+     [],
+     [],
+     [
+      5
+     ],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    true,
+    null,
+    true,
+    5,
+    1
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 1000,
+ "variation": {
+  "title": "Stack with increment of the bottom k items",
+  "hints": [
+   "Lazy increments: keep inc[i] next to each slot. increment(k, val) only adds val to inc[min(k, size) - 1].",
+   "On pop of index i, the answer is data[i] + inc[i]; pass inc[i] down to inc[i - 1] and reset inc[i]."
+  ],
+  "complexity": {
+   "time": "O(1) per op",
+   "space": "O(max_size)"
+  },
+  "covers": [
+   "stack.array"
+  ],
+  "kind": "class",
+  "entry": "CustomStack",
+  "methods": [
+   "push",
+   "pop",
+   "increment"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "ops": [
+      "CustomStack",
+      "push",
+      "push",
+      "pop",
+      "push",
+      "push",
+      "push",
+      "increment",
+      "increment",
+      "pop",
+      "pop",
+      "pop",
+      "pop"
+     ],
+     "args": [
+      [
+       3
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [
+       4
+      ],
+      [
+       5,
+       100
+      ],
+      [
+       2,
+       100
+      ],
+      [],
+      [],
+      [],
+      []
+     ]
+    },
+    "output": [
+     null,
+     null,
+     null,
+     2,
+     null,
+     null,
+     null,
+     null,
+     null,
+     103,
+     202,
+     201,
+     -1
+    ]
+   },
+   {
+    "input": {
+     "ops": [
+      "CustomStack",
+      "pop",
+      "push",
+      "increment",
+      "pop"
+     ],
+     "args": [
+      [
+       1
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       3,
+       2
+      ],
+      []
+     ]
+    },
+    "output": [
+     null,
+     -1,
+     null,
+     null,
+     6
+    ]
+   }
+  ],
+  "min_size": 0,
+  "max_size": 1000
+ }
+}

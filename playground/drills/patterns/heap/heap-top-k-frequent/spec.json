@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "id": "heap-top-k-frequent",
+ "title": "Top k frequent values",
+ "track": "patterns",
+ "group": "HEAP",
+ "topic": "Heap / Priority Queue",
+ "pattern_ids": [
+  "HEAP"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "google",
+  "meta",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Count with a dict first. Then keep a min-heap of (count, -value) and pop whenever it holds more than k entries.",
+  "The heap root is always the weakest candidate: lowest count, and on a tie the larger value.",
+  "Sort the k survivors at the end for the required output order."
+ ],
+ "complexity": {
+  "time": "O(n + d log k)",
+  "space": "O(d)"
+ },
+ "kind": "function",
+ "entry": "top_k_frequent",
+ "params": [
+  "nums",
+  "k"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     3
+    ],
+    "k": 2
+   },
+   "output": [
+    1,
+    2
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     4,
+     4,
+     6,
+     6,
+     5
+    ],
+    "k": 2
+   },
+   "output": [
+    4,
+    6
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     9
+    ],
+    "k": 1
+   },
+   "output": [
+    9
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 20000
+}

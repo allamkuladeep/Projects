@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "id": "swvar-longest-unique",
+ "title": "Longest substring without repeats",
+ "track": "patterns",
+ "group": "SWVAR",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": [
+  "SWVAR"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Expand r one character at a time; while s[r] is already in the window, shrink from the left.",
+  "A dict of last-seen positions lets l jump straight past the previous copy: l = max(l, last[ch] + 1)."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(alphabet)"
+ },
+ "kind": "function",
+ "entry": "length_of_longest_substring",
+ "params": [
+  "s"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "s": "abcabcbb"
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "s": "bbbbb"
+   },
+   "output": 1
+  },
+  {
+   "input": {
+    "s": "pwwkew"
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "s": ""
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 12000,
+ "variation": {
+  "title": "Longest substring with at most k distinct characters",
+  "hints": [
+   "Keep a char -> count dict for the window; it is invalid when it has more than k keys.",
+   "Shrink from the left, deleting keys whose count reaches zero, until len(dict) <= k."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(k)"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "longest_k_distinct",
+  "params": [
+   "s",
+   "k"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "s": "eceba",
+     "k": 2
+    },
+    "output": 3
+   },
+   {
+    "input": {
+     "s": "aa",
+     "k": 1
+    },
+    "output": 2
+   },
+   {
+    "input": {
+     "s": "abc",
+     "k": 3
+    },
+    "output": 3
+   },
+   {
+    "input": {
+     "s": "",
+     "k": 2
+    },
+    "output": 0
+   }
+  ],
+  "min_size": 0,
+  "max_size": 8000
+ }
+}

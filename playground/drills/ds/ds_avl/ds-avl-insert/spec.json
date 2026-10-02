@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "id": "ds-avl-insert",
+ "title": "AVL insert with rebalancing",
+ "track": "ds",
+ "group": "DS_AVL",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["BST"],
+ "covers": ["avl.insert_rebalance", "avl.height_balance", "avl.rotate_left", "avl.rotate_right"],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": ["google", "microsoft", "apple", "amazon"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Store a height on every node (leaf = 1, empty = 0) and recompute it from the children after every change.",
+  "Insert recursively like a plain BST; on the way back up, call rebalance(node) and return its result as the new subtree root.",
+  "balance = h(left) - h(right). If > 1 the left side is heavy: if node.left leans right, rotate node.left left first, then rotate node right. Mirror for < -1.",
+  "After a rotation, fix the heights bottom-up: the node that moved down first, then the new subtree root."
+ ],
+ "complexity": {"time": "O(log n) per insert/contains, O(1) height", "space": "O(n)"},
+ "kind": "class",
+ "entry": "AVLTree",
+ "methods": ["insert", "contains", "height", "tree"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["AVLTree", "insert", "insert", "insert", "tree", "height", "contains", "contains"],
+             "args": [[], [1], [2], [3], [], [], [2], [7]]},
+   "output": [null, null, null, null, [2, 1, 3], 2, true, false]},
+  {"input": {"ops": ["AVLTree", "insert", "insert", "insert", "tree", "insert", "insert", "tree", "height"],
+             "args": [[], [3], [1], [2], [], [5], [4], [], []]},
+   "output": [null, null, null, null, [2, 1, 3], null, null, [2, 1, 4, null, null, 3, 5], 3]},
+  {"input": {"ops": ["AVLTree", "height", "contains", "tree"],
+             "args": [[], [], [1], []]},
+   "output": [null, 0, false, null]}
+ ],
+ "min_size": 1,
+ "max_size": 500
+}

@@ -1,0 +1,182 @@
+{
+ "schema": 1,
+ "id": "llbasic-reverse-k-group",
+ "title": "Reverse nodes in k-groups",
+ "track": "patterns",
+ "group": "LLBASIC",
+ "topic": "Linked List",
+ "pattern_ids": [
+  "LLBASIC"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": [
+  "microsoft",
+  "amazon",
+  "google",
+  "meta",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Use a dummy head and a pointer group_prev to the node just before the current group.",
+  "Walk k steps from group_prev to find the group's last node; if you run out, stop -- the tail stays as is.",
+  "Reverse the k nodes with prev starting at group_next (the node after the group), then link group_prev.next to the old last node and move group_prev to the old first node."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "reverse_k_group",
+ "params": [
+  "head",
+  "k"
+ ],
+ "arg_types": {
+  "head": "list"
+ },
+ "return_type": "list",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "k": 2
+   },
+   "output": [
+    2,
+    1,
+    4,
+    3,
+    5
+   ]
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "k": 3
+   },
+   "output": [
+    3,
+    2,
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2
+    ],
+    "k": 1
+   },
+   "output": [
+    1,
+    2
+   ]
+  },
+  {
+   "input": {
+    "head": [],
+    "k": 2
+   },
+   "output": []
+  }
+ ],
+ "min_size": 0,
+ "max_size": 5000,
+ "variation": {
+  "title": "Reverse a sub-list between two positions",
+  "hints": [
+   "Walk a pointer prev to node left - 1 (a dummy head makes left == 1 uniform).",
+   "Then repeat right - left times: take the node after cur and move it to the front of the sub-list (right after prev)."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "kind": "function",
+  "entry": "reverse_between",
+  "params": [
+   "head",
+   "left",
+   "right"
+  ],
+  "arg_types": {
+   "head": "list"
+  },
+  "return_type": "list",
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "head": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "left": 2,
+     "right": 4
+    },
+    "output": [
+     1,
+     4,
+     3,
+     2,
+     5
+    ]
+   },
+   {
+    "input": {
+     "head": [
+      5
+     ],
+     "left": 1,
+     "right": 1
+    },
+    "output": [
+     5
+    ]
+   },
+   {
+    "input": {
+     "head": [
+      3,
+      5
+     ],
+     "left": 1,
+     "right": 2
+    },
+    "output": [
+     5,
+     3
+    ]
+   }
+  ],
+  "min_size": 1,
+  "max_size": 5000,
+  "covers": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": 227,
+ "title": "Basic Calculator II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/basic-calculator-ii",
+ "topic": "Stack & Queue",
+ "pattern": "Expression parsing / calculator",
+ "pattern_code": "PARSE",
+ "technique": "Operator precedence with stack, recursion on parentheses, sign tracking",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 62.5,
+  "apple": 75.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "calculate",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Keep a stack of terms; on + push num, on - push -num, on * or / pop and combine with num. Sum at the end.",
+  "Watch Python's // with negatives: use int(a / b)."
+ ],
+ "complexity": "O(n) time, O(n) space",
+ "wrapper": ""
+}

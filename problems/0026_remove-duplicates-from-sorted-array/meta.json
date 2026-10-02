@@ -1,0 +1,28 @@
+{
+ "id": 26,
+ "title": "Remove Duplicates from Sorted Array",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Read/Write pointers (in-place)",
+ "pattern_code": "FASTSLOW",
+ "technique": "In-place overwrite with write index; remove/dedupe/move zeroes/compress",
+ "companies": {
+  "google": 62.5,
+  "amazon": 50.0,
+  "meta": 75.0,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "removeDuplicates",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Read/write pointers: write index advances only when a new value appears."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

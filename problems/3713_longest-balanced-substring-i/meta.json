@@ -1,0 +1,25 @@
+{
+ "id": 3713,
+ "title": "Longest Balanced Substring I",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/longest-balanced-substring-i",
+ "topic": "Arrays & Hashing",
+ "pattern": "Prefix Sum + HashMap",
+ "pattern_code": "PREFIX",
+ "technique": "Running sum; count subarrays with target via seen-prefix map; mod-k variant",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "meta": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "longestBalancedSubstringI",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

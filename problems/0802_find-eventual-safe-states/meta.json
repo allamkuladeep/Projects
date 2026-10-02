@@ -1,0 +1,25 @@
+{
+ "id": 802,
+ "title": "Find Eventual Safe States",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/find-eventual-safe-states",
+ "topic": "Graphs",
+ "pattern": "Topological Sort (Kahn / DFS colors)",
+ "pattern_code": "TOPO",
+ "technique": "Indegree queue or DFS cycle detection; alien dictionary builds graph first",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "findEventualSafeStates",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,26 @@
+{
+ "id": 746,
+ "title": "Min Cost Climbing Stairs",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/min-cost-climbing-stairs",
+ "topic": "Dynamic Programming",
+ "pattern": "1-D DP (linear sequence)",
+ "pattern_code": "DP1D",
+ "technique": "dp[i] from dp[i-1], dp[i-2]; climbing stairs, house robber, decode ways, word break",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "minCostClimbingStairs",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

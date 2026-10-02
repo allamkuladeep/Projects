@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "id": "dpknap-coin-change-min",
+ "title": "Coin change: fewest coins",
+ "track": "patterns",
+ "group": "DPKNAP",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPKNAP"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "best[a] = fewest coins that make amount a; best[0] = 0 and unreachable amounts stay at a sentinel larger than any answer.",
+  "Unbounded items: for each amount a, try every coin c <= a with best[a - c] + 1."
+ ],
+ "complexity": {"time": "O(amount * k)", "space": "O(amount)"},
+ "kind": "function",
+ "entry": "coin_change",
+ "params": ["coins", "amount"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"coins": [1, 2, 5], "amount": 11}, "output": 3},
+  {"input": {"coins": [2], "amount": 3}, "output": -1},
+  {"input": {"coins": [1], "amount": 0}, "output": 0}
+ ],
+ "min_size": 0,
+ "max_size": 4000,
+ "variation": {
+  "title": "Coin change: count combinations",
+  "hints": ["Put the coin loop outside and the amount loop inside, going forward: each combination is then counted once, in coin order."],
+  "complexity": {"time": "O(amount * k)", "space": "O(amount)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "coin_change_ways",
+  "params": ["coins", "amount"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"coins": [1, 2, 5], "amount": 5}, "output": 4},
+   {"input": {"coins": [2], "amount": 3}, "output": 0},
+   {"input": {"coins": [10], "amount": 10}, "output": 1}
+  ],
+  "min_size": 0,
+  "max_size": 4000
+ }
+}

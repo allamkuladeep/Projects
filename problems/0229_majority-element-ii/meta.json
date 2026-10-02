@@ -1,0 +1,26 @@
+{
+ "id": 229,
+ "title": "Majority Element II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/majority-element-ii",
+ "topic": "Arrays & Hashing",
+ "pattern": "Hash Map / Set lookup",
+ "pattern_code": "HASH",
+ "technique": "Trade O(n) space for O(1) lookups; count, group, dedupe, complement lookup",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "majorityElementIi",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

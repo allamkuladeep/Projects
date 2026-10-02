@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "id": "coordcomp-max-overlap",
+ "title": "Maximum overlap of intervals with huge coordinates",
+ "track": "patterns",
+ "group": "COORDCOMP",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "COORDCOMP"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Coordinates go up to 10^9, so a difference array over raw coordinates is too big. Compress the endpoints first.",
+  "With idx = rank of each endpoint: diff[idx[l]] += 1 and diff[idx[r] + 1] -= 1 (inclusive end); the answer is the max prefix sum."
+ ],
+ "complexity": {
+  "time": "O(n log n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "max_overlap",
+ "params": [
+  "intervals"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "intervals": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      4,
+      6
+     ]
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "intervals": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "intervals": [
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "output": 1
+  },
+  {
+   "input": {
+    "intervals": []
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 6000
+}

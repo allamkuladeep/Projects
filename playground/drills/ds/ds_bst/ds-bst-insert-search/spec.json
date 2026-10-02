@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "id": "ds-bst-insert-search",
+ "title": "BST insert, search, min and max",
+ "track": "ds",
+ "group": "DS_BST",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["BST"],
+ "covers": ["bst.insert", "bst.search", "bst.min_max"],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": ["amazon", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Search and insert walk the same path: go left when key < node.val, right when key > node.val.",
+  "Insert attaches a new TreeNode at the empty child slot where the search fell off the tree; an equal key means a duplicate.",
+  "The minimum is the leftmost node, the maximum the rightmost."
+ ],
+ "complexity": {"time": "O(h) per operation", "space": "O(n)"},
+ "kind": "class",
+ "entry": "BST",
+ "methods": ["insert", "search", "min_key", "max_key", "tree"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["BST", "insert", "insert", "insert", "insert", "search", "search", "min_key", "max_key", "tree"],
+             "args": [[], [5], [3], [8], [3], [8], [4], [], [], []]},
+   "output": [null, true, true, true, false, true, false, 3, 8, [5, 3, 8]]},
+  {"input": {"ops": ["BST", "min_key", "max_key", "search", "tree"],
+             "args": [[], [], [], [1], []]},
+   "output": [null, null, null, false, null]},
+  {"input": {"ops": ["BST", "insert", "insert", "insert", "tree"],
+             "args": [[], [1], [2], [3], []]},
+   "output": [null, true, true, true, [1, null, 2, null, 3]]}
+ ],
+ "min_size": 1,
+ "max_size": 500
+}

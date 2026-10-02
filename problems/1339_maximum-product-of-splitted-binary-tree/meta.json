@@ -1,0 +1,26 @@
+{
+ "id": 1339,
+ "title": "Maximum Product of Splitted Binary Tree",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/maximum-product-of-splitted-binary-tree",
+ "topic": "Trees",
+ "pattern": "Tree DFS (recursive, bottom-up)",
+ "pattern_code": "TREEDFS",
+ "technique": "Return values up the recursion: depth, diameter, balanced, max path sum, subtree props",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "meta": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "maximumProductOfSplittedBinaryTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

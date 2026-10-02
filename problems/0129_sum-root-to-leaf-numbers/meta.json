@@ -1,0 +1,25 @@
+{
+ "id": 129,
+ "title": "Sum Root to Leaf Numbers",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/sum-root-to-leaf-numbers",
+ "topic": "Trees",
+ "pattern": "Root-to-leaf paths & LCA",
+ "pattern_code": "TREEPATH",
+ "technique": "Path sum backtracking, LCA via recursion / parent pointers, distance-K via graph conversion",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 75.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "sumRootToLeafNumbers",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "id": "bsanswer-kth-pair-distance",
+ "title": "K-th smallest pair distance",
+ "track": "patterns",
+ "group": "BSANSWER",
+ "topic": "Binary Search",
+ "pattern_ids": [
+  "BSANSWER",
+  "TWOPTR"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Sort the array. The answer is the smallest distance d such that at least k pairs have distance <= d.",
+  "Count pairs with distance <= d in O(n) with a sliding left pointer: for each right index r, move l while nums[r] - nums[l] > d, then add r - l."
+ ],
+ "complexity": {
+  "time": "O(n log n + n log W)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "kth_smallest_distance",
+ "params": [
+  "nums",
+  "k"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     3,
+     1
+    ],
+    "k": 1
+   },
+   "output": 0
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     6,
+     1
+    ],
+    "k": 3
+   },
+   "output": 5
+  },
+  {
+   "input": {
+    "nums": [
+     9,
+     4,
+     1,
+     7
+    ],
+    "k": 4
+   },
+   "output": 5
+  }
+ ],
+ "min_size": 2,
+ "max_size": 3000
+}

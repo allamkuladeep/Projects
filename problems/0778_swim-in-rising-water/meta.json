@@ -1,0 +1,25 @@
+{
+ "id": 778,
+ "title": "Swim in Rising Water",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/swim-in-rising-water",
+ "topic": "Graphs",
+ "pattern": "Dijkstra / weighted shortest path",
+ "pattern_code": "DIJKSTRA",
+ "technique": "Min-heap of (dist,node); k-stops = Bellman-Ford; grid effort = Dijkstra on cells",
+ "companies": {
+  "google": 37.5,
+  "meta": 50.0,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "swimInRisingWater",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "id": "llcycle-happy-number",
+ "title": "Happy number",
+ "track": "patterns",
+ "group": "LLCYCLE",
+ "topic": "Linked List",
+ "pattern_ids": [
+  "LLCYCLE",
+  "MATH"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "apple",
+  "amazon"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Replace n by the sum of the squares of its digits. The sequence either reaches 1 or loops forever.",
+  "Detect the loop without a set: slow takes one step, fast takes two. Stop when fast hits 1 or slow == fast."
+ ],
+ "complexity": {
+  "time": "O(log n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "is_happy",
+ "params": [
+  "n"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "n": 19
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "n": 2
+   },
+   "output": false
+  },
+  {
+   "input": {
+    "n": 1
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "n": 7
+   },
+   "output": true
+  }
+ ],
+ "min_size": 1,
+ "max_size": 80000
+}

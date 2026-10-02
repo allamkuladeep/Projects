@@ -1,0 +1,154 @@
+{
+ "schema": 1,
+ "id": "backtrack-subsets-with-dup",
+ "title": "Subsets of a list with duplicates",
+ "track": "patterns",
+ "group": "BACKTRACK",
+ "topic": "Backtracking",
+ "pattern_ids": [
+  "BACKTRACK"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Sort first so equal values sit next to each other.",
+  "Every node of the recursion is an answer: record path before looping over the next choices.",
+  "At one depth, skip nums[i] when i > start and nums[i] == nums[i - 1]; that branch was already explored."
+ ],
+ "complexity": {
+  "time": "O(n * 2^n)",
+  "space": "O(n) besides the output"
+ },
+ "kind": "function",
+ "entry": "subsets_with_dup",
+ "params": [
+  "nums"
+ ],
+ "compare": "unordered_deep",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     2
+    ]
+   },
+   "output": [
+    [],
+    [
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     0
+    ]
+   },
+   "output": [
+    [],
+    [
+     0
+    ]
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 10,
+ "variation": {
+  "title": "All k-combinations of 1..n",
+  "hints": [
+   "Same start-index template, but record path only when it has k values.",
+   "Prune: stop the loop once fewer numbers remain than slots left to fill."
+  ],
+  "complexity": {
+   "time": "O(k * C(n, k))",
+   "space": "O(k) besides the output"
+  },
+  "covers": [],
+  "kind": "function",
+  "entry": "combine",
+  "params": [
+   "n",
+   "k"
+  ],
+  "compare": "unordered_deep",
+  "samples": [
+   {
+    "input": {
+     "n": 4,
+     "k": 2
+    },
+    "output": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "input": {
+     "n": 1,
+     "k": 1
+    },
+    "output": [
+     [
+      1
+     ]
+    ]
+   }
+  ],
+  "min_size": 1,
+  "max_size": 12
+ }
+}

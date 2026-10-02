@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "id": "dptree-sum-of-distances",
+ "title": "Sum of distances in a tree (rerooting)",
+ "track": "patterns",
+ "group": "DPTREE",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPTREE", "TREEDFS"],
+ "covers": ["dp.tree"],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Root at 0. Pass 1 (post-order): size[v] and down[v] = sum of distances from v into its subtree. ans[0] = down[0].",
+  "Pass 2 (pre-order): moving the root from parent p to child c brings size[c] nodes 1 closer and n - size[c] nodes 1 farther: ans[c] = ans[p] - size[c] + (n - size[c])."
+ ],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "sum_of_distances",
+ "params": ["n", "edges"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"n": 6, "edges": [[0, 1], [0, 2], [2, 3], [2, 4], [2, 5]]}, "output": [8, 12, 6, 10, 10, 10]},
+  {"input": {"n": 1, "edges": []}, "output": [0]},
+  {"input": {"n": 2, "edges": [[1, 0]]}, "output": [1, 1]}
+ ],
+ "min_size": 1,
+ "max_size": 4000,
+ "variation": {
+  "title": "Farthest node distance from every node (rerooting)",
+  "hints": ["Pass 1: the two largest downward heights of each node. Pass 2: up[c] = 1 + max(up[p], best downward height of p not through c)."],
+  "complexity": {"time": "O(n)", "space": "O(n)"},
+  "covers": ["dp.tree"],
+  "kind": "function",
+  "entry": "farthest_distances",
+  "params": ["n", "edges"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"n": 6, "edges": [[0, 1], [0, 2], [2, 3], [2, 4], [2, 5]]}, "output": [2, 3, 2, 3, 3, 3]},
+   {"input": {"n": 1, "edges": []}, "output": [0]},
+   {"input": {"n": 2, "edges": [[1, 0]]}, "output": [1, 1]}
+  ],
+  "min_size": 1,
+  "max_size": 4000
+ }
+}

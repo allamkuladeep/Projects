@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "id": "llcycle-circular-array-loop",
+ "title": "Circular array loop",
+ "track": "patterns",
+ "group": "LLCYCLE",
+ "topic": "Linked List",
+ "pattern_ids": [
+  "LLCYCLE"
+ ],
+ "covers": [],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "From index i you jump to (i + nums[i]) % n. Run slow/fast from each start, but only while every visited value has the same sign as nums[i].",
+  "If slow meets fast, it is a valid loop unless that node jumps to itself (a length-1 cycle).",
+  "After a failed start, mark every node on its same-direction path as dead (0) so the total work stays O(n). Work on a copy."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n) for the copy"
+ },
+ "kind": "function",
+ "entry": "circular_array_loop",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     2,
+     -1,
+     1,
+     2,
+     2
+    ]
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "nums": [
+     -1,
+     -2,
+     -3,
+     -4,
+     -5,
+     6
+    ]
+   },
+   "output": false
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     -1,
+     5,
+     1,
+     4
+    ]
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "nums": [
+     1
+    ]
+   },
+   "output": false
+  }
+ ],
+ "min_size": 1,
+ "max_size": 8000
+}

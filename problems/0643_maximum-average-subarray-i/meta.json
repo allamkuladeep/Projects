@@ -1,0 +1,26 @@
+{
+ "id": 643,
+ "title": "Maximum Average Subarray I",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/maximum-average-subarray-i",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (fixed size)",
+ "pattern_code": "SWFIXED",
+ "technique": "Maintain window of k; add right, remove left; freq map compare for anagrams",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0,
+  "meta": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "maximumAverageSubarrayI",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

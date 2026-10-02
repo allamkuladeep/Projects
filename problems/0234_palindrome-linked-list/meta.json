@@ -1,0 +1,26 @@
+{
+ "id": 234,
+ "title": "Palindrome Linked List",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/palindrome-linked-list",
+ "topic": "Linked List",
+ "pattern": "Floyd cycle / middle / intersection",
+ "pattern_code": "LLCYCLE",
+ "technique": "Fast-slow pointers to find middle, cycle start, intersection, duplicate number",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "palindromeLinkedList",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

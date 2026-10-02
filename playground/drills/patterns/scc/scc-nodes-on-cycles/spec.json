@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "scc-nodes-on-cycles",
+ "title": "Nodes that lie on a directed cycle",
+ "track": "patterns",
+ "group": "SCC",
+ "topic": "Graphs",
+ "pattern_ids": ["SCC"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["amazon", "google", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["A node is on a cycle exactly when its SCC has 2+ nodes, or it has a self-loop.", "Compute SCCs once, then filter."],
+ "complexity": {"time": "O(V + E)", "space": "O(V + E)"},
+ "kind": "function",
+ "entry": "nodes_on_cycles",
+ "params": ["n", "edges"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"n": 5, "edges": [[0, 1], [1, 2], [2, 0], [2, 3], [3, 3]]}, "output": [0, 1, 2, 3]},
+  {"input": {"n": 3, "edges": [[0, 1], [1, 2]]}, "output": []}
+ ],
+ "min_size": 1,
+ "max_size": 2000
+}

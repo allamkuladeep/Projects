@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "id": "ds-segtree-range-sum",
+ "title": "Segment tree: point update, range sum",
+ "track": "ds",
+ "group": "DS_SEGTREE",
+ "topic": "Range Queries",
+ "pattern_ids": ["SEGTREE"],
+ "covers": ["segtree.build", "segtree.point_update", "segtree.range_query"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Store the tree in an array of size 4n: node k covers [lo, hi], its children 2k and 2k+1 split at mid = (lo + hi) // 2.",
+  "Update walks one root-to-leaf path and recomputes sums on the way back up.",
+  "Query: no overlap -> 0, total overlap -> tree[node], partial overlap -> recurse into both children."
+ ],
+ "complexity": {"time": "O(n) build, O(log n) per op", "space": "O(n)"},
+ "kind": "class",
+ "entry": "SegmentTree",
+ "methods": ["update", "query"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["SegmentTree", "query", "update", "query", "query", "query"],
+             "args": [[[1, 3, 5, 7, 9]], [1, 3], [2, -5], [1, 3], [0, 4], [4, 4]]},
+   "output": [null, 15, null, 5, 15, 9]},
+  {"input": {"ops": ["SegmentTree", "query", "update", "query"],
+             "args": [[[42]], [0, 0], [0, -1], [0, 0]]},
+   "output": [null, 42, null, -1]}
+ ],
+ "min_size": 0,
+ "max_size": 600,
+ "variation": {
+  "title": "Segment tree: point update, range minimum",
+  "hints": ["Same tree, but combine with min and return +infinity (or skip) for no-overlap nodes."],
+  "complexity": {"time": "O(n) build, O(log n) per op", "space": "O(n)"},
+  "covers": ["segtree.build", "segtree.point_update", "segtree.range_query"],
+  "kind": "class",
+  "entry": "MinSegmentTree",
+  "methods": ["update", "query_min"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"ops": ["MinSegmentTree", "query_min", "update", "query_min", "query_min"],
+              "args": [[[5, 2, 8, 6]], [0, 3], [1, 9], [0, 3], [2, 2]]},
+    "output": [null, 2, null, 5, 8]},
+   {"input": {"ops": ["MinSegmentTree", "query_min", "update", "query_min"],
+              "args": [[[-3, -3]], [1, 1], [0, 0], [0, 1]]},
+    "output": [null, -3, null, -3]}
+  ],
+  "min_size": 0,
+  "max_size": 600
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": 3637,
+ "title": "Trionic Array I",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/trionic-array-i",
+ "topic": "Arrays & Hashing",
+ "pattern": "Greedy",
+ "pattern_code": "GREEDY",
+ "technique": "Sort + local optimal choice; prove exchange argument; jump reach, gas, cookies, boats",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "trionicArrayI",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

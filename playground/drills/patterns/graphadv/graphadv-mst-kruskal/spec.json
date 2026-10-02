@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "graphadv-mst-kruskal",
+ "title": "Minimum spanning tree (Kruskal)",
+ "track": "patterns",
+ "group": "GRAPHADV",
+ "topic": "Graphs",
+ "pattern_ids": ["GRAPHADV"],
+ "covers": ["mst.kruskal"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["amazon", "google", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Sort the edges by weight and scan them with a union-find.", "Take an edge only if its endpoints are in different components; stop after n - 1 edges."],
+ "complexity": {"time": "O(E log E)", "space": "O(V + E)"},
+ "kind": "function",
+ "entry": "mst_edges",
+ "params": ["n", "edges"],
+ "compare": "custom",
+ "samples": [
+  {"input": {"n": 4, "edges": [[0, 1, 1], [1, 2, 2], [2, 3, 1], [0, 3, 4], [0, 2, 3]]}, "output": [0, 2, 1]},
+  {"input": {"n": 1, "edges": []}, "output": []},
+  {"input": {"n": 3, "edges": [[0, 1, 5], [1, 2, 5], [0, 2, 5]]}, "output": [0, 1]}
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

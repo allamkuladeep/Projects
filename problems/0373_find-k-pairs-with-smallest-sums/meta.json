@@ -1,0 +1,25 @@
+{
+ "id": 373,
+ "title": "Find K Pairs with Smallest Sums",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums",
+ "topic": "Heap / Priority Queue",
+ "pattern": "K-way merge / scheduling with heap",
+ "pattern_code": "KWAY",
+ "technique": "Heap of list heads; task scheduler cooldown; k smallest pairs",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "meta": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "findKPairsWithSmallestSums",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,28 @@
+{
+ "id": 22,
+ "title": "Generate Parentheses",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/generate-parentheses",
+ "topic": "Backtracking",
+ "pattern": "Constraint backtracking (board / string)",
+ "pattern_code": "BTCONSTR",
+ "technique": "N-Queens, Sudoku, word search, palindrome partition, generate parentheses",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 62.5,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "generateParenthesis",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "unordered",
+ "hints": [
+  "Backtrack with counts open/close: add '(' if open < n; add ')' if close < open."
+ ],
+ "complexity": "Catalan(n)",
+ "wrapper": ""
+}

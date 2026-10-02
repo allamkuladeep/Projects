@@ -1,0 +1,352 @@
+{
+ "HASH": {
+  "topic": "Arrays & Hashing",
+  "name": "Hash Map / Set lookup",
+  "technique": "Trade O(n) space for O(1) lookups; count, group, dedupe, complement lookup"
+ },
+ "PREFIX": {
+  "topic": "Arrays & Hashing",
+  "name": "Prefix Sum + HashMap",
+  "technique": "Running sum; count subarrays with target via seen-prefix map; mod-k variant"
+ },
+ "KADANE": {
+  "topic": "Arrays & Hashing",
+  "name": "Kadane / running best",
+  "technique": "Track best-ending-here vs global best; product variant tracks min & max"
+ },
+ "CYCLIC": {
+  "topic": "Arrays & Hashing",
+  "name": "Cyclic Sort / index-as-hash",
+  "technique": "Values in 1..n: swap into place or negate index to find missing/duplicate in O(1) space"
+ },
+ "MATRIX": {
+  "topic": "Arrays & Hashing",
+  "name": "Matrix traversal & in-place transform",
+  "technique": "Spiral/diagonal walk, rotate via transpose+reverse, layer bounds, marker rows"
+ },
+ "INTERVAL": {
+  "topic": "Arrays & Hashing",
+  "name": "Intervals / Sweep Line",
+  "technique": "Sort by start; merge/insert; min-heap of ends or +1/-1 diff-array for max overlap"
+ },
+ "GREEDY": {
+  "topic": "Arrays & Hashing",
+  "name": "Greedy",
+  "technique": "Sort + local optimal choice; prove exchange argument; jump reach, gas, cookies, boats"
+ },
+ "SORTCUSTOM": {
+  "topic": "Arrays & Hashing",
+  "name": "Sorting & custom comparators",
+  "technique": "Sort by key/comparator; bucket/counting sort; Dutch flag 3-way partition"
+ },
+ "TWOPTR": {
+  "topic": "Two Pointers & Sliding Window",
+  "name": "Two Pointers (opposite ends)",
+  "technique": "Sorted array or palindrome: l/r converge; 3Sum fixes one then two-pointer"
+ },
+ "FASTSLOW": {
+  "topic": "Two Pointers & Sliding Window",
+  "name": "Read/Write pointers (in-place)",
+  "technique": "In-place overwrite with write index; remove/dedupe/move zeroes/compress"
+ },
+ "SWFIXED": {
+  "topic": "Two Pointers & Sliding Window",
+  "name": "Sliding Window (fixed size)",
+  "technique": "Maintain window of k; add right, remove left; freq map compare for anagrams"
+ },
+ "SWVAR": {
+  "topic": "Two Pointers & Sliding Window",
+  "name": "Sliding Window (variable size)",
+  "technique": "Expand right, shrink left while invalid; longest/shortest substring with constraint"
+ },
+ "SWMONO": {
+  "topic": "Two Pointers & Sliding Window",
+  "name": "Monotonic Deque (window max/min)",
+  "technique": "Deque of indices keeps decreasing values; front is window max"
+ },
+ "STACK": {
+  "topic": "Stack & Queue",
+  "name": "Stack (matching / simulation)",
+  "technique": "Push open, pop on match; simulate collisions, undo, path segments, decode"
+ },
+ "MONOSTACK": {
+  "topic": "Stack & Queue",
+  "name": "Monotonic Stack",
+  "technique": "Next greater/smaller; histogram area; stock span; sum of subarray minimums"
+ },
+ "PARSE": {
+  "topic": "Stack & Queue",
+  "name": "Expression parsing / calculator",
+  "technique": "Operator precedence with stack, recursion on parentheses, sign tracking"
+ },
+ "DESIGNQ": {
+  "topic": "Stack & Queue",
+  "name": "Queue / Stack design",
+  "technique": "Circular queue, queue via stacks, min stack with aux stack, hit counter"
+ },
+ "BINSEARCH": {
+  "topic": "Binary Search",
+  "name": "Classic Binary Search on index",
+  "technique": "lo/hi invariants; first/last occurrence; rotated array pivot; peak"
+ },
+ "BSANSWER": {
+  "topic": "Binary Search",
+  "name": "Binary Search on Answer space",
+  "technique": "Monotonic feasibility check f(x); minimize max / maximize min (Koko, ship packages)"
+ },
+ "BS2D": {
+  "topic": "Binary Search",
+  "name": "Binary Search in 2D / partition",
+  "technique": "Treat matrix as flat array or staircase walk; median of two arrays partition"
+ },
+ "LLBASIC": {
+  "topic": "Linked List",
+  "name": "Linked List manipulation",
+  "technique": "Dummy head, prev/curr/next rewiring, reverse (whole/k-group/range), reorder"
+ },
+ "LLCYCLE": {
+  "topic": "Linked List",
+  "name": "Floyd cycle / middle / intersection",
+  "technique": "Fast-slow pointers to find middle, cycle start, intersection, duplicate number"
+ },
+ "LLMERGE": {
+  "topic": "Linked List",
+  "name": "Merge / sort linked lists",
+  "technique": "Two-list merge, merge sort on list, add-two-numbers with carry"
+ },
+ "TREEDFS": {
+  "topic": "Trees",
+  "name": "Tree DFS (recursive, bottom-up)",
+  "technique": "Return values up the recursion: depth, diameter, balanced, max path sum, subtree props"
+ },
+ "TREEBFS": {
+  "topic": "Trees",
+  "name": "Tree BFS / level order",
+  "technique": "Queue by level: right side view, zigzag, level max/sum, vertical order with columns"
+ },
+ "TREEPATH": {
+  "topic": "Trees",
+  "name": "Root-to-leaf paths & LCA",
+  "technique": "Path sum backtracking, LCA via recursion / parent pointers, distance-K via graph conversion"
+ },
+ "TREEBUILD": {
+  "topic": "Trees",
+  "name": "Construct / serialize tree",
+  "technique": "Build from traversals with index map; serialize with null markers; flatten"
+ },
+ "BST": {
+  "topic": "Trees",
+  "name": "BST properties & inorder",
+  "technique": "Inorder is sorted: validate with bounds, kth smallest, iterator, recover swapped"
+ },
+ "TRIE": {
+  "topic": "Trees",
+  "name": "Trie (prefix tree)",
+  "technique": "Char-indexed children; insert/search/prefix; word search II pruning; wildcard"
+ },
+ "GRAPHDFS": {
+  "topic": "Graphs",
+  "name": "Grid / Graph DFS & Flood Fill",
+  "technique": "Visited set, 4-dir neighbors, count components, island sizes, clone graph"
+ },
+ "GRAPHBFS": {
+  "topic": "Graphs",
+  "name": "BFS shortest path (unweighted / multi-source)",
+  "technique": "Level BFS from all sources at once; word ladder; knight moves; 01 matrix"
+ },
+ "TOPO": {
+  "topic": "Graphs",
+  "name": "Topological Sort (Kahn / DFS colors)",
+  "technique": "Indegree queue or DFS cycle detection; alien dictionary builds graph first"
+ },
+ "UNIONFIND": {
+  "topic": "Graphs",
+  "name": "Union-Find (DSU)",
+  "technique": "Path compression + union by rank; accounts merge, provinces, redundant edges"
+ },
+ "DIJKSTRA": {
+  "topic": "Graphs",
+  "name": "Dijkstra / weighted shortest path",
+  "technique": "Min-heap of (dist,node); k-stops = Bellman-Ford; grid effort = Dijkstra on cells"
+ },
+ "GRAPHADV": {
+  "topic": "Graphs",
+  "name": "Advanced graph (bipartite, MST, bridges, Euler)",
+  "technique": "2-coloring, Kruskal/Prim, Tarjan low-link, Hierholzer"
+ },
+ "HEAP": {
+  "topic": "Heap / Priority Queue",
+  "name": "Top-K / Kth element",
+  "technique": "Min-heap of size k or quickselect; bucket sort for frequencies"
+ },
+ "TWOHEAPS": {
+  "topic": "Heap / Priority Queue",
+  "name": "Two Heaps / running median",
+  "technique": "Max-heap low half, min-heap high half; lazy deletion for sliding median"
+ },
+ "KWAY": {
+  "topic": "Heap / Priority Queue",
+  "name": "K-way merge / scheduling with heap",
+  "technique": "Heap of list heads; task scheduler cooldown; k smallest pairs"
+ },
+ "BACKTRACK": {
+  "topic": "Backtracking",
+  "name": "Subsets / Permutations / Combinations",
+  "technique": "Choose-explore-unchoose; sort + skip duplicates; start index to avoid reuse"
+ },
+ "BTCONSTR": {
+  "topic": "Backtracking",
+  "name": "Constraint backtracking (board / string)",
+  "technique": "N-Queens, Sudoku, word search, palindrome partition, generate parentheses"
+ },
+ "DP1D": {
+  "topic": "Dynamic Programming",
+  "name": "1-D DP (linear sequence)",
+  "technique": "dp[i] from dp[i-1], dp[i-2]; climbing stairs, house robber, decode ways, word break"
+ },
+ "DPKNAP": {
+  "topic": "Dynamic Programming",
+  "name": "Knapsack / Unbounded (coin change, subset sum)",
+  "technique": "dp over amount/capacity; 0/1 iterate reverse, unbounded forward"
+ },
+ "DPLIS": {
+  "topic": "Dynamic Programming",
+  "name": "LIS / subsequence DP",
+  "technique": "O(n^2) dp or patience sorting with binary search; envelopes, chains"
+ },
+ "DP2STR": {
+  "topic": "Dynamic Programming",
+  "name": "Two-string DP (edit distance / LCS / regex)",
+  "technique": "dp[i][j] over prefixes; match/insert/delete/replace transitions; regex/wildcard"
+ },
+ "DPGRID": {
+  "topic": "Dynamic Programming",
+  "name": "Grid path DP",
+  "technique": "dp[r][c] from top/left; obstacles; min path sum; falling path; maximal square"
+ },
+ "DPINTERVAL": {
+  "topic": "Dynamic Programming",
+  "name": "Interval / partition DP",
+  "technique": "dp[i][j] over ranges: burst balloons, palindrome partition II, cut stick, job schedule"
+ },
+ "DPSTATE": {
+  "topic": "Dynamic Programming",
+  "name": "State-machine DP (stock series)",
+  "technique": "States hold/cash/cooldown; k transactions; transaction fee"
+ },
+ "DPPALIN": {
+  "topic": "Dynamic Programming",
+  "name": "Palindrome DP / expand around center",
+  "technique": "Expand from each center or dp[i][j]; count palindromic substrings"
+ },
+ "DPBITMASK": {
+  "topic": "Dynamic Programming",
+  "name": "Bitmask / memoized state DP",
+  "technique": "Memo on (index, mask) or (index, remaining); partition to k subsets, target sum"
+ },
+ "BIT": {
+  "topic": "Bit Manipulation & Math",
+  "name": "Bit Manipulation",
+  "technique": "XOR cancels pairs, n&(n-1), count bits, add without +, single number II"
+ },
+ "MATH": {
+  "topic": "Bit Manipulation & Math",
+  "name": "Math / Number handling",
+  "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division"
+ },
+ "GEOM": {
+  "topic": "Bit Manipulation & Math",
+  "name": "Geometry / grid math",
+  "technique": "Slopes via gcd, rectangles, points, overlap area"
+ },
+ "STRING": {
+  "topic": "Strings",
+  "name": "String processing & simulation",
+  "technique": "Two-pass build, reverse words, zigzag, justification, abbreviation"
+ },
+ "STRMATCH": {
+  "topic": "Strings",
+  "name": "String matching / rolling hash",
+  "technique": "KMP / rolling hash for needle search, repeated DNA, longest happy prefix"
+ },
+ "DESIGN": {
+  "topic": "Design & Simulation",
+  "name": "Data-structure Design",
+  "technique": "HashMap + doubly linked list (LRU/LFU), TreeMap/binary-search by time, O(1) random"
+ },
+ "ITER": {
+  "topic": "Design & Simulation",
+  "name": "Iterators & stream processing",
+  "technique": "Flatten nested iterator, peeking iterator, moving average"
+ },
+ "RANDOM": {
+  "topic": "Design & Simulation",
+  "name": "Randomized / sampling",
+  "technique": "Prefix sums + binary search for weighted pick; reservoir sampling; Fisher-Yates"
+ },
+ "SIM": {
+  "topic": "Design & Simulation",
+  "name": "Simulation / game board",
+  "technique": "Game of life in-place states, tic-tac-toe counters, robot walk, candy crush"
+ },
+ "SEGTREE": {
+  "topic": "Advanced",
+  "name": "Segment Tree / Fenwick (BIT)",
+  "technique": "Range sum/min with point updates; count smaller after self via BIT or merge sort"
+ },
+ "DIVCONQ": {
+  "topic": "Advanced",
+  "name": "Divide & Conquer / Recursion",
+  "technique": "Merge sort, quicksort, count inversions"
+ },
+ "MAJORITY": {
+  "topic": "Arrays & Hashing",
+  "name": "Boyer-Moore majority vote",
+  "technique": "Keep candidate + count, cancel pairs of different values, verify in a second pass; n/3 variant keeps two candidates"
+ },
+ "COORDCOMP": {
+  "topic": "Arrays & Hashing",
+  "name": "Coordinate compression",
+  "technique": "Sort unique values and map value -> rank (dict or bisect) to shrink sparse coordinates before a BIT, grid or difference array"
+ },
+ "RANGEPREFIX": {
+  "topic": "Arrays & Hashing",
+  "name": "Difference array & 2-D prefix sums",
+  "technique": "Range add via diff[l]+=v, diff[r+1]-=v then prefix; 2-D inclusion-exclusion prefix for O(1) submatrix sums and 2-D range updates"
+ },
+ "ORDEREDSET": {
+  "topic": "Binary Search",
+  "name": "Ordered set via bisect (sorted list)",
+  "technique": "bisect_left/bisect_right + insort on a sorted list: floor/ceiling, rank, range count, nearest value in a sliding window"
+ },
+ "SHORTPATH": {
+  "topic": "Graphs",
+  "name": "Shortest paths beyond Dijkstra",
+  "technique": "Bellman-Ford V-1 relaxations + extra pass for negative cycles; Floyd-Warshall over k; A* with admissible heuristic; 0-1 BFS with deque"
+ },
+ "SCC": {
+  "topic": "Graphs",
+  "name": "Strongly connected components",
+  "technique": "Tarjan low-link with stack or Kosaraju two-pass DFS (graph + transpose); condense SCCs into a DAG"
+ },
+ "DPTREE": {
+  "topic": "Dynamic Programming",
+  "name": "Tree DP / rerooting",
+  "technique": "Post-order returns per-subtree states (take/skip, best downward path); rerooting pushes the parent's contribution down in a second pass"
+ },
+ "DPDIGIT": {
+  "topic": "Dynamic Programming",
+  "name": "Digit DP",
+  "technique": "Count numbers <= N with a property: memo over (pos, tight, started, state) scanning digits most-significant first"
+ },
+ "MITM": {
+  "topic": "Advanced",
+  "name": "Meet in the middle",
+  "technique": "Split items in half, enumerate 2^(n/2) subset sums per half, sort one side and combine with binary search or two pointers"
+ },
+ "NUMTHEORY": {
+  "topic": "Bit Manipulation & Math",
+  "name": "Number theory & modular arithmetic",
+  "technique": "Euclid gcd/lcm, sieve of Eratosthenes / smallest prime factor, Fermat modular inverse, nCr mod p with factorial tables"
+ }
+}

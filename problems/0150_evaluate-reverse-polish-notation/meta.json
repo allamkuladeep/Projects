@@ -1,0 +1,26 @@
+{
+ "id": 150,
+ "title": "Evaluate Reverse Polish Notation",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation",
+ "topic": "Stack & Queue",
+ "pattern": "Expression parsing / calculator",
+ "pattern_code": "PARSE",
+ "technique": "Operator precedence with stack, recursion on parentheses, sign tracking",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "meta": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "evaluateReversePolishNotation",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

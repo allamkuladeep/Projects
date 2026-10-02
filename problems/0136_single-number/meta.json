@@ -1,0 +1,27 @@
+{
+ "id": 136,
+ "title": "Single Number",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/single-number",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Bit Manipulation",
+ "pattern_code": "BIT",
+ "technique": "XOR cancels pairs, n&(n-1), count bits, add without +, single number II",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "singleNumber",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "XOR of all elements: pairs cancel."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

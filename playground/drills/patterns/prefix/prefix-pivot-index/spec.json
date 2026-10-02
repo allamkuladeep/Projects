@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "id": "prefix-pivot-index",
+ "title": "Pivot index",
+ "track": "patterns",
+ "group": "PREFIX",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "PREFIX"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "meta",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Compute the total once. Walking left to right, right = total - left - nums[i].",
+  "Check before adding nums[i] to left, so nums[i] is on neither side."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "pivot_index",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     7,
+     3,
+     6,
+     5,
+     6
+    ]
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3
+    ]
+   },
+   "output": -1
+  },
+  {
+   "input": {
+    "nums": [
+     2,
+     1,
+     -1
+    ]
+   },
+   "output": 0
+  },
+  {
+   "input": {
+    "nums": []
+   },
+   "output": -1
+  }
+ ],
+ "min_size": 0,
+ "max_size": 20000
+}

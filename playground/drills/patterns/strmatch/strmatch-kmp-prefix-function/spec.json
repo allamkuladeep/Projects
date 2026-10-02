@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "id": "strmatch-kmp-prefix-function",
+ "title": "KMP prefix function",
+ "track": "patterns",
+ "group": "STRMATCH",
+ "topic": "Strings",
+ "pattern_ids": ["STRMATCH"],
+ "covers": ["strm.kmp_prefix"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "microsoft", "amazon"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["pi[i] is the length of the longest proper prefix of s[:i+1] that is also its suffix (a border).", "Keep k = pi[i-1]. While k > 0 and s[i] != s[k], fall back to k = pi[k-1]; if s[i] == s[k], k += 1.", "Each fallback shortens k, and k grows by at most 1 per step, so the total work is O(n)."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "prefix_function",
+ "params": ["s"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "aabaaab"}, "output": [0, 1, 0, 1, 2, 2, 3]},
+  {"input": {"s": ""}, "output": []},
+  {"input": {"s": "abcd"}, "output": [0, 0, 0, 0]}
+ ],
+ "min_size": 0,
+ "max_size": 5000,
+ "variation": {
+  "title": "Longest happy prefix",
+  "hints": ["A happy prefix is a proper prefix that is also a suffix: a border of the whole string.", "The longest one has length pi[n - 1]."],
+  "complexity": {"time": "O(n)", "space": "O(n)"},
+  "covers": ["strm.kmp_prefix"],
+  "kind": "function",
+  "entry": "longest_happy_prefix",
+  "params": ["s"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"s": "level"}, "output": "l"},
+   {"input": {"s": "ababab"}, "output": "abab"},
+   {"input": {"s": "a"}, "output": ""}
+  ],
+  "min_size": 1,
+  "max_size": 5000
+ }
+}

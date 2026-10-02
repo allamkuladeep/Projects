@@ -1,0 +1,206 @@
+{
+ "schema": 1,
+ "id": "bs2d-search-matrix",
+ "title": "Search a row-major sorted matrix",
+ "track": "patterns",
+ "group": "BS2D",
+ "topic": "Binary Search",
+ "pattern_ids": [
+  "BS2D",
+  "BINSEARCH"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "microsoft",
+  "amazon",
+  "meta",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Each row starts after the previous row ends, so reading row by row gives one sorted list of m * n values.",
+  "Binary search the flat index i in [0, m*n); the cell is matrix[i // n][i % n]."
+ ],
+ "complexity": {
+  "time": "O(log(m n))",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "search_matrix",
+ "params": [
+  "matrix",
+  "target"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      3,
+      5,
+      7
+     ],
+     [
+      10,
+      11,
+      16,
+      20
+     ],
+     [
+      23,
+      30,
+      34,
+      60
+     ]
+    ],
+    "target": 3
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      1,
+      3,
+      5,
+      7
+     ],
+     [
+      10,
+      11,
+      16,
+      20
+     ],
+     [
+      23,
+      30,
+      34,
+      60
+     ]
+    ],
+    "target": 13
+   },
+   "output": false
+  },
+  {
+   "input": {
+    "matrix": [
+     [
+      4
+     ]
+    ],
+    "target": 4
+   },
+   "output": true
+  }
+ ],
+ "min_size": 1,
+ "max_size": 10000,
+ "variation": {
+  "title": "Search a row- and column-sorted matrix",
+  "hints": [
+   "Start at the top-right corner. Everything left of it in its row is smaller, everything below in its column is larger.",
+   "If the cell is bigger than the target, drop its column (move left); if smaller, drop its row (move down)."
+  ],
+  "complexity": {
+   "time": "O(m + n)",
+   "space": "O(1)"
+  },
+  "kind": "function",
+  "entry": "search_matrix_ii",
+  "params": [
+   "matrix",
+   "target"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "matrix": [
+      [
+       1,
+       4,
+       7,
+       11
+      ],
+      [
+       2,
+       5,
+       8,
+       12
+      ],
+      [
+       3,
+       6,
+       9,
+       16
+      ],
+      [
+       10,
+       13,
+       14,
+       17
+      ]
+     ],
+     "target": 5
+    },
+    "output": true
+   },
+   {
+    "input": {
+     "matrix": [
+      [
+       1,
+       4,
+       7,
+       11
+      ],
+      [
+       2,
+       5,
+       8,
+       12
+      ],
+      [
+       3,
+       6,
+       9,
+       16
+      ],
+      [
+       10,
+       13,
+       14,
+       17
+      ]
+     ],
+     "target": 15
+    },
+    "output": false
+   },
+   {
+    "input": {
+     "matrix": [
+      [
+       -5
+      ]
+     ],
+     "target": -5
+    },
+    "output": true
+   }
+  ],
+  "min_size": 1,
+  "max_size": 10000,
+  "covers": []
+ }
+}

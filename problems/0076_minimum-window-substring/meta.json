@@ -1,0 +1,28 @@
+{
+ "id": 76,
+ "title": "Minimum Window Substring",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/minimum-window-substring",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (variable size)",
+ "pattern_code": "SWVAR",
+ "technique": "Expand right, shrink left while invalid; longest/shortest substring with constraint",
+ "companies": {
+  "google": 25.0,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "minWindow",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Need-count map + a 'formed' counter of satisfied characters. Expand right until formed == required, then shrink left while still valid, recording the best."
+ ],
+ "complexity": "O(|s| + |t|) time",
+ "wrapper": ""
+}

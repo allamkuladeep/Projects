@@ -1,0 +1,26 @@
+{
+ "id": 173,
+ "title": "Binary Search Tree Iterator",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/binary-search-tree-iterator",
+ "topic": "Trees",
+ "pattern": "BST properties & inorder",
+ "pattern_code": "BST",
+ "technique": "Inorder is sorted: validate with bounds, kth smallest, iterator, recover swapped",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "meta": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "binarySearchTreeIterator",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

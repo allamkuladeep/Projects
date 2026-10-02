@@ -1,0 +1,183 @@
+{
+ "schema": 1,
+ "id": "llmerge-add-two-numbers",
+ "title": "Add two numbers stored as digit lists",
+ "track": "patterns",
+ "group": "LLMERGE",
+ "topic": "Linked List",
+ "pattern_ids": [
+  "LLMERGE",
+  "MATH"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "microsoft",
+  "apple",
+  "meta",
+  "google"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Digits are stored least significant first, so walk both lists together like column addition.",
+  "Loop while either list has nodes OR carry is non-zero; a missing digit counts as 0.",
+  "Append each new digit (total % 10) behind a dummy head; carry = total // 10."
+ ],
+ "complexity": {
+  "time": "O(max(m, n))",
+  "space": "O(1) besides the output"
+ },
+ "kind": "function",
+ "entry": "add_two_numbers",
+ "params": [
+  "l1",
+  "l2"
+ ],
+ "arg_types": {
+  "l1": "list",
+  "l2": "list"
+ },
+ "return_type": "list",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "l1": [
+     2,
+     4,
+     3
+    ],
+    "l2": [
+     5,
+     6,
+     4
+    ]
+   },
+   "output": [
+    7,
+    0,
+    8
+   ]
+  },
+  {
+   "input": {
+    "l1": [
+     0
+    ],
+    "l2": [
+     0
+    ]
+   },
+   "output": [
+    0
+   ]
+  },
+  {
+   "input": {
+    "l1": [
+     9,
+     9,
+     9,
+     9
+    ],
+    "l2": [
+     9,
+     9
+    ]
+   },
+   "output": [
+    8,
+    9,
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "min_size": 2,
+ "max_size": 5000,
+ "variation": {
+  "title": "Add two numbers, most significant digit first",
+  "hints": [
+   "Now the digits come most significant first. Push both lists' digits onto two stacks so you can pop from the least significant end.",
+   "Build the answer by inserting each new digit at the FRONT: node = ListNode(digit, head); head = node."
+  ],
+  "complexity": {
+   "time": "O(m + n)",
+   "space": "O(m + n)"
+  },
+  "kind": "function",
+  "entry": "add_two_numbers_forward",
+  "params": [
+   "l1",
+   "l2"
+  ],
+  "arg_types": {
+   "l1": "list",
+   "l2": "list"
+  },
+  "return_type": "list",
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "l1": [
+      7,
+      2,
+      4,
+      3
+     ],
+     "l2": [
+      5,
+      6,
+      4
+     ]
+    },
+    "output": [
+     7,
+     8,
+     0,
+     7
+    ]
+   },
+   {
+    "input": {
+     "l1": [
+      0
+     ],
+     "l2": [
+      0
+     ]
+    },
+    "output": [
+     0
+    ]
+   },
+   {
+    "input": {
+     "l1": [
+      9,
+      9
+     ],
+     "l2": [
+      1
+     ]
+    },
+    "output": [
+     1,
+     0,
+     0
+    ]
+   }
+  ],
+  "min_size": 2,
+  "max_size": 5000,
+  "covers": []
+ }
+}

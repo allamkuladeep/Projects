@@ -1,0 +1,25 @@
+{
+ "id": 114,
+ "title": "Flatten Binary Tree to Linked List",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list",
+ "topic": "Trees",
+ "pattern": "Construct / serialize tree",
+ "pattern_code": "TREEBUILD",
+ "technique": "Build from traversals with index map; serialize with null markers; flatten",
+ "companies": {
+  "amazon": 25.0,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "flattenBinaryTreeToLinkedList",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

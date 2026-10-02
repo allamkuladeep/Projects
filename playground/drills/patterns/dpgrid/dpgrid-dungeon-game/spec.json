@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dpgrid-dungeon-game",
+ "title": "Dungeon game: minimum starting health",
+ "track": "patterns",
+ "group": "DPGRID",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPGRID"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Run the DP backwards from the princess: need[r][c] = health required when entering (r, c).",
+  "need = max(1, min(need below, need right) - dungeon[r][c]); the exit cell uses 1 as its successor."
+ ],
+ "complexity": {"time": "O(m * n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "calculate_minimum_hp",
+ "params": ["dungeon"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"dungeon": [[-2, -3, 3], [-5, -10, 1], [10, 30, -5]]}, "output": 7},
+  {"input": {"dungeon": [[0]]}, "output": 1},
+  {"input": {"dungeon": [[-5]]}, "output": 6}
+ ],
+ "min_size": 1,
+ "max_size": 150
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "unionfind-equations",
+ "title": "Satisfiability of equality equations",
+ "track": "patterns",
+ "group": "UNIONFIND",
+ "topic": "Graphs",
+ "pattern_ids": ["UNIONFIND"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Two passes: first union the two sides of every '==' equation.", "Then every 'x!=y' fails if find(x) == find(y)."],
+ "complexity": {"time": "O(n Î±(26))", "space": "O(1)"},
+ "kind": "function",
+ "entry": "equations_possible",
+ "params": ["equations"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"equations": ["a==b", "b!=a"]}, "output": false},
+  {"input": {"equations": ["b==a", "a==b"]}, "output": true},
+  {"input": {"equations": ["a==b", "b!=c", "c==a"]}, "output": false}
+ ],
+ "min_size": 1,
+ "max_size": 500
+}

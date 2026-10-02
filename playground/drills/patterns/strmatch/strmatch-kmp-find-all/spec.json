@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "strmatch-kmp-find-all",
+ "title": "Find all occurrences with KMP",
+ "track": "patterns",
+ "group": "STRMATCH",
+ "topic": "Strings",
+ "pattern_ids": ["STRMATCH"],
+ "covers": ["strm.kmp_prefix"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "meta", "amazon", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Build pi for the pattern, then scan the text keeping k = length of the current partial match.", "On a mismatch fall back with k = pi[k - 1]; never move backwards in the text.", "After a full match at i, record i - m + 1 and continue from k = pi[m - 1] so overlapping matches are found."],
+ "complexity": {"time": "O(n + m)", "space": "O(m)"},
+ "kind": "function",
+ "entry": "find_all",
+ "params": ["text", "pattern"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"text": "abababa", "pattern": "aba"}, "output": [0, 2, 4]},
+  {"input": {"text": "aaaa", "pattern": "b"}, "output": []},
+  {"input": {"text": "abc", "pattern": "abc"}, "output": [0]}
+ ],
+ "min_size": 0,
+ "max_size": 5000
+}

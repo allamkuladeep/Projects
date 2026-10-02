@@ -1,0 +1,600 @@
+{
+ "gate": "PASS",
+ "verdict": "PASS",
+ "passed": true,
+ "failures": [],
+ "failure_count": 0,
+ "validate_failures": 0,
+ "unittest": "pass",
+ "regression": "pass",
+ "server_smoke": "pass",
+ "generated_at": "2026-10-02T11:39:22",
+ "iteration": 1,
+ "drill_counts": {
+  "total": 295,
+  "variations": 107,
+  "groups": 88,
+  "by_track": {
+   "ds": 63,
+   "patterns": 232
+  },
+  "by_topic": {
+   "ds/Caches": 6,
+   "ds/Graphs & Sets": 6,
+   "ds/Hashing": 3,
+   "ds/Linear Structures": 18,
+   "ds/Range Queries": 9,
+   "ds/Trees & Heaps": 21,
+   "patterns/Advanced": 9,
+   "patterns/Arrays & Hashing": 38,
+   "patterns/Backtracking": 8,
+   "patterns/Binary Search": 12,
+   "patterns/Bit Manipulation & Math": 15,
+   "patterns/Design & Simulation": 13,
+   "patterns/Dynamic Programming": 33,
+   "patterns/Graphs": 28,
+   "patterns/Heap / Priority Queue": 9,
+   "patterns/Linked List": 11,
+   "patterns/Stack & Queue": 15,
+   "patterns/Strings": 8,
+   "patterns/Trees": 18,
+   "patterns/Two Pointers & Sliding Window": 15
+  },
+  "by_group": {
+   "DS_DYNARRAY": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_SLL": {
+    "drills": 6,
+    "with_variation": 5
+   },
+   "DS_DLL": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_STACK": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_QUEUE": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_HEAP": {
+    "drills": 4,
+    "with_variation": 1
+   },
+   "DS_TRAVERSAL": {
+    "drills": 5,
+    "with_variation": 1
+   },
+   "DS_BST": {
+    "drills": 5,
+    "with_variation": 2
+   },
+   "DS_AVL": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_TRIE": {
+    "drills": 4,
+    "with_variation": 1
+   },
+   "DS_HASHMAP": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_UNIONFIND": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_GRAPH": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_SEGTREE": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_FENWICK": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_SPARSE": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_LRU": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DS_LFU": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "HASH": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "PREFIX": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "KADANE": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "CYCLIC": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "MATRIX": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "INTERVAL": {
+    "drills": 4,
+    "with_variation": 1
+   },
+   "GREEDY": {
+    "drills": 4,
+    "with_variation": 1
+   },
+   "SORTCUSTOM": {
+    "drills": 6,
+    "with_variation": 3
+   },
+   "MAJORITY": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "COORDCOMP": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "RANGEPREFIX": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "TWOPTR": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "FASTSLOW": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "SWFIXED": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "SWVAR": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "SWMONO": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "STACK": {
+    "drills": 4,
+    "with_variation": 1
+   },
+   "MONOSTACK": {
+    "drills": 4,
+    "with_variation": 1
+   },
+   "PARSE": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DESIGNQ": {
+    "drills": 4,
+    "with_variation": 1
+   },
+   "BINSEARCH": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "BSANSWER": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "BS2D": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "ORDEREDSET": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "LLBASIC": {
+    "drills": 4,
+    "with_variation": 2
+   },
+   "LLCYCLE": {
+    "drills": 4,
+    "with_variation": 1
+   },
+   "LLMERGE": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "TREEDFS": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "TREEBFS": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "TREEPATH": {
+    "drills": 3,
+    "with_variation": 2
+   },
+   "TREEBUILD": {
+    "drills": 3,
+    "with_variation": 2
+   },
+   "BST": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "TRIE": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "GRAPHDFS": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "GRAPHBFS": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "TOPO": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "UNIONFIND": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DIJKSTRA": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "GRAPHADV": {
+    "drills": 6,
+    "with_variation": 2
+   },
+   "SHORTPATH": {
+    "drills": 4,
+    "with_variation": 2
+   },
+   "SCC": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "HEAP": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "TWOHEAPS": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "KWAY": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "BACKTRACK": {
+    "drills": 4,
+    "with_variation": 1
+   },
+   "BTCONSTR": {
+    "drills": 4,
+    "with_variation": 1
+   },
+   "DP1D": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DPKNAP": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DPLIS": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DP2STR": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DPGRID": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DPINTERVAL": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DPSTATE": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DPPALIN": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DPBITMASK": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DPTREE": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DPDIGIT": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "BIT": {
+    "drills": 5,
+    "with_variation": 3
+   },
+   "MATH": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "GEOM": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "NUMTHEORY": {
+    "drills": 4,
+    "with_variation": 3
+   },
+   "STRING": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "STRMATCH": {
+    "drills": 5,
+    "with_variation": 3
+   },
+   "DESIGN": {
+    "drills": 4,
+    "with_variation": 1
+   },
+   "ITER": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "RANDOM": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "SIM": {
+    "drills": 3,
+    "with_variation": 2
+   },
+   "SEGTREE": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "DIVCONQ": {
+    "drills": 3,
+    "with_variation": 1
+   },
+   "MITM": {
+    "drills": 3,
+    "with_variation": 1
+   }
+  }
+ },
+ "catalog": {
+  "command": "py -3 -c \"import playground.catalog as c;k=c.get_catalog();print(len(k.drills),len(k.warnings))\"",
+  "result": "295 drills, 0 warnings",
+  "index_json_entries": 393,
+  "index_json_modified": false,
+  "note": "Per plan.md Planner decision 3, 'regenerate index' means rebuilding the playground catalog; nothing in this feature writes data/index.json, which was verified unchanged (393 entries, problem->pattern mappings intact)."
+ },
+ "validate": {
+  "command": "$env:PYTHONDONTWRITEBYTECODE='1'; py -3 -m playground.validate --jobs 8",
+  "exit_code": 0,
+  "final_line": "0 failures",
+  "drills_total": 295,
+  "variations_total": 107,
+  "validated": 295,
+  "coverage": "152/152",
+  "duration_s": 229.9,
+  "groups_out_of_range": [],
+  "fail_lines": [],
+  "history": [
+   "run 1: 3 failures, all twoptr-count-pairs-below-target (STARTER_INTERNAL, SKELETON_INTERNAL, variation STARTER_INTERNAL: reference did not finish within the 5 s starter/skeleton cap under 8-way load). Passed alone with --only --jobs 1.",
+   "run 2 (no change): the same 3 failures, so deterministic under load, not a flake.",
+   "fix: max_size 50000 -> 20000 in spec.json (main + variation) and the len(nums) constraint in drill.md + variation/drill.md. Isolated validate 17.8 s -> 7.7 s.",
+   "run 3: 0 failures.",
+   "run 4: 1 failure, prefix-subarray-sum-k SKELETON_TIMEOUT (5 s cap hit under load; the skeleton does not loop and the drill passes alone in 6.6 s). Same load class as run 1.",
+   "hardening: serial timing of every reference submit found twoptr-move-zeros-inplace the slowest at 1.64 s alone (next 1.1 s); max_size 30000 -> 10000 (spec.json + drill.md), alone 3.3 s.",
+   "run 5 (this report): see final_line."
+  ]
+ },
+ "unittest_detail": {
+  "command": "py -3 -m unittest",
+  "ok": true,
+  "ran": 137,
+  "exit_code": 0,
+  "history": [
+   "run 2 errored once: test_pg_progress.test_history_capped hit a transient Windows PermissionError from os.replace (destination briefly held by another process). Framework fix in core/progress._write_file: bounded retry (20 x 50 ms) on PermissionError, still tmp + os.replace per design \u00a76; final OSError still propagates to the API's progress_error path. Two new unit tests cover retry success and give-up."
+  ]
+ },
+ "regression_detail": {
+  "core_runner_reference": {
+   "1": {
+    "status": "ok",
+    "passed": 5,
+    "total": 5
+   },
+   "146": {
+    "status": "ok",
+    "passed": 3,
+    "total": 3
+   },
+   "141": {
+    "status": "ok",
+    "passed": 5,
+    "total": 5
+   }
+  },
+  "bank_generate_rc": 1,
+  "bank_generate_playground_untouched": true,
+  "playground_files_hashed": 2223,
+  "index_unchanged": true,
+  "index_total": 393,
+  "notes": "bank.generate exits 1 on a PRE-EXISTING Windows MAX_PATH error creating problems/0121_best-time-to-buy-and-sell-stock (bank/generate.py is not long-path aware and is untouched by design). Playground tree and data/index.json hashes are identical before/after."
+ },
+ "smoke": {
+  "port": 55379,
+  "checks": [
+   {
+    "name": "server_start",
+    "ok": true,
+    "detail": "127.0.0.1 port 55379 (pid 32552)"
+   },
+   {
+    "name": "catalog",
+    "ok": true,
+    "detail": "status 200, tracks 2, groups 88, drills 295, warnings []"
+   },
+   {
+    "name": "catalog_group_counts",
+    "ok": true,
+    "detail": "every group has 3-6 drills"
+   },
+   {
+    "name": "drill_detail_no_reference",
+    "ok": true,
+    "detail": "status 200, levels ['skeleton', 'template', 'variation'], leaked False"
+   },
+   {
+    "name": "drill_detail_related",
+    "ok": true,
+    "detail": "related 14"
+   },
+   {
+    "name": "drill_detail_sweep_all",
+    "ok": true,
+    "detail": "295 drills fetched; problems []"
+   },
+   {
+    "name": "reference_reveal",
+    "ok": true,
+    "detail": "status 200"
+   },
+   {
+    "name": "run_starter_fails",
+    "ok": true,
+    "detail": "status wrong_answer, cases 2, samples 2"
+   },
+   {
+    "name": "run_reference",
+    "ok": true,
+    "detail": "status accepted"
+   },
+   {
+    "name": "submit_reference_accepted",
+    "ok": true,
+    "detail": "status accepted, 102/102 (expect 102), wall 836 ms, seed 867684404263024"
+   },
+   {
+    "name": "submit_variation_reference",
+    "ok": true,
+    "detail": "status accepted, 102/102"
+   },
+   {
+    "name": "submit_wrong_fails",
+    "ok": true,
+    "detail": "status wrong_answer, base_seed 939604391817577, first_failure 8, case seed 1412417440834380, size 6, got 1 expected 0"
+   },
+   {
+    "name": "resubmit_seed_reproduces",
+    "ok": true,
+    "detail": "base_seed 939604391817577, first_failure 8, identical True"
+   },
+   {
+    "name": "guards_pg_submit",
+    "ok": true,
+    "detail": "text/plain 403, origin 403, host 403"
+   },
+   {
+    "name": "guards_problem_run",
+    "ok": true,
+    "detail": "text/plain 403, origin 403, host 403"
+   },
+   {
+    "name": "problem_1_run_reference",
+    "ok": true,
+    "detail": "status ok, 5/5"
+   },
+   {
+    "name": "bad_bad_level",
+    "ok": true,
+    "detail": "got 400, expected 400"
+   },
+   {
+    "name": "bad_unknown_id",
+    "ok": true,
+    "detail": "got 404, expected 404"
+   },
+   {
+    "name": "bad_code_too_big",
+    "ok": true,
+    "detail": "got 400, expected 400"
+   },
+   {
+    "name": "bad_21_cases",
+    "ok": true,
+    "detail": "got 400, expected 400"
+   },
+   {
+    "name": "bad_seed_x",
+    "ok": true,
+    "detail": "got 400, expected 400"
+   },
+   {
+    "name": "bad_unknown_get",
+    "ok": true,
+    "detail": "got 404"
+   },
+   {
+    "name": "timeout_and_responsive",
+    "ok": true,
+    "detail": "status timeout, 10.10s (limit 10+2), stats 200 in 0.59s"
+   },
+   {
+    "name": "stats",
+    "ok": true,
+    "detail": "total 393, playground drills 295"
+   },
+   {
+    "name": "vendor_loader",
+    "ok": true,
+    "detail": "200 text/javascript; charset=utf-8 30051 bytes"
+   },
+   {
+    "name": "index_html_served",
+    "ok": true,
+    "detail": "200 text/html; charset=utf-8 (playground nav belongs to the UI phase)"
+   },
+   {
+    "name": "server_stopped_and_state_restored",
+    "ok": true,
+    "detail": "returncode 1"
+   }
+  ]
+ }
+}

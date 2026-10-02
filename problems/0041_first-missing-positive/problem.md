@@ -1,0 +1,17 @@
+# 41. First Missing Positive
+
+**Hard** · Arrays & Hashing → *Cyclic Sort / index-as-hash*
+
+> This problem is in the list for coverage but does not ship with a full statement/tests yet.
+>
+> **Read it on LeetCode:** https://leetcode.com/problems/first-missing-positive
+>
+> **Pattern template:** Values in 1..n: swap into place or negate index to find missing/duplicate in O(1) space
+>
+> **Tagged by:** Amazon 50%, Meta 50%, Google 37.5%, Microsoft 37.5%
+
+### Make it runnable
+1. Edit `solution.py` in this folder with the real method signature.
+2. Set `"entry"` (and `arg_types` / `return_type` for linked lists & trees) in `meta.json`.
+3. Add `tests.json`: `[{"input": {"nums": [1,2]}, "output": 3}, ...]` (optional per-test `"compare": "unordered" | "unordered_deep" | "any_of" | "float"`, `"hidden": true`).
+4. Reload the page — the Run button becomes active.

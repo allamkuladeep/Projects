@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "fxa-func",
+ "title": "Count distinct values",
+ "track": "ds",
+ "group": "FXA",
+ "topic": "Fixture",
+ "pattern_ids": ["HASH"],
+ "covers": ["fx.one"],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": ["google"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Put every value in a set."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "count_distinct",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [1, 2, 2, 3]}, "output": 3},
+  {"input": {"nums": []}, "output": 0}
+ ],
+ "min_size": 0,
+ "max_size": 2000,
+ "timeout_s": 5,
+ "variation": {
+  "title": "Count values that repeat",
+  "hints": ["Count occurrences, then count keys with count >= 2."],
+  "complexity": {"time": "O(n)", "space": "O(n)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "count_repeated",
+  "params": ["nums"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"nums": [1, 2, 2, 3, 3, 3]}, "output": 2},
+   {"input": {"nums": [7]}, "output": 0}
+  ],
+  "max_size": 2000,
+  "timeout_s": 5
+ }
+}

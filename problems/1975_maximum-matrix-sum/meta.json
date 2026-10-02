@@ -1,0 +1,25 @@
+{
+ "id": 1975,
+ "title": "Maximum Matrix Sum",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/maximum-matrix-sum",
+ "topic": "Arrays & Hashing",
+ "pattern": "Greedy",
+ "pattern_code": "GREEDY",
+ "technique": "Sort + local optimal choice; prove exchange argument; jump reach, gas, cookies, boats",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "meta": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "maximumMatrixSum",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

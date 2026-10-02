@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "id": "graphadv-is-bipartite",
+ "title": "Is the graph bipartite?",
+ "track": "patterns",
+ "group": "GRAPHADV",
+ "topic": "Graphs",
+ "pattern_ids": ["GRAPHADV"],
+ "covers": ["graph.bipartite"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["meta", "amazon", "google"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Try to 2-colour: colour a start node 0, every neighbour gets the opposite colour (BFS or DFS).", "An edge between two nodes of the same colour proves an odd cycle: not bipartite.", "Restart from every uncoloured node; the graph may be disconnected."],
+ "complexity": {"time": "O(V + E)", "space": "O(V)"},
+ "kind": "function",
+ "entry": "is_bipartite",
+ "params": ["graph"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"graph": [[1, 2, 3], [0, 2], [0, 1, 3], [0, 2]]}, "output": false},
+  {"input": {"graph": [[1, 3], [0, 2], [1, 3], [0, 2]]}, "output": true},
+  {"input": {"graph": [[]]}, "output": true}
+ ],
+ "min_size": 1,
+ "max_size": 2000,
+ "variation": {
+  "title": "Return a 2-colouring",
+  "hints": ["Same BFS; return the colour array instead of True, and [] on a conflict."],
+  "complexity": {"time": "O(V + E)", "space": "O(V + E)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "two_coloring",
+  "params": ["n", "edges"],
+  "compare": "custom",
+  "samples": [
+   {"input": {"n": 4, "edges": [[0, 1], [1, 2], [2, 3], [3, 0]]}, "output": [0, 1, 0, 1]},
+   {"input": {"n": 3, "edges": [[0, 1], [1, 2], [2, 0]]}, "output": []},
+   {"input": {"n": 2, "edges": []}, "output": [0, 0]}
+  ],
+  "min_size": 1,
+  "max_size": 2000
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 62,
+ "title": "Unique Paths",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/unique-paths",
+ "topic": "Dynamic Programming",
+ "pattern": "Grid path DP",
+ "pattern_code": "DPGRID",
+ "technique": "dp[r][c] from top/left; obstacles; min path sum; falling path; maximal square",
+ "companies": {
+  "google": 37.5,
+  "amazon": 62.5,
+  "meta": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "uniquePaths",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "dp[r][c] = dp[r-1][c] + dp[r][c-1]; or the binomial C(m+n-2, m-1)."
+ ],
+ "complexity": "O(mn) or O(m+n)",
+ "wrapper": ""
+}

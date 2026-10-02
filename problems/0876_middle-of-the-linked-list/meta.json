@@ -1,0 +1,26 @@
+{
+ "id": 876,
+ "title": "Middle of the Linked List",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/middle-of-the-linked-list",
+ "topic": "Linked List",
+ "pattern": "Floyd cycle / middle / intersection",
+ "pattern_code": "LLCYCLE",
+ "technique": "Fast-slow pointers to find middle, cycle start, intersection, duplicate number",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "middleOfTheLinkedList",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

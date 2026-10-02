@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "id": "ds-queue-two-stacks",
+ "title": "Queue using two stacks",
+ "track": "ds",
+ "group": "DS_QUEUE",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "DESIGNQ"
+ ],
+ "covers": [
+  "queue.two_stacks"
+ ],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Push onto an 'in' stack. Pop and peek read from an 'out' stack.",
+  "Only when 'out' is empty, move everything from 'in' to 'out' (this reverses the order). Each item moves at most once, so the cost is amortised O(1)."
+ ],
+ "complexity": {
+  "time": "O(1) amortised per op",
+  "space": "O(n)"
+ },
+ "kind": "class",
+ "entry": "MyQueue",
+ "methods": [
+  "push",
+  "pop",
+  "peek",
+  "empty",
+  "size"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "MyQueue",
+     "push",
+     "push",
+     "peek",
+     "pop",
+     "empty",
+     "push",
+     "pop",
+     "pop",
+     "pop",
+     "empty"
+    ],
+    "args": [
+     [],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [],
+     [],
+     [],
+     [
+      3
+     ],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    1,
+    1,
+    false,
+    null,
+    2,
+    3,
+    null,
+    true
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "MyQueue",
+     "empty",
+     "size",
+     "push",
+     "size"
+    ],
+    "args": [
+     [],
+     [],
+     [],
+     [
+      9
+     ],
+     []
+    ]
+   },
+   "output": [
+    null,
+    true,
+    0,
+    null,
+    1
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 1000
+}

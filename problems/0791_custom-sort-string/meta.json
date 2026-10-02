@@ -1,0 +1,23 @@
+{
+ "id": 791,
+ "title": "Custom Sort String",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/custom-sort-string",
+ "topic": "Arrays & Hashing",
+ "pattern": "Sorting & custom comparators",
+ "pattern_code": "SORTCUSTOM",
+ "technique": "Sort by key/comparator; bucket/counting sort; Dutch flag 3-way partition",
+ "companies": {
+  "meta": 50.0
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "customSortString",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

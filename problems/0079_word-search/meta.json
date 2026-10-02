@@ -1,0 +1,28 @@
+{
+ "id": 79,
+ "title": "Word Search",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/word-search",
+ "topic": "Backtracking",
+ "pattern": "Constraint backtracking (board / string)",
+ "pattern_code": "BTCONSTR",
+ "technique": "N-Queens, Sudoku, word search, palindrome partition, generate parentheses",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "exist",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "DFS from every cell matching word[0]; mark visited by temporarily overwriting the cell; restore on backtrack."
+ ],
+ "complexity": "O(mn * 3^L)",
+ "wrapper": ""
+}

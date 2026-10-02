@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "bit-single-number-xor",
+ "title": "Single number (XOR cancels pairs)",
+ "track": "patterns",
+ "group": "BIT",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["BIT"],
+ "covers": ["bitm.xor_tricks"],
+ "order": 2,
+ "difficulty": "Easy",
+ "companies": ["amazon", "apple", "google", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["a ^ a == 0 and a ^ 0 == a, and XOR is commutative.", "XOR every value together: each pair cancels, the lone value survives."],
+ "complexity": {"time": "O(n)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "single_number",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [4, 1, 2, 1, 2]}, "output": 4},
+  {"input": {"nums": [7]}, "output": 7},
+  {"input": {"nums": [-3, 5, 5]}, "output": -3}
+ ],
+ "min_size": 0,
+ "max_size": 2000,
+ "variation": {
+  "title": "Two single numbers (XOR + lowest set bit)",
+  "hints": ["XOR of everything is a ^ b, which is non-zero.", "Its lowest set bit d & -d is a bit where a and b differ: split the values by that bit and XOR each half."],
+  "complexity": {"time": "O(n)", "space": "O(1)"},
+  "covers": ["bitm.lowbit", "bitm.xor_tricks"],
+  "kind": "function",
+  "entry": "two_singles",
+  "params": ["nums"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"nums": [1, 2, 1, 3, 2, 5]}, "output": [3, 5]},
+   {"input": {"nums": [0, -1]}, "output": [-1, 0]}
+  ],
+  "min_size": 0,
+  "max_size": 2000
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "trie-word-search-ii",
+ "title": "Word search II (trie-pruned DFS)",
+ "track": "patterns",
+ "group": "TRIE",
+ "topic": "Trees",
+ "pattern_ids": ["TRIE"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["amazon", "google", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Put all words in a trie; start a DFS from each cell only if its letter is a child of the trie root.", "Carry the trie node along the DFS; when a node ends a word, record it and remove the marker so it is reported once.", "Prune: after exploring, delete a trie child that has become empty."],
+ "complexity": {"time": "O(R * C * 4^L)", "space": "O(total word length)"},
+ "kind": "function",
+ "entry": "find_words",
+ "params": ["board", "words"],
+ "compare": "unordered",
+ "samples": [
+  {"input": {"board": [["o", "a", "a", "n"], ["e", "t", "a", "e"], ["i", "h", "k", "r"], ["i", "f", "l", "v"]], "words": ["oath", "pea", "eat", "rain"]}, "output": ["eat", "oath"]},
+  {"input": {"board": [["a", "b"], ["c", "d"]], "words": ["abcb"]}, "output": []}
+ ],
+ "min_size": 1,
+ "max_size": 60
+}

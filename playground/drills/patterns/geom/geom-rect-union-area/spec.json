@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "geom-rect-union-area",
+ "title": "Area covered by two rectangles",
+ "track": "patterns",
+ "group": "GEOM",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["GEOM"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Union = area(A) + area(B) - area(A ∩ B).", "The overlap width is min(right edges) - max(left edges), clamped at 0; height likewise."],
+ "complexity": {"time": "O(1)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "union_area",
+ "params": ["a", "b"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"a": [-3, 0, 3, 4], "b": [0, -1, 9, 2]}, "output": 45},
+  {"input": {"a": [-2, -2, 2, 2], "b": [-2, -2, 2, 2]}, "output": 16},
+  {"input": {"a": [0, 0, 1, 1], "b": [2, 2, 3, 3]}, "output": 2}
+ ],
+ "min_size": 0,
+ "max_size": 10000,
+ "variation": {
+  "title": "Intersection rectangle of two rectangles",
+  "hints": ["Intersect the x-intervals and the y-intervals separately.", "If either intersected interval has length <= 0 there is no positive-area overlap."],
+  "complexity": {"time": "O(1)", "space": "O(1)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "intersection",
+  "params": ["a", "b"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"a": [0, 0, 2, 2], "b": [1, 1, 3, 3]}, "output": [1, 1, 2, 2]},
+   {"input": {"a": [0, 0, 1, 1], "b": [1, 0, 2, 1]}, "output": []}
+  ],
+  "min_size": 0,
+  "max_size": 10000
+ }
+}

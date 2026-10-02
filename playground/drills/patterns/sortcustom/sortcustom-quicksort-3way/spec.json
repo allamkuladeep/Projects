@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "id": "sortcustom-quicksort-3way",
+ "title": "Randomized 3-way quicksort (in place)",
+ "track": "patterns",
+ "group": "SORTCUSTOM",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": ["SORTCUSTOM"],
+ "covers": ["sort.quick"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "microsoft", "apple", "amazon"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Pick the pivot value at a random index with rng.randint(lo, hi): it defeats sorted and adversarial input.", "Dutch-flag partition with lt, i, gt: a[lo:lt] < p, a[lt:i] == p, a[gt+1:hi+1] > p; i scans the unknown middle.", "When a[i] > p, swap it with a[gt] and shrink gt but do not advance i: the value swapped in has not been examined.", "Recurse only into a[lo:lt] and a[gt+1:hi+1]; the == p block is already in place, so many duplicates cost nothing."],
+ "complexity": {"time": "O(n log n) expected", "space": "O(log n) expected"},
+ "kind": "function",
+ "entry": "quick_sort",
+ "params": ["nums"],
+ "output_from": "arg:nums",
+ "compare": "exact",
+ "rng_param": "rng",
+ "samples": [
+  {"input": {"nums": [3, 1, 2]}, "output": [1, 2, 3]},
+  {"input": {"nums": [5, 5, 5, 1, 5]}, "output": [1, 5, 5, 5, 5]},
+  {"input": {"nums": []}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 2000
+}

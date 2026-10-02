@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "shortpath-zero-one-bfs",
+ "title": "Minimum obstacles to remove (0-1 BFS)",
+ "track": "patterns",
+ "group": "SHORTPATH",
+ "topic": "Graphs",
+ "pattern_ids": ["SHORTPATH"],
+ "covers": ["misc.bfs_01"],
+ "order": 4,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Entering a free cell costs 0, entering an obstacle costs 1: edge weights are only 0 or 1.", "Use a deque: push 0-cost moves to the FRONT and 1-cost moves to the BACK. It pops nodes in distance order like Dijkstra, in O(V + E)."],
+ "complexity": {"time": "O(R * C)", "space": "O(R * C)"},
+ "kind": "function",
+ "entry": "minimum_obstacles",
+ "params": ["grid"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"grid": [[0, 1, 1], [1, 1, 0], [1, 1, 0]]}, "output": 2},
+  {"input": {"grid": [[0, 1, 0, 0, 0], [0, 1, 0, 1, 0], [0, 0, 0, 1, 0]]}, "output": 0}
+ ],
+ "min_size": 1,
+ "max_size": 60
+}

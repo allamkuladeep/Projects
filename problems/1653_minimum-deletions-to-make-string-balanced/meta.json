@@ -1,0 +1,25 @@
+{
+ "id": 1653,
+ "title": "Minimum Deletions to Make String Balanced",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/minimum-deletions-to-make-string-balanced",
+ "topic": "Arrays & Hashing",
+ "pattern": "Prefix Sum + HashMap",
+ "pattern_code": "PREFIX",
+ "technique": "Running sum; count subarrays with target via seen-prefix map; mod-k variant",
+ "companies": {
+  "google": 25.0,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "minimumDeletionsToMakeStringBalanced",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

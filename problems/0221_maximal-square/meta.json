@@ -1,0 +1,25 @@
+{
+ "id": 221,
+ "title": "Maximal Square",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/maximal-square",
+ "topic": "Dynamic Programming",
+ "pattern": "Grid path DP",
+ "pattern_code": "DPGRID",
+ "technique": "dp[r][c] from top/left; obstacles; min path sum; falling path; maximal square",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "maximalSquare",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

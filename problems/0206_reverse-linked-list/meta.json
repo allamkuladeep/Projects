@@ -1,0 +1,31 @@
+{
+ "id": 206,
+ "title": "Reverse Linked List",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/reverse-linked-list",
+ "topic": "Linked List",
+ "pattern": "Linked List manipulation",
+ "pattern_code": "LLBASIC",
+ "technique": "Dummy head, prev/curr/next rewiring, reverse (whole/k-group/range), reorder",
+ "companies": {
+  "google": 62.5,
+  "amazon": 37.5,
+  "meta": 37.5,
+  "apple": 75.0,
+  "microsoft": 50.0
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "reverseList",
+ "kind": "function",
+ "arg_types": {
+  "head": "list"
+ },
+ "return_type": "list",
+ "compare": "exact",
+ "hints": [
+  "Iterative: prev, cur; rewire cur.next = prev."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

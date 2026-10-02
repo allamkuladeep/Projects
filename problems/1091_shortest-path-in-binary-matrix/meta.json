@@ -1,0 +1,25 @@
+{
+ "id": 1091,
+ "title": "Shortest Path in Binary Matrix",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix",
+ "topic": "Graphs",
+ "pattern": "BFS shortest path (unweighted / multi-source)",
+ "pattern_code": "GRAPHBFS",
+ "technique": "Level BFS from all sources at once; word ladder; knight moves; 01 matrix",
+ "companies": {
+  "google": 12.5,
+  "amazon": 25.0,
+  "meta": 62.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "shortestPathInBinaryMatrix",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,39 @@
+[
+ {
+  "input": {
+   "s": "ABAB",
+   "k": 2
+  },
+  "output": 4
+ },
+ {
+  "input": {
+   "s": "AABABBA",
+   "k": 1
+  },
+  "output": 4
+ },
+ {
+  "input": {
+   "s": "AAAA",
+   "k": 0
+  },
+  "output": 4
+ },
+ {
+  "input": {
+   "s": "ABCDE",
+   "k": 1
+  },
+  "output": 2,
+  "hidden": true
+ },
+ {
+  "input": {
+   "s": "BAAAB",
+   "k": 2
+  },
+  "output": 5,
+  "hidden": true
+ }
+]

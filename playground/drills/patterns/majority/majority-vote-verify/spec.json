@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "id": "majority-vote-verify",
+ "title": "Majority element or -1 (vote + verify)",
+ "track": "patterns",
+ "group": "MAJORITY",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "MAJORITY"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Phase 1 is the plain vote; it always yields a candidate, even when no majority exists.",
+  "Phase 2 counts the candidate. Return it only if it appears more than len(nums) // 2 times."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "majority_or_minus_one",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     1
+    ]
+   },
+   "output": 1
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     3
+    ]
+   },
+   "output": -1
+  },
+  {
+   "input": {
+    "nums": [
+     2,
+     2,
+     1,
+     1
+    ]
+   },
+   "output": -1
+  },
+  {
+   "input": {
+    "nums": []
+   },
+   "output": -1
+  }
+ ],
+ "min_size": 0,
+ "max_size": 15000
+}

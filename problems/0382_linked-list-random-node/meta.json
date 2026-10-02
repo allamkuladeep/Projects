@@ -1,0 +1,21 @@
+{
+ "id": 382,
+ "title": "Linked List Random Node",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/linked-list-random-node",
+ "topic": "Design & Simulation",
+ "pattern": "Randomized / sampling",
+ "pattern_code": "RANDOM",
+ "technique": "Prefix sums + binary search for weighted pick; reservoir sampling; Fisher-Yates",
+ "companies": {},
+ "tier": 4,
+ "note": "",
+ "entry": "linkedListRandomNode",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

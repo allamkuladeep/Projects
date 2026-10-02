@@ -1,0 +1,26 @@
+{
+ "id": 696,
+ "title": "Count Binary Substrings",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/count-binary-substrings",
+ "topic": "Strings",
+ "pattern": "String processing & simulation",
+ "pattern_code": "STRING",
+ "technique": "Two-pass build, reverse words, zigzag, justification, abbreviation",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "meta": 25.0,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "countBinarySubstrings",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,29 @@
+{
+ "id": 138,
+ "title": "Copy List with Random Pointer",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
+ "topic": "Linked List",
+ "pattern": "Linked List manipulation",
+ "pattern_code": "LLBASIC",
+ "technique": "Dummy head, prev/curr/next rewiring, reverse (whole/k-group/range), reorder",
+ "companies": {
+  "google": 25.0,
+  "amazon": 62.5,
+  "meta": 62.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "copyRandomList",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Hash map old -> new in two passes.",
+  "O(1) extra: interleave copies (A->A'->B->B'), set randoms via original.next, then unweave."
+ ],
+ "complexity": "O(n) time",
+ "wrapper": "def _wrap(fn):\n    def inner(self, head):\n        pairs = head\n        nodes = [Node(v) for v, _ in pairs]\n        for i, (_, r) in enumerate(pairs):\n            if i + 1 < len(nodes): nodes[i].next = nodes[i+1]\n            nodes[i].random = nodes[r] if r is not None else None\n        out = fn(self, nodes[0] if nodes else None)\n        # verify deep copy: no shared nodes\n        res = []; idx = {}; cur = out; i = 0\n        while cur:\n            if any(cur is n for n in nodes): return \"NOT A DEEP COPY\"\n            idx[id(cur)] = i; res.append(cur); cur = cur.next; i += 1\n        return [[n.val, idx.get(id(n.random)) if n.random is not None else None] for n in res]\n    return inner\nSolution.copyRandomList = _wrap(Solution.copyRandomList)\n"
+}

@@ -1,0 +1,145 @@
+{
+ "schema": 1,
+ "id": "ds-queue-deque",
+ "title": "Circular double-ended queue",
+ "track": "ds",
+ "group": "DS_QUEUE",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "DESIGNQ"
+ ],
+ "covers": [
+  "queue.deque"
+ ],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Same ring layout as the circular queue: head index + count over a list of size k.",
+  "insert_front moves head back: head = (head - 1) % k, then writes there. delete_last just decrements count."
+ ],
+ "complexity": {
+  "time": "O(1) per op",
+  "space": "O(k)"
+ },
+ "kind": "class",
+ "entry": "CircularDeque",
+ "methods": [
+  "insert_front",
+  "insert_last",
+  "delete_front",
+  "delete_last",
+  "get_front",
+  "get_rear",
+  "is_empty",
+  "is_full"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "CircularDeque",
+     "insert_last",
+     "insert_last",
+     "insert_front",
+     "insert_front",
+     "get_rear",
+     "is_full",
+     "delete_last",
+     "insert_front",
+     "get_front"
+    ],
+    "args": [
+     [
+      3
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [],
+     [],
+     [],
+     [
+      4
+     ],
+     []
+    ]
+   },
+   "output": [
+    null,
+    true,
+    true,
+    true,
+    false,
+    2,
+    true,
+    true,
+    true,
+    4
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "CircularDeque",
+     "get_front",
+     "delete_front",
+     "insert_front",
+     "insert_front",
+     "get_rear",
+     "delete_last",
+     "get_rear",
+     "get_front"
+    ],
+    "args": [
+     [
+      2
+     ],
+     [],
+     [],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [],
+     [],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    -1,
+    false,
+    true,
+    true,
+    1,
+    true,
+    2,
+    2
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 1000
+}

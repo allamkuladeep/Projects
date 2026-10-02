@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "id": "divconq-ways-to-parenthesize",
+ "title": "Every result of parenthesizing an expression",
+ "track": "patterns",
+ "group": "DIVCONQ",
+ "topic": "Advanced",
+ "pattern_ids": [
+  "DIVCONQ"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Pick the operator evaluated last. Its left side and right side are independent sub-expressions: solve each recursively.",
+  "Combine every left result with every right result using that operator; an expression without operators is its number.",
+  "Memoize on the substring (or token range): many sub-expressions repeat."
+ ],
+ "complexity": {
+  "time": "O(Catalan(m) * m)",
+  "space": "O(Catalan(m) * m)"
+ },
+ "kind": "function",
+ "entry": "diff_ways_to_compute",
+ "params": [
+  "expression"
+ ],
+ "compare": "unordered",
+ "samples": [
+  {
+   "input": {
+    "expression": "2-1-1"
+   },
+   "output": [
+    0,
+    2
+   ]
+  },
+  {
+   "input": {
+    "expression": "2*3-4*5"
+   },
+   "output": [
+    -34,
+    -14,
+    -10,
+    -10,
+    10
+   ]
+  },
+  {
+   "input": {
+    "expression": "7"
+   },
+   "output": [
+    7
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 8
+}

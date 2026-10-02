@@ -1,0 +1,26 @@
+{
+ "id": 503,
+ "title": "Next Greater Element II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/next-greater-element-ii",
+ "topic": "Stack & Queue",
+ "pattern": "Monotonic Stack",
+ "pattern_code": "MONOSTACK",
+ "technique": "Next greater/smaller; histogram area; stock span; sum of subarray minimums",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 25.0,
+  "microsoft": 25.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "nextGreaterElementIi",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,21 @@
+{
+ "id": 284,
+ "title": "Peeking Iterator",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/peeking-iterator",
+ "topic": "Design & Simulation",
+ "pattern": "Iterators & stream processing",
+ "pattern_code": "ITER",
+ "technique": "Flatten nested iterator, peeking iterator, moving average",
+ "companies": {},
+ "tier": 4,
+ "note": "",
+ "entry": "peekingIterator",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

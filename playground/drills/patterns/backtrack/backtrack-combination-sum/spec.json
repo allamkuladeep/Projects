@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "id": "backtrack-combination-sum",
+ "title": "Combination sum with unlimited reuse",
+ "track": "patterns",
+ "group": "BACKTRACK",
+ "topic": "Backtracking",
+ "pattern_ids": [
+  "BACKTRACK"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "microsoft",
+  "google",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Sort the candidates. Recurse with (start, remaining): start keeps combinations non-decreasing, so each multiset is built once.",
+  "To allow reuse, the recursive call keeps the same index i (not i + 1).",
+  "Because candidates are sorted, break out of the loop as soon as candidates[i] > remaining."
+ ],
+ "complexity": {
+  "time": "O(n^(T/m)) worst case",
+  "space": "O(T/m) recursion depth"
+ },
+ "kind": "function",
+ "entry": "combination_sum",
+ "params": [
+  "candidates",
+  "target"
+ ],
+ "compare": "unordered_deep",
+ "samples": [
+  {
+   "input": {
+    "candidates": [
+     2,
+     3,
+     6,
+     7
+    ],
+    "target": 7
+   },
+   "output": [
+    [
+     2,
+     2,
+     3
+    ],
+    [
+     7
+    ]
+   ]
+  },
+  {
+   "input": {
+    "candidates": [
+     2,
+     3,
+     5
+    ],
+    "target": 8
+   },
+   "output": [
+    [
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     2,
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ]
+   ]
+  },
+  {
+   "input": {
+    "candidates": [
+     2
+    ],
+    "target": 1
+   },
+   "output": []
+  }
+ ],
+ "min_size": 1,
+ "max_size": 30
+}

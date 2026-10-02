@@ -1,0 +1,28 @@
+{
+ "id": 1143,
+ "title": "Longest Common Subsequence",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/longest-common-subsequence",
+ "topic": "Dynamic Programming",
+ "pattern": "Two-string DP (edit distance / LCS / regex)",
+ "pattern_code": "DP2STR",
+ "technique": "dp[i][j] over prefixes; match/insert/delete/replace transitions; regex/wildcard",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "longestCommonSubsequence",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "dp[i][j] = dp[i-1][j-1]+1 if match else max(dp[i-1][j], dp[i][j-1])."
+ ],
+ "complexity": "O(mn)",
+ "wrapper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "id": 1545,
+ "title": "Find Kth Bit in Nth Binary String",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/find-kth-bit-in-nth-binary-string",
+ "topic": "Advanced",
+ "pattern": "Divide & Conquer / Recursion",
+ "pattern_code": "DIVCONQ",
+ "technique": "Merge sort, quicksort, count inversions",
+ "companies": {
+  "google": 25.0,
+  "amazon": 12.5,
+  "meta": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "findKthBitInNthBinaryString",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

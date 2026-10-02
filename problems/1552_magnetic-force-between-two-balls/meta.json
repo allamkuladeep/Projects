@@ -1,0 +1,25 @@
+{
+ "id": 1552,
+ "title": "Magnetic Force Between Two Balls",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/magnetic-force-between-two-balls",
+ "topic": "Binary Search",
+ "pattern": "Binary Search on Answer space",
+ "pattern_code": "BSANSWER",
+ "technique": "Monotonic feasibility check f(x); minimize max / maximize min (Koko, ship packages)",
+ "companies": {
+  "amazon": 12.5,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "magneticForceBetweenTwoBalls",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

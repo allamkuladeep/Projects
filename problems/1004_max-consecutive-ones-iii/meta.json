@@ -1,0 +1,28 @@
+{
+ "id": 1004,
+ "title": "Max Consecutive Ones III",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/max-consecutive-ones-iii",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (variable size)",
+ "pattern_code": "SWVAR",
+ "technique": "Expand right, shrink left while invalid; longest/shortest substring with constraint",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 62.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "Google 2026 round 3: split x/y bottles in a row between two boxes under a condition -> sliding window.",
+ "entry": "longestOnes",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Window is valid while zeros inside <= k. Expand right, shrink left when it breaks."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

@@ -1,0 +1,27 @@
+{
+ "id": 416,
+ "title": "Partition Equal Subset Sum",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/partition-equal-subset-sum",
+ "topic": "Dynamic Programming",
+ "pattern": "Knapsack / Unbounded (coin change, subset sum)",
+ "pattern_code": "DPKNAP",
+ "technique": "dp over amount/capacity; 0/1 iterate reverse, unbounded forward",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "meta": 37.5
+ },
+ "tier": 3,
+ "note": "Apple 2026: \"Double knapsack / max weight in two bags\" \u2014 same 0/1 knapsack DP with 2 capacities.",
+ "entry": "canPartition",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Target = total/2 (total must be even). 0/1 knapsack over a boolean dp array iterated in reverse; or a bitset (`bits |= bits << x`)."
+ ],
+ "complexity": "O(n * sum)",
+ "wrapper": ""
+}

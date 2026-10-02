@@ -1,0 +1,30 @@
+{
+ "id": 127,
+ "title": "Word Ladder",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/word-ladder",
+ "topic": "Graphs",
+ "pattern": "BFS shortest path (unweighted / multi-source)",
+ "pattern_code": "GRAPHBFS",
+ "technique": "Level BFS from all sources at once; word ladder; knight moves; 01 matrix",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "apple": 50.0,
+  "microsoft": 37.5
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "ladderLength",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "BFS over words; generate neighbours by substituting each position with a-z and checking the set (remove visited from the set).",
+  "Bidirectional BFS is the follow-up."
+ ],
+ "complexity": "O(N * L * 26)",
+ "wrapper": ""
+}

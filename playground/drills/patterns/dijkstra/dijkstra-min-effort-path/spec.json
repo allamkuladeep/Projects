@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "dijkstra-min-effort-path",
+ "title": "Path with minimum effort",
+ "track": "patterns",
+ "group": "DIJKSTRA",
+ "topic": "Graphs",
+ "pattern_ids": ["DIJKSTRA"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Cells are nodes; the cost of a path is its LARGEST step |h1 - h2|, not the sum.", "Dijkstra still works: the candidate for a neighbour is max(effort[cell], step)."],
+ "complexity": {"time": "O(R C log(R C))", "space": "O(R * C)"},
+ "kind": "function",
+ "entry": "minimum_effort_path",
+ "params": ["heights"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"heights": [[1, 2, 2], [3, 8, 2], [5, 3, 5]]}, "output": 2},
+  {"input": {"heights": [[1, 2, 3], [3, 8, 4], [5, 3, 5]]}, "output": 1},
+  {"input": {"heights": [[5]]}, "output": 0}
+ ],
+ "min_size": 1,
+ "max_size": 40
+}

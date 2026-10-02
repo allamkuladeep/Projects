@@ -1,0 +1,21 @@
+{
+ "id": 384,
+ "title": "Shuffle an Array",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/shuffle-an-array",
+ "topic": "Design & Simulation",
+ "pattern": "Randomized / sampling",
+ "pattern_code": "RANDOM",
+ "technique": "Prefix sums + binary search for weighted pick; reservoir sampling; Fisher-Yates",
+ "companies": {},
+ "tier": 4,
+ "note": "",
+ "entry": "shuffleAnArray",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

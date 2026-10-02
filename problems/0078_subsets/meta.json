@@ -1,0 +1,29 @@
+{
+ "id": 78,
+ "title": "Subsets",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/subsets",
+ "topic": "Backtracking",
+ "pattern": "Subsets / Permutations / Combinations",
+ "pattern_code": "BACKTRACK",
+ "technique": "Choose-explore-unchoose; sort + skip duplicates; start index to avoid reuse",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 37.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "subsets",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "unordered_deep",
+ "hints": [
+  "Backtrack with a start index: for i in range(start, n): choose, recurse(i+1), unchoose.",
+  "Or iterate bitmasks 0..2^n-1."
+ ],
+ "complexity": "O(n * 2^n)",
+ "wrapper": ""
+}

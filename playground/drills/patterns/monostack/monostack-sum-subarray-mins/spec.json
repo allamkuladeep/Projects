@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "id": "monostack-sum-subarray-mins",
+ "title": "Sum of subarray minimums",
+ "track": "patterns",
+ "group": "MONOSTACK",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "MONOSTACK"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "google",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "arr[i] is the minimum of left[i] * right[i] subarrays, where left/right are the distances to the previous smaller and next smaller element.",
+  "Break ties on one side only: previous strictly smaller on the left, next smaller-or-equal on the right, so equal values are not counted twice."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "sum_subarray_mins",
+ "params": [
+  "arr"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "arr": [
+     3,
+     1,
+     2,
+     4
+    ]
+   },
+   "output": 17
+  },
+  {
+   "input": {
+    "arr": [
+     2,
+     2
+    ]
+   },
+   "output": 6
+  },
+  {
+   "input": {
+    "arr": []
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 8000
+}

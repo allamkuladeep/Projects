@@ -1,0 +1,235 @@
+{
+ "schema": 1,
+ "id": "ds-dynarray-append-resize",
+ "title": "Dynamic array: append with doubling",
+ "track": "ds",
+ "group": "DS_DYNARRAY",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "DESIGN"
+ ],
+ "covers": [
+  "dynarray.append_resize"
+ ],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Keep a fixed-size backing list plus a separate size counter; capacity is the backing list's length.",
+  "When size == capacity on append, allocate a list twice as long, copy the first size items, then write the new value."
+ ],
+ "complexity": {
+  "time": "O(1) amortised append, O(1) get",
+  "space": "O(capacity)"
+ },
+ "kind": "class",
+ "entry": "DynArray",
+ "methods": [
+  "append",
+  "get",
+  "size",
+  "capacity"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "DynArray",
+     "append",
+     "capacity",
+     "append",
+     "capacity",
+     "append",
+     "capacity",
+     "size",
+     "get",
+     "get"
+    ],
+    "args": [
+     [],
+     [
+      5
+     ],
+     [],
+     [
+      7
+     ],
+     [],
+     [
+      9
+     ],
+     [],
+     [],
+     [
+      2
+     ],
+     [
+      3
+     ]
+    ]
+   },
+   "output": [
+    null,
+    null,
+    1,
+    null,
+    2,
+    null,
+    4,
+    3,
+    9,
+    null
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "DynArray",
+     "capacity",
+     "size",
+     "get"
+    ],
+    "args": [
+     [],
+     [],
+     [],
+     [
+      0
+     ]
+    ]
+   },
+   "output": [
+    null,
+    1,
+    0,
+    null
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 1000,
+ "variation": {
+  "title": "Growable array with 1.5x growth and reserve",
+  "hints": [
+   "Growth is cap + max(1, cap // 2), not cap * 2: 1, 2, 3, 4, 6, 9, 13, ...",
+   "reserve(n) resizes to exactly n only when n > capacity; otherwise it does nothing."
+  ],
+  "complexity": {
+   "time": "O(1) amortised append",
+   "space": "O(capacity)"
+  },
+  "covers": [
+   "dynarray.append_resize"
+  ],
+  "kind": "class",
+  "entry": "GrowableArray",
+  "methods": [
+   "append",
+   "reserve",
+   "get",
+   "size",
+   "capacity"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "ops": [
+      "GrowableArray",
+      "append",
+      "append",
+      "append",
+      "capacity",
+      "reserve",
+      "capacity",
+      "append",
+      "capacity",
+      "get"
+     ],
+     "args": [
+      [],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       10
+      ],
+      [],
+      [
+       4
+      ],
+      [],
+      [
+       3
+      ]
+     ]
+    },
+    "output": [
+     null,
+     null,
+     null,
+     null,
+     3,
+     null,
+     10,
+     null,
+     10,
+     4
+    ]
+   },
+   {
+    "input": {
+     "ops": [
+      "GrowableArray",
+      "reserve",
+      "capacity",
+      "append",
+      "append",
+      "capacity"
+     ],
+     "args": [
+      [],
+      [
+       0
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       6
+      ],
+      []
+     ]
+    },
+    "output": [
+     null,
+     null,
+     1,
+     null,
+     null,
+     2
+    ]
+   }
+  ],
+  "min_size": 0,
+  "max_size": 1000
+ }
+}

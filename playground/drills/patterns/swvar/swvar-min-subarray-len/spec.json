@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "id": "swvar-min-subarray-len",
+ "title": "Shortest subarray with sum at least target",
+ "track": "patterns",
+ "group": "SWVAR",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": [
+  "SWVAR"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "All values are positive, so growing the window only increases the sum and shrinking only decreases it.",
+  "After adding nums[r], shrink from the left while the sum is still >= target, recording each valid length."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "min_subarray_len",
+ "params": [
+  "target",
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "target": 7,
+    "nums": [
+     2,
+     3,
+     1,
+     2,
+     4,
+     3
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "target": 4,
+    "nums": [
+     1,
+     4,
+     4
+    ]
+   },
+   "output": 1
+  },
+  {
+   "input": {
+    "target": 11,
+    "nums": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 0,
+ "max_size": 15000
+}

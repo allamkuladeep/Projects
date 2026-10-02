@@ -1,0 +1,54 @@
+[
+ {
+  "input": {
+   "word": "internationalization",
+   "abbr": "i12iz4n"
+  },
+  "output": true
+ },
+ {
+  "input": {
+   "word": "apple",
+   "abbr": "a2e"
+  },
+  "output": false
+ },
+ {
+  "input": {
+   "word": "a",
+   "abbr": "01"
+  },
+  "output": false
+ },
+ {
+  "input": {
+   "word": "hi",
+   "abbr": "1"
+  },
+  "output": false
+ },
+ {
+  "input": {
+   "word": "substitution",
+   "abbr": "s10n"
+  },
+  "output": true,
+  "hidden": true
+ },
+ {
+  "input": {
+   "word": "substitution",
+   "abbr": "s55n"
+  },
+  "output": false,
+  "hidden": true
+ },
+ {
+  "input": {
+   "word": "word",
+   "abbr": "4"
+  },
+  "output": true,
+  "hidden": true
+ }
+]

@@ -1,0 +1,24 @@
+{
+ "id": 1110,
+ "title": "Delete Nodes And Return Forest",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/delete-nodes-and-return-forest",
+ "topic": "Trees",
+ "pattern": "Tree DFS (recursive, bottom-up)",
+ "pattern_code": "TREEDFS",
+ "technique": "Return values up the recursion: depth, diameter, balanced, max path sum, subtree props",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "deleteNodesAndReturnForest",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,29 @@
+{
+ "id": 42,
+ "title": "Trapping Rain Water",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/trapping-rain-water",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Two Pointers (opposite ends)",
+ "pattern_code": "TWOPTR",
+ "technique": "Sorted array or palindrome: l/r converge; 3Sum fixes one then two-pointer",
+ "companies": {
+  "google": 62.5,
+  "amazon": 87.5,
+  "meta": 62.5,
+  "microsoft": 75.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "trap",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Water above i = min(maxLeft[i], maxRight[i]) - height[i].",
+  "Two pointers with running leftMax/rightMax gives O(1) space; process the side with the smaller max."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

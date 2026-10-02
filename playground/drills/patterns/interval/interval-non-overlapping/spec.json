@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "id": "interval-non-overlapping",
+ "title": "Fewest removals to make intervals disjoint",
+ "track": "patterns",
+ "group": "INTERVAL",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "INTERVAL"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "meta",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Equivalent question: keep the most pairwise non-overlapping intervals.",
+  "Sort by end. Keep an interval when its start >= the end of the last kept one; the earliest end leaves the most room (exchange argument)."
+ ],
+ "complexity": {
+  "time": "O(n log n)",
+  "space": "O(1) besides sorting"
+ },
+ "kind": "function",
+ "entry": "erase_overlap_intervals",
+ "params": [
+  "intervals"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "intervals": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   "output": 1
+  },
+  {
+   "input": {
+    "intervals": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "intervals": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "output": 0
+  }
+ ],
+ "min_size": 1,
+ "max_size": 5000
+}

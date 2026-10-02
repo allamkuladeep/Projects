@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "id": "kway-task-scheduler",
+ "title": "Task scheduler with cooldown",
+ "track": "patterns",
+ "group": "KWAY",
+ "topic": "Heap / Priority Queue",
+ "pattern_ids": [
+  "KWAY"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "meta",
+  "amazon",
+  "google",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Greedy: at every free slot run the available task with the most copies left (a max-heap of counts).",
+  "A task you just ran waits in a FIFO queue as (ready_time, remaining) and goes back into the heap at ready_time.",
+  "When the heap is empty the CPU idles: jump the clock straight to the queue front's ready_time instead of ticking."
+ ],
+ "complexity": {
+  "time": "O(T log 26)",
+  "space": "O(26)"
+ },
+ "kind": "function",
+ "entry": "least_interval",
+ "params": [
+  "tasks",
+  "n"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "tasks": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "n": 2
+   },
+   "output": 8
+  },
+  {
+   "input": {
+    "tasks": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "n": 0
+   },
+   "output": 6
+  },
+  {
+   "input": {
+    "tasks": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "G"
+    ],
+    "n": 2
+   },
+   "output": 16
+  }
+ ],
+ "min_size": 1,
+ "max_size": 6000
+}

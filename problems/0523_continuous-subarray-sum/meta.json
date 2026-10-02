@@ -1,0 +1,25 @@
+{
+ "id": 523,
+ "title": "Continuous Subarray Sum",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/continuous-subarray-sum",
+ "topic": "Arrays & Hashing",
+ "pattern": "Prefix Sum + HashMap",
+ "pattern_code": "PREFIX",
+ "technique": "Running sum; count subarrays with target via seen-prefix map; mod-k variant",
+ "companies": {
+  "amazon": 12.5,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "continuousSubarraySum",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

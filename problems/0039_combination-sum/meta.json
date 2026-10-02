@@ -1,0 +1,27 @@
+{
+ "id": 39,
+ "title": "Combination Sum",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/combination-sum",
+ "topic": "Backtracking",
+ "pattern": "Subsets / Permutations / Combinations",
+ "pattern_code": "BACKTRACK",
+ "technique": "Choose-explore-unchoose; sort + skip duplicates; start index to avoid reuse",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "meta": 50.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "combinationSum",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "unordered_deep",
+ "hints": [
+  "Backtrack with start index (allow re-picking index i); prune when remaining < candidate (sort first)."
+ ],
+ "complexity": "Exponential; O(target/min) depth",
+ "wrapper": ""
+}

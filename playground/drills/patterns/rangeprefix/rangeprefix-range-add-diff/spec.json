@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "rangeprefix-range-add-diff",
+ "title": "Range additions with a difference array",
+ "track": "patterns",
+ "group": "RANGEPREFIX",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": ["RANGEPREFIX"],
+ "covers": ["range.diff_1d"],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Record each update [l, r, v] as diff[l] += v and diff[r + 1] -= v: O(1) per update.", "A running prefix sum of diff rebuilds the final array in one pass."],
+ "complexity": {"time": "O(n + q)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "range_add",
+ "params": ["n", "updates"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"n": 5, "updates": [[1, 3, 2], [2, 4, 3], [0, 2, -2]]}, "output": [-2, 0, 3, 5, 3]},
+  {"input": {"n": 3, "updates": []}, "output": [0, 0, 0]}
+ ],
+ "min_size": 0,
+ "max_size": 2000,
+ "variation": {
+  "title": "Car pooling (difference array over time)",
+  "hints": ["Each trip adds num passengers on [from, to): diff[from] += num, diff[to] -= num.", "Sweep the prefix sum over time; if it ever exceeds capacity the answer is false."],
+  "complexity": {"time": "O(T + q)", "space": "O(T)"},
+  "covers": ["range.diff_1d"],
+  "kind": "function",
+  "entry": "car_pooling",
+  "params": ["trips", "capacity"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"trips": [[2, 1, 5], [3, 3, 7]], "capacity": 4}, "output": false},
+   {"input": {"trips": [[2, 1, 5], [3, 3, 7]], "capacity": 5}, "output": true},
+   {"input": {"trips": [[2, 1, 5], [3, 5, 7]], "capacity": 3}, "output": true}
+  ],
+  "min_size": 0,
+  "max_size": 1500
+ }
+}

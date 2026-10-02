@@ -1,0 +1,26 @@
+{
+ "id": 13,
+ "title": "Roman to Integer",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/roman-to-integer",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Math / Number handling",
+ "pattern_code": "MATH",
+ "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division",
+ "companies": {
+  "google": 62.5,
+  "amazon": 37.5,
+  "meta": 62.5,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "romanToInteger",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "id": "strmatch-manacher-longest-palindrome",
+ "title": "Longest palindromic substring (Manacher)",
+ "track": "patterns",
+ "group": "STRMATCH",
+ "topic": "Strings",
+ "pattern_ids": ["STRMATCH"],
+ "covers": [],
+ "order": 5,
+ "difficulty": "Hard",
+ "companies": ["amazon", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Interleave separators: t = '^#a#b#...#$' so every palindrome in t has odd length and the sentinels stop expansion.", "Keep the centre c and right edge r of the rightmost palindrome. Start p[i] at min(r - i, p[2c - i]) when i < r, then expand.", "A radius p[i] in t is exactly the length of the palindrome in s; the answer is max(p)."],
+ "complexity": {"time": "O(n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "longest_palindrome",
+ "params": ["s"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"s": "babad"}, "output": 3},
+  {"input": {"s": "cbbd"}, "output": 2},
+  {"input": {"s": ""}, "output": 0},
+  {"input": {"s": "a"}, "output": 1}
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

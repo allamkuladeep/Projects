@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "id": "cyclic-first-missing-positive",
+ "title": "First missing positive",
+ "track": "patterns",
+ "group": "CYCLIC",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "CYCLIC"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon",
+  "meta",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "The answer is in 1..n+1, so only values in 1..n matter. Swap each such v to index v - 1.",
+  "Skip values out of range and values whose home slot already holds them (duplicates) or the loop never ends.",
+  "Then the first index i with nums[i] != i + 1 gives i + 1; if all match, the answer is n + 1."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "first_missing_positive",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     0
+    ]
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "nums": [
+     3,
+     4,
+     -1,
+     1
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "nums": [
+     7,
+     8,
+     9,
+     11,
+     12
+    ]
+   },
+   "output": 1
+  },
+  {
+   "input": {
+    "nums": []
+   },
+   "output": 1
+  }
+ ],
+ "min_size": 0,
+ "max_size": 15000
+}

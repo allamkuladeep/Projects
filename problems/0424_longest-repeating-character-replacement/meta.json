@@ -1,0 +1,29 @@
+{
+ "id": 424,
+ "title": "Longest Repeating Character Replacement",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/longest-repeating-character-replacement",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (variable size)",
+ "pattern_code": "SWVAR",
+ "technique": "Expand right, shrink left while invalid; longest/shortest substring with constraint",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 37.5,
+  "microsoft": 75.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "characterReplacement",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Window is valid iff (window length - count of most frequent letter) <= k.",
+  "Classic trick: maxFreq never needs to decrease when shrinking - the answer can only grow when maxFreq grows."
+ ],
+ "complexity": "O(n) time, O(26) space",
+ "wrapper": ""
+}

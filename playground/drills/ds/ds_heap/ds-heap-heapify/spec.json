@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "id": "ds-heap-heapify",
+ "title": "Bottom-up heapify in O(n)",
+ "track": "ds",
+ "group": "DS_HEAP",
+ "topic": "Trees & Heaps",
+ "pattern_ids": ["HEAP"],
+ "covers": ["heap.heapify", "heap.sift_down"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Leaves are already heaps. Start at the last internal node, n//2 - 1, and walk back to 0.",
+  "At each index, sift down: swap with the smaller child until neither child is smaller.",
+  "Most nodes are near the bottom and sift only a level or two, which is why the total is O(n), not O(n log n)."
+ ],
+ "complexity": {"time": "O(n)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "heapify",
+ "params": ["nums"],
+ "output_from": "arg:nums",
+ "compare": "custom",
+ "samples": [
+  {"input": {"nums": [5, 3, 8, 1, 2]}, "output": [1, 2, 8, 3, 5]},
+  {"input": {"nums": []}, "output": []},
+  {"input": {"nums": [2, 1]}, "output": [1, 2]},
+  {"input": {"nums": [9, 7, 7, 1, 7, 0]}, "output": [0, 1, 7, 7, 7, 9]}
+ ],
+ "min_size": 0,
+ "max_size": 5000
+}

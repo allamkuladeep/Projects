@@ -1,0 +1,28 @@
+{
+ "id": 31,
+ "title": "Next Permutation",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/next-permutation",
+ "topic": "Arrays & Hashing",
+ "pattern": "Greedy",
+ "pattern_code": "GREEDY",
+ "technique": "Sort + local optimal choice; prove exchange argument; jump reach, gas, cookies, boats",
+ "companies": {
+  "google": 50.0,
+  "amazon": 62.5,
+  "meta": 62.5,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "nextPermutation",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Find the rightmost i with nums[i] < nums[i+1]; swap it with the smallest element to its right that is larger; reverse the suffix after i."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

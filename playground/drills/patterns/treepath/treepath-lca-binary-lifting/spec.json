@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "id": "treepath-lca-binary-lifting",
+ "title": "LCA queries with binary lifting",
+ "track": "patterns",
+ "group": "TREEPATH",
+ "topic": "Trees",
+ "pattern_ids": ["TREEPATH"],
+ "covers": ["tree.lca_binary_lifting"],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["google", "microsoft", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["up[j][v] is the 2^j-th ancestor of v: up[j][v] = up[j-1][ up[j-1][v] ]. Let the root be its own ancestor.", "First lift the deeper node by the depth difference, one set bit at a time.", "Then, for j from high to low, jump both nodes while up[j][u] != up[j][v]; the answer is up[0][u]."],
+ "complexity": {"time": "O((n + q) log n)", "space": "O(n log n)"},
+ "kind": "function",
+ "entry": "lca_queries",
+ "params": ["parent", "queries"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"parent": [-1, 0, 0, 1, 1, 2], "queries": [[3, 4], [3, 5], [4, 4], [5, 2]]}, "output": [1, 0, 4, 2]},
+  {"input": {"parent": [-1], "queries": [[0, 0]]}, "output": [0]}
+ ],
+ "min_size": 1,
+ "max_size": 2000,
+ "variation": {
+  "title": "K-th ancestor queries",
+  "hints": ["Write k in binary; for every set bit j, jump node = up[j][node].", "Keep -1 as the parent of the root so a jump past the root stays at -1."],
+  "complexity": {"time": "O((n + q) log n)", "space": "O(n log n)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "kth_ancestors",
+  "params": ["parent", "queries"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"parent": [-1, 0, 0, 1, 1, 2], "queries": [[3, 1], [5, 2], [3, 3], [0, 0]]}, "output": [1, 0, -1, 0]},
+   {"input": {"parent": [-1, 0], "queries": [[1, 1], [1, 2]]}, "output": [0, -1]}
+  ],
+  "min_size": 1,
+  "max_size": 2000
+ }
+}

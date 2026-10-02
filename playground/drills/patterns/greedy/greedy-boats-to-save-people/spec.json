@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "id": "greedy-boats-to-save-people",
+ "title": "Boats to save people",
+ "track": "patterns",
+ "group": "GREEDY",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "GREEDY"
+ ],
+ "covers": [],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "google",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Sort. The heaviest person always needs a boat; give them the lightest partner if one fits.",
+  "Two pointers: if people[l] + people[r] <= limit, both board (l += 1); r always moves, and each step uses one boat."
+ ],
+ "complexity": {
+  "time": "O(n log n)",
+  "space": "O(1) besides sorting"
+ },
+ "kind": "function",
+ "entry": "num_rescue_boats",
+ "params": [
+  "people",
+  "limit"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "people": [
+     1,
+     2
+    ],
+    "limit": 3
+   },
+   "output": 1
+  },
+  {
+   "input": {
+    "people": [
+     3,
+     2,
+     2,
+     1
+    ],
+    "limit": 3
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "people": [
+     3,
+     5,
+     3,
+     4
+    ],
+    "limit": 5
+   },
+   "output": 4
+  }
+ ],
+ "min_size": 1,
+ "max_size": 20000
+}

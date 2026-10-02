@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "id": "dplis-length-patience",
+ "title": "Longest increasing subsequence (patience sorting)",
+ "track": "patterns",
+ "group": "DPLIS",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPLIS"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Keep tails[k] = the smallest possible last value of an increasing subsequence of length k + 1; tails stays sorted.",
+  "For each x, bisect_left(tails, x) gives the slot to overwrite, or len(tails) to append."
+ ],
+ "complexity": {"time": "O(n log n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "lis_length",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [10, 9, 2, 5, 3, 7, 101, 18]}, "output": 4},
+  {"input": {"nums": [7, 7, 7, 7]}, "output": 1},
+  {"input": {"nums": []}, "output": 0}
+ ],
+ "min_size": 0,
+ "max_size": 15000,
+ "variation": {
+  "title": "Longest non-decreasing subsequence",
+  "hints": ["Equal values may now extend a subsequence, so use bisect_right instead of bisect_left."],
+  "complexity": {"time": "O(n log n)", "space": "O(n)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "lnds_length",
+  "params": ["nums"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"nums": [1, 3, 3, 2, 2, 4]}, "output": 4},
+   {"input": {"nums": [7, 7, 7]}, "output": 3},
+   {"input": {"nums": [5, 4, 3]}, "output": 1}
+  ],
+  "min_size": 0,
+  "max_size": 15000
+ }
+}

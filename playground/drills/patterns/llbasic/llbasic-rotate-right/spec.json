@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "id": "llbasic-rotate-right",
+ "title": "Rotate a list to the right by k",
+ "track": "patterns",
+ "group": "LLBASIC",
+ "topic": "Linked List",
+ "pattern_ids": [
+  "LLBASIC"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Measure the length n and find the tail in one pass. k can be huge: use k % n.",
+  "The new tail is node n - k - 1 (0-indexed); the new head is the one after it. Close the ring tail.next = head, then cut after the new tail."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "rotate_right",
+ "params": [
+  "head",
+  "k"
+ ],
+ "arg_types": {
+  "head": "list"
+ },
+ "return_type": "list",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "k": 2
+   },
+   "output": [
+    4,
+    5,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "input": {
+    "head": [
+     0,
+     1,
+     2
+    ],
+    "k": 4
+   },
+   "output": [
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "input": {
+    "head": [],
+    "k": 3
+   },
+   "output": []
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2
+    ],
+    "k": 2
+   },
+   "output": [
+    1,
+    2
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 5000
+}

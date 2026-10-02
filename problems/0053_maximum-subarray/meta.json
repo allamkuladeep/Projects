@@ -1,0 +1,30 @@
+{
+ "id": 53,
+ "title": "Maximum Subarray",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/maximum-subarray",
+ "topic": "Arrays & Hashing",
+ "pattern": "Kadane / running best",
+ "pattern_code": "KADANE",
+ "technique": "Track best-ending-here vs global best; product variant tracks min & max",
+ "companies": {
+  "google": 62.5,
+  "amazon": 62.5,
+  "meta": 50.0,
+  "apple": 37.5,
+  "microsoft": 75.0
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "maxSubArray",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Kadane: best sum ending at i is max(nums[i], best_ending_prev + nums[i]).",
+  "Track the global max as you go. Follow-up interviewers like: return the subarray bounds too."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

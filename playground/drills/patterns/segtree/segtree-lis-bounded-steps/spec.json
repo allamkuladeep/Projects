@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "id": "segtree-lis-bounded-steps",
+ "title": "Longest increasing subsequence with step <= k",
+ "track": "patterns",
+ "group": "SEGTREE",
+ "topic": "Advanced",
+ "pattern_ids": [
+  "SEGTREE"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Let best[v] = longest valid subsequence ending with value v so far. Then x extends the best one ending in [x - k, x - 1].",
+  "That is a range-max query over values plus a point update: a segment tree indexed by value.",
+  "Process nums left to right: cur = 1 + query(x - k, x - 1); update(x, cur)."
+ ],
+ "complexity": {
+  "time": "O(n log M)",
+  "space": "O(M)"
+ },
+ "kind": "function",
+ "entry": "length_of_lis",
+ "params": [
+  "nums",
+  "k"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     4,
+     2,
+     1,
+     4,
+     3,
+     4,
+     5,
+     8,
+     15
+    ],
+    "k": 3
+   },
+   "output": 5
+  },
+  {
+   "input": {
+    "nums": [
+     7,
+     4,
+     5,
+     1,
+     8,
+     12,
+     4,
+     7
+    ],
+    "k": 5
+   },
+   "output": 4
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     5
+    ],
+    "k": 1
+   },
+   "output": 1
+  }
+ ],
+ "min_size": 1,
+ "max_size": 2000
+}

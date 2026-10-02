@@ -1,0 +1,155 @@
+{
+ "schema": 1,
+ "id": "llcycle-find-duplicate",
+ "title": "Find the duplicate number (Floyd on an array)",
+ "track": "patterns",
+ "group": "LLCYCLE",
+ "topic": "Linked List",
+ "pattern_ids": [
+  "LLCYCLE"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Read the array as a linked list: index i points to index nums[i]. No value is 0, so nothing points back to index 0: it is the head of the list.",
+  "Two indices point to the duplicate value, so the walk from 0 enters a cycle exactly at the duplicate.",
+  "Phase 1: slow = nums[slow], fast = nums[nums[fast]] until they meet. Phase 2: restart slow at 0 and step both by one; they meet at the cycle entry."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "find_duplicate",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     3,
+     4,
+     2,
+     2
+    ]
+   },
+   "output": 2
+  },
+  {
+   "input": {
+    "nums": [
+     3,
+     1,
+     3,
+     4,
+     2
+    ]
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     1
+    ]
+   },
+   "output": 1
+  },
+  {
+   "input": {
+    "nums": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "output": 2
+  }
+ ],
+ "min_size": 2,
+ "max_size": 8000,
+ "variation": {
+  "title": "Cycle entry and length of a functional graph",
+  "hints": [
+   "Following nxt from start is a rho-shaped walk: a tail of mu steps, then a cycle of length lam.",
+   "Floyd finds a meeting point inside the cycle; restarting one pointer at start and stepping both by one meets at the entry.",
+   "From the entry, walk once around the cycle to count lam."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "kind": "function",
+  "entry": "cycle_entry_and_length",
+  "params": [
+   "nxt",
+   "start"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "nxt": [
+      1,
+      2,
+      3,
+      4,
+      2
+     ],
+     "start": 0
+    },
+    "output": [
+     2,
+     3
+    ]
+   },
+   {
+    "input": {
+     "nxt": [
+      0
+     ],
+     "start": 0
+    },
+    "output": [
+     0,
+     1
+    ]
+   },
+   {
+    "input": {
+     "nxt": [
+      1,
+      0,
+      0
+     ],
+     "start": 2
+    },
+    "output": [
+     0,
+     2
+    ]
+   }
+  ],
+  "min_size": 1,
+  "max_size": 8000,
+  "covers": []
+ }
+}

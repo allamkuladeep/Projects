@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "id": "parse-calculator-signs",
+ "title": "Calculator with parentheses and unary minus",
+ "track": "patterns",
+ "group": "PARSE",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "PARSE",
+  "STACK"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Track result, the current number and the sign before it. '+'/'-' add sign * num to the result.",
+  "On '(' push the result so far and the sign in front of the group, then restart with result 0 and sign +1.",
+  "On ')' finish the group, multiply it by the pushed sign and add the pushed result. A leading '-' works because the result starts at 0."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "calculate_signs",
+ "params": [
+  "s"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "s": "(1+(4+5+2)-3)+(6+8)"
+   },
+   "output": 23
+  },
+  {
+   "input": {
+    "s": " 2-1 + 2 "
+   },
+   "output": 3
+  },
+  {
+   "input": {
+    "s": "-(2 + 3)"
+   },
+   "output": -5
+  },
+  {
+   "input": {
+    "s": "1-(-2)"
+   },
+   "output": 3
+  }
+ ],
+ "min_size": 1,
+ "max_size": 2000
+}

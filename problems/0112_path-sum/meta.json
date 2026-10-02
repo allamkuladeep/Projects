@@ -1,0 +1,25 @@
+{
+ "id": 112,
+ "title": "Path Sum",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/path-sum",
+ "topic": "Trees",
+ "pattern": "Root-to-leaf paths & LCA",
+ "pattern_code": "TREEPATH",
+ "technique": "Path sum backtracking, LCA via recursion / parent pointers, distance-K via graph conversion",
+ "companies": {
+  "google": 25.0,
+  "meta": 25.0,
+  "apple": 62.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "pathSum",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

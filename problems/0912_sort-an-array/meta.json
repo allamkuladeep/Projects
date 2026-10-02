@@ -1,0 +1,25 @@
+{
+ "id": 912,
+ "title": "Sort an Array",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/sort-an-array",
+ "topic": "Advanced",
+ "pattern": "Divide & Conquer / Recursion",
+ "pattern_code": "DIVCONQ",
+ "technique": "Merge sort, quicksort, count inversions",
+ "companies": {
+  "google": 37.5,
+  "amazon": 12.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "sortAnArray",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

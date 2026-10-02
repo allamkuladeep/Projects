@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "id": "stack-decode-string",
+ "title": "Decode a k[encoded] string",
+ "track": "patterns",
+ "group": "STACK",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "STACK"
+ ],
+ "covers": [],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "apple",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Keep the string built so far and the number being read. On '[' push both and start fresh.",
+  "On ']' pop (previous string, k) and set current = previous + k * current."
+ ],
+ "complexity": {
+  "time": "O(n + output)",
+  "space": "O(n + output)"
+ },
+ "kind": "function",
+ "entry": "decode_string",
+ "params": [
+  "s"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "s": "3[a2[c]]"
+   },
+   "output": "accaccacc"
+  },
+  {
+   "input": {
+    "s": "2[abc]3[cd]ef"
+   },
+   "output": "abcabccdcdcdef"
+  },
+  {
+   "input": {
+    "s": "xy"
+   },
+   "output": "xy"
+  }
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "id": "swfixed-distinct-in-windows",
+ "title": "Distinct count in every window",
+ "track": "patterns",
+ "group": "SWFIXED",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": [
+  "SWFIXED"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Keep a value -> count dict for the current window; the distinct count is len(dict).",
+  "When a count drops to zero, delete the key, or len(dict) keeps counting values that already left."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(k)"
+ },
+ "kind": "function",
+ "entry": "count_distinct_windows",
+ "params": [
+  "nums",
+  "k"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     2,
+     1,
+     3,
+     4,
+     2,
+     3
+    ],
+    "k": 4
+   },
+   "output": [
+    3,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     1,
+     1,
+     1
+    ],
+    "k": 2
+   },
+   "output": [
+    1,
+    1
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     7
+    ],
+    "k": 1
+   },
+   "output": [
+    1
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 10000
+}

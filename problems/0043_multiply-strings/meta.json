@@ -1,0 +1,24 @@
+{
+ "id": 43,
+ "title": "Multiply Strings",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/multiply-strings",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Math / Number handling",
+ "pattern_code": "MATH",
+ "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "multiplyStrings",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

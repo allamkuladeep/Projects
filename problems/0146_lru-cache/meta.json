@@ -1,0 +1,29 @@
+{
+ "id": 146,
+ "title": "LRU Cache",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/lru-cache",
+ "topic": "Design & Simulation",
+ "pattern": "Data-structure Design",
+ "pattern_code": "DESIGN",
+ "technique": "HashMap + doubly linked list (LRU/LFU), TreeMap/binary-search by time, O(1) random",
+ "companies": {
+  "google": 50.0,
+  "amazon": 87.5,
+  "meta": 62.5,
+  "apple": 100.0,
+  "microsoft": 75.0
+ },
+ "tier": 1,
+ "note": "Apple 6-mo tag 100%. Microsoft 2026 reports \"implementation-heavy LRU cache\" variants. Amazon 2026 intern: custom DS with time-based eviction.",
+ "entry": "LRUCache",
+ "kind": "class",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Dict key -> node; doubly linked list with head/tail sentinels; move-to-front on access; evict from tail."
+ ],
+ "complexity": "O(1) per op",
+ "wrapper": ""
+}

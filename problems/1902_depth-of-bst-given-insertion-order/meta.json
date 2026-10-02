@@ -1,0 +1,21 @@
+{
+ "id": 1902,
+ "title": "Depth of BST Given Insertion Order",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/depth-of-bst-given-insertion-order",
+ "topic": "Trees",
+ "pattern": "BST properties & inorder",
+ "pattern_code": "BST",
+ "technique": "Inorder is sorted: validate with bounds, kth smallest, iterator, recover swapped",
+ "companies": {},
+ "tier": 4,
+ "note": "",
+ "entry": "depthOfBstGivenInsertionOrder",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

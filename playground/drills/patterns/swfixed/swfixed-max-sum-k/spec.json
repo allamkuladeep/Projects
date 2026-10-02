@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "id": "swfixed-max-sum-k",
+ "title": "Maximum sum of a window of size k",
+ "track": "patterns",
+ "group": "SWFIXED",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": [
+  "SWFIXED"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Sum the first k values once. Each slide adds nums[r] and subtracts nums[r - k].",
+  "Update the best after every slide; do not re-sum the window."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "max_sum_window",
+ "params": [
+  "nums",
+  "k"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     1,
+     12,
+     -5,
+     -6,
+     50,
+     3
+    ],
+    "k": 4
+   },
+   "output": 51
+  },
+  {
+   "input": {
+    "nums": [
+     5
+    ],
+    "k": 1
+   },
+   "output": 5
+  },
+  {
+   "input": {
+    "nums": [
+     -1,
+     -2,
+     -3
+    ],
+    "k": 2
+   },
+   "output": -3
+  }
+ ],
+ "min_size": 1,
+ "max_size": 30000
+}

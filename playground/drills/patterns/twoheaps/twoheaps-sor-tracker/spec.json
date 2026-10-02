@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "id": "twoheaps-sor-tracker",
+ "title": "Sequentially ordinal rank tracker",
+ "track": "patterns",
+ "group": "TWOHEAPS",
+ "topic": "Heap / Priority Queue",
+ "pattern_ids": [
+  "TWOHEAPS"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": [
+  "google",
+  "microsoft",
+  "amazon"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "The i-th get asks for the i-th best location, and i only grows. Split the locations into the i-1 best (top) and the rest.",
+  "top is a min-heap whose root is the worst of the best; rest is a min-heap whose root is the best of the rest.",
+  "add: push into top, then move top's worst into rest. get: move rest's best into top and return its name."
+ ],
+ "complexity": {
+  "time": "O(log n) per op",
+  "space": "O(n)"
+ },
+ "kind": "class",
+ "entry": "SORTracker",
+ "methods": [
+  "add",
+  "get"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "SORTracker",
+     "add",
+     "add",
+     "get",
+     "add",
+     "get",
+     "add",
+     "get",
+     "add",
+     "get",
+     "add",
+     "get",
+     "get"
+    ],
+    "args": [
+     [],
+     [
+      "bradford",
+      2
+     ],
+     [
+      "branford",
+      3
+     ],
+     [],
+     [
+      "alps",
+      2
+     ],
+     [],
+     [
+      "orland",
+      2
+     ],
+     [],
+     [
+      "orlando",
+      3
+     ],
+     [],
+     [
+      "alpine",
+      2
+     ],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    "branford",
+    null,
+    "alps",
+    null,
+    "bradford",
+    null,
+    "bradford",
+    null,
+    "bradford",
+    "orland"
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "SORTracker",
+     "add",
+     "get"
+    ],
+    "args": [
+     [],
+     [
+      "x",
+      1
+     ],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    "x"
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 1500
+}

@@ -1,0 +1,23 @@
+{
+ "id": 1466,
+ "title": "Reorder Routes to Make All Paths Lead to the City Zero",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero",
+ "topic": "Graphs",
+ "pattern": "Grid / Graph DFS & Flood Fill",
+ "pattern_code": "GRAPHDFS",
+ "technique": "Visited set, 4-dir neighbors, count components, island sizes, clone graph",
+ "companies": {
+  "meta": 25.0
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "reorderRoutesToMakeAllPathsLeadToTheCityZero",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,28 @@
+{
+ "id": 295,
+ "title": "Find Median from Data Stream",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/find-median-from-data-stream",
+ "topic": "Heap / Priority Queue",
+ "pattern": "Two Heaps / running median",
+ "pattern_code": "TWOHEAPS",
+ "technique": "Max-heap low half, min-heap high half; lazy deletion for sliding median",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "apple": 37.5,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "Google 2026 round 2: infinite stream, return a number between nearest powers of 2 of the median -> O(1)-space bucket variant.",
+ "entry": "MedianFinder",
+ "kind": "class",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Max-heap for the lower half, min-heap for the upper half; keep sizes balanced (lower has n//2 or n//2+1)."
+ ],
+ "complexity": "O(log n) add, O(1) median",
+ "wrapper": ""
+}

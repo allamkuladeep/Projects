@@ -1,0 +1,26 @@
+{
+ "id": 131,
+ "title": "Palindrome Partitioning",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/palindrome-partitioning",
+ "topic": "Backtracking",
+ "pattern": "Constraint backtracking (board / string)",
+ "pattern_code": "BTCONSTR",
+ "technique": "N-Queens, Sudoku, word search, palindrome partition, generate parentheses",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "palindromePartitioning",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

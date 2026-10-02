@@ -1,0 +1,28 @@
+{
+ "id": 283,
+ "title": "Move Zeroes",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/move-zeroes",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Read/Write pointers (in-place)",
+ "pattern_code": "FASTSLOW",
+ "technique": "In-place overwrite with write index; remove/dedupe/move zeroes/compress",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 62.5,
+  "microsoft": 62.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "moveZeroes",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Write pointer for non-zeros; swap so that you keep order and still do one pass."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

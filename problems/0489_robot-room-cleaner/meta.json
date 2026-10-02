@@ -1,0 +1,23 @@
+{
+ "id": 489,
+ "title": "Robot Room Cleaner",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/robot-room-cleaner",
+ "topic": "Backtracking",
+ "pattern": "Constraint backtracking (board / string)",
+ "pattern_code": "BTCONSTR",
+ "technique": "N-Queens, Sudoku, word search, palindrome partition, generate parentheses",
+ "companies": {
+  "meta": 62.5
+ },
+ "tier": 4,
+ "note": "",
+ "entry": "robotRoomCleaner",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "graphbfs-word-ladder",
+ "title": "Word ladder",
+ "track": "patterns",
+ "group": "GRAPHBFS",
+ "topic": "Graphs",
+ "pattern_ids": ["GRAPHBFS"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Hard",
+ "companies": ["amazon", "google", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Words are nodes; two words are adjacent when they differ in exactly one letter. BFS from begin_word.", "Bucket words by wildcard pattern ('h*t') so neighbours are found without comparing every pair.", "Clear a bucket after using it so it is never scanned twice."],
+ "complexity": {"time": "O(N * L^2)", "space": "O(N * L^2)"},
+ "kind": "function",
+ "entry": "ladder_length",
+ "params": ["begin_word", "end_word", "word_list"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"begin_word": "hit", "end_word": "cog", "word_list": ["hot", "dot", "dog", "lot", "log", "cog"]}, "output": 5},
+  {"input": {"begin_word": "hit", "end_word": "cog", "word_list": ["hot", "dot", "dog", "lot", "log"]}, "output": 0},
+  {"input": {"begin_word": "a", "end_word": "c", "word_list": ["a", "b", "c"]}, "output": 2}
+ ],
+ "min_size": 1,
+ "max_size": 600
+}

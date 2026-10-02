@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "id": "scc-tarjan",
+ "title": "Strongly connected components (Tarjan)",
+ "track": "patterns",
+ "group": "SCC",
+ "topic": "Graphs",
+ "pattern_ids": ["SCC"],
+ "covers": ["graph.scc"],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["index[u] = DFS discovery time; low[u] = smallest index reachable from u's subtree through nodes still on the stack.", "Push nodes on a stack when discovered. When low[u] == index[u], u is the root of a component: pop until u.", "Use low[u] = min(low[u], index[v]) only for v that is still on the stack."],
+ "complexity": {"time": "O(V + E)", "space": "O(V)"},
+ "kind": "function",
+ "entry": "strongly_connected_components",
+ "params": ["n", "edges"],
+ "compare": "unordered_deep",
+ "samples": [
+  {"input": {"n": 5, "edges": [[0, 1], [1, 2], [2, 0], [1, 3], [3, 4]]}, "output": [[0, 1, 2], [3], [4]]},
+  {"input": {"n": 1, "edges": []}, "output": [[0]]}
+ ],
+ "min_size": 1,
+ "max_size": 2000,
+ "variation": {
+  "title": "Count SCCs (Kosaraju)",
+  "hints": ["Pass 1: DFS the graph and record nodes in order of finishing.", "Pass 2: on the REVERSED graph, start a DFS from each unvisited node in reverse finishing order; each start is one SCC."],
+  "complexity": {"time": "O(V + E)", "space": "O(V + E)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "count_scc",
+  "params": ["n", "edges"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"n": 5, "edges": [[0, 1], [1, 2], [2, 0], [1, 3], [3, 4]]}, "output": 3},
+   {"input": {"n": 3, "edges": [[0, 1], [1, 0], [2, 2]]}, "output": 2}
+  ],
+  "min_size": 1,
+  "max_size": 2000
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "twoptr-three-sum-zero",
+ "title": "Unique triplets that sum to zero",
+ "track": "patterns",
+ "group": "TWOPTR",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": ["TWOPTR"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "apple", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Sort first. Fix nums[i] and solve two-sum = -nums[i] on the suffix with opposite-end pointers.",
+  "Skip an i equal to the previous one; after recording a triplet, move l and r past equal values."
+ ],
+ "complexity": {"time": "O(n^2)", "space": "O(1) besides the output"},
+ "kind": "function",
+ "entry": "three_sum",
+ "params": ["nums"],
+ "compare": "unordered_deep",
+ "samples": [
+  {"input": {"nums": [-1, 0, 1, 2, -1, -4]}, "output": [[-1, -1, 2], [-1, 0, 1]]},
+  {"input": {"nums": [0, 0, 0, 0]}, "output": [[0, 0, 0]]},
+  {"input": {"nums": [1, 2, -2, -1]}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 400
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "numtheory-ncr-mod-p",
+ "title": "nCr mod 1e9+7 with factorial tables",
+ "track": "patterns",
+ "group": "NUMTHEORY",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["NUMTHEORY"],
+ "covers": ["math.ncr_mod_p"],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Precompute fact[i] = i! mod p up to the largest n.", "inv_fact[N] = fact[N]^(p-2) mod p (Fermat), then inv_fact[i-1] = inv_fact[i] * i mod p going down.", "C(n, r) = fact[n] * inv_fact[r] * inv_fact[n-r] mod p, and 0 when r > n."],
+ "complexity": {"time": "O(N + q)", "space": "O(N)"},
+ "kind": "function",
+ "entry": "ncr_mod",
+ "params": ["queries"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"queries": [[5, 2], [10, 0], [3, 5]]}, "output": [10, 1, 0]},
+  {"input": {"queries": [[0, 0]]}, "output": [1]},
+  {"input": {"queries": [[50, 25]]}, "output": [605552882]}
+ ],
+ "min_size": 0,
+ "max_size": 1000
+}

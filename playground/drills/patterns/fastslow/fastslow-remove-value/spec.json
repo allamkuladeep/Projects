@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "id": "fastslow-remove-value",
+ "title": "Remove a value in place",
+ "track": "patterns",
+ "group": "FASTSLOW",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern_ids": [
+  "FASTSLOW"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Read pointer r visits every index; write pointer w marks the end of the kept prefix.",
+  "Copy nums[r] to nums[w] only when it is kept, then truncate with del nums[w:]."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "remove_element",
+ "params": [
+  "nums",
+  "val"
+ ],
+ "output_from": "arg:nums",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     3,
+     2,
+     2,
+     3
+    ],
+    "val": 3
+   },
+   "output": [
+    2,
+    2
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     0,
+     1,
+     2,
+     2,
+     3,
+     0,
+     4,
+     2
+    ],
+    "val": 2
+   },
+   "output": [
+    0,
+    1,
+    3,
+    0,
+    4
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     1
+    ],
+    "val": 1
+   },
+   "output": []
+  },
+  {
+   "input": {
+    "nums": [],
+    "val": 1
+   },
+   "output": []
+  }
+ ],
+ "min_size": 0,
+ "max_size": 20000
+}

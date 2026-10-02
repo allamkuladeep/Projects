@@ -1,0 +1,456 @@
+{
+ "base": "http://127.0.0.1:64275",
+ "checks": [
+  {
+   "name": "Nav has Dashboard, Problems, Companies, Patterns, Playground",
+   "ok": true,
+   "detail": "['Dashboard', 'Problems', 'Companies', 'Patterns', 'Playground']"
+  },
+  {
+   "name": "Dashboard shows the Playground card",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Problems / Companies / Patterns views still render",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Picker: no tree/treeitem/group roles, no aria-checked on native checkboxes, twisties expose aria-expanded",
+   "ok": true,
+   "detail": "[0, 0, True]"
+  },
+  {
+   "name": "Start session disabled with 0 matches",
+   "ok": true,
+   "detail": "0 drills match · 0 groups selected"
+  },
+  {
+   "name": "Checking a topic checks all its groups (AC11)",
+   "ok": true,
+   "detail": "[True, True, True, True, True]"
+  },
+  {
+   "name": "Unchecking one group shows the topic indeterminate (AC11)",
+   "ok": true,
+   "detail": "[False, True]"
+  },
+  {
+   "name": "Track checkbox is indeterminate too",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Hard + apple shows exactly the matching drill count (AC12)",
+   "ok": true,
+   "detail": "shown 2, expected 2"
+  },
+  {
+   "name": "Selecting DS_TRIE + HASH gives a non-zero count",
+   "ok": true,
+   "detail": "7"
+  },
+  {
+   "name": "Start session opens drill 1 showing '1 / N' (AC13)",
+   "ok": true,
+   "detail": "1 / 7"
+  },
+  {
+   "name": "Monaco editor loaded from /vendor with no network",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Left tabs Description/Hints/Reference/Related Problems",
+   "ok": true,
+   "detail": "['Description', 'Hints', 'Reference', 'Related Problems']"
+  },
+  {
+   "name": "Console tabs Testcase/Result",
+   "ok": true,
+   "detail": "['Testcase', 'Result']"
+  },
+  {
+   "name": "Level switcher shows the drill's levels",
+   "ok": true,
+   "detail": "['Skeleton', 'Template', 'Variation']"
+  },
+  {
+   "name": "Highlighting + line numbers render",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Typing `def f(x):` with auto-close yields `def f(x):`",
+   "ok": true,
+   "detail": "'def f(x):'"
+  },
+  {
+   "name": "Enter after `def f(x):` → cursor at 4-space indent (AC19)",
+   "ok": true,
+   "detail": "[2, 4] '    '"
+  },
+  {
+   "name": "Tab inserts exactly 4 spaces (col 8, no \\t)",
+   "ok": true,
+   "detail": "[2, 8] '        '"
+  },
+  {
+   "name": "Backspace at col 8 removes exactly 4 spaces → col 4 (AC19)",
+   "ok": true,
+   "detail": "[2, 4] '    '"
+  },
+  {
+   "name": "Backspace at col 4 removes exactly 4 spaces → col 0",
+   "ok": true,
+   "detail": "[2, 0] ''"
+  },
+  {
+   "name": "Enter on an indented non-colon line keeps the indent",
+   "ok": true,
+   "detail": "[3, 4]"
+  },
+  {
+   "name": "Enter after `        return y` → col 4",
+   "ok": true,
+   "detail": "[5, 4] '        return y'"
+  },
+  {
+   "name": "`(` auto-closes to `()` with cursor between",
+   "ok": true,
+   "detail": "'    z = ()' [5, 9]"
+  },
+  {
+   "name": "Typing `)` steps over the auto-closer",
+   "ok": true,
+   "detail": "'    z = (1)' [5, 11]"
+  },
+  {
+   "name": "Shift+Tab dedents by 4",
+   "ok": true,
+   "detail": "'z = (1)'"
+  },
+  {
+   "name": "Ctrl+/ toggles `# ` on all selected lines",
+   "ok": true,
+   "detail": "['# def f(x):\\r', '#     y = x\\r', '#     if y:\\r', '#         return y\\r', '# z = (1)']"
+  },
+  {
+   "name": "Ctrl+/ again removes the comments",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Typing `else:` over-indented auto-dedents (should-have)",
+   "ok": true,
+   "detail": "'else:'"
+  },
+  {
+   "name": "def → for → if → return → `else:` stays at col 8 (if/else, not for/else)",
+   "ok": true,
+   "detail": "'        else:'"
+  },
+  {
+   "name": "if → if → return → `elif c:` stays at col 4",
+   "ok": true,
+   "detail": "'    elif c:'"
+  },
+  {
+   "name": "Enter after `if ch == '#':` indents +4 (`#` inside a string is not a comment)",
+   "ok": true,
+   "detail": "\"    if ch == '#':\" [3, 8]"
+  },
+  {
+   "name": "Ctrl+Enter runs; starter is not accepted, one chip per sample (AC21)",
+   "ok": true,
+   "detail": "Wrong Answer ['✗ Case 1', '✗ Case 2']"
+  },
+  {
+   "name": "Run does not change progress",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "+ adds a testcase",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Drill API has no reference code before reveal (AC16)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Reference shown read-only in a viewer after confirm",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Tab in the reference viewer changes neither editor",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Ctrl+' submits the reference → Accepted with samples + 100 random",
+   "ok": true,
+   "detail": "Accepted | Runtime 109.063 ms\nWall 462 ms\n102/102 cases passed\nSeed 2351157465012836 Copy | 0.9s"
+  },
+  {
+   "name": "Drill status becomes passed after Accepted submit",
+   "ok": true,
+   "detail": "● passed"
+  },
+  {
+   "name": "A buggy submit is not accepted",
+   "ok": true,
+   "detail": "Wrong Answer"
+  },
+  {
+   "name": "Failed submit offers 'Use as testcase' and 'Resubmit with this seed'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "'Use as testcase' switches to Testcase with a new case",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Both splitters drag and persist to pg.layout",
+   "ok": true,
+   "detail": "{'left_pct': 28, 'console_px': 364}"
+  },
+  {
+   "name": "Level switch keeps separate code per level",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Next moves to 2 / N and a reload keeps the position (AC13)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Drill 2 opens at the session's level (drill 1's switch does not leak)",
+   "ok": true,
+   "detail": "template vs session template"
+  },
+  {
+   "name": "Splitter positions restored after reload (AC15)",
+   "ok": true,
+   "detail": "['28%', '364px']"
+  },
+  {
+   "name": "Prev reopens drill 1 at the level switched to in-session (Skeleton)",
+   "ok": true,
+   "detail": "skeleton"
+  },
+  {
+   "name": "Reload keeps the in-session level override for drill 1",
+   "ok": true,
+   "detail": "skeleton"
+  },
+  {
+   "name": "Skeleton code back unchanged after Next/Prev + reload (AC20)",
+   "ok": true,
+   "detail": "'# my skeleton work\\n'"
+  },
+  {
+   "name": "Related Problems tab lists problems or the empty state",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "name": "Clicking a related problem opens the existing problem page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "selftest: Monaco loads from /vendor (no network)",
+   "ok": true,
+   "detail": "PASS monaco ok"
+  },
+  {
+   "name": "selftest: Model language is pg-python after 100 ms",
+   "ok": true,
+   "detail": "PASS pg-python"
+  },
+  {
+   "name": "selftest: Typing `def f(x):` then Enter → column 4",
+   "ok": true,
+   "detail": "PASS line 2, col 4 · line1=\"def f(x):\""
+  },
+  {
+   "name": "selftest: Enter on an indented non-colon line keeps the indentation",
+   "ok": true,
+   "detail": "PASS line 2, col 4"
+  },
+  {
+   "name": "selftest: Enter after `        return x` → column 4",
+   "ok": true,
+   "detail": "PASS line 2, col 4"
+  },
+  {
+   "name": "selftest: Enter after pass / break / continue / raise → dedent 4",
+   "ok": true,
+   "detail": "PASS pass:4 break:4 continue:4 raise ValueError():4"
+  },
+  {
+   "name": "selftest: Enter after `x = f()  # note:` keeps column 0",
+   "ok": true,
+   "detail": "PASS line 2, col 0"
+  },
+  {
+   "name": "selftest: Dedent clamps at 0 (`return` at top level)",
+   "ok": true,
+   "detail": "PASS line 2, col 0"
+  },
+  {
+   "name": "selftest: Tab at column 0 inserts 4 spaces",
+   "ok": true,
+   "detail": "PASS col 4 \"    \""
+  },
+  {
+   "name": "selftest: Tab at column 2 → column 6 (exactly 4 spaces)",
+   "ok": true,
+   "detail": "PASS col 6 \"ab    \""
+  },
+  {
+   "name": "selftest: Tab with a 3-line selection indents every line by 4",
+   "ok": true,
+   "detail": "PASS \"    a\\n    b\\n    c\""
+  },
+  {
+   "name": "selftest: No \\t in the code after Tab",
+   "ok": true,
+   "detail": "PASS "
+  },
+  {
+   "name": "selftest: Shift+Tab (outdent) dedents the line / selection by 4",
+   "ok": true,
+   "detail": "PASS \"    x\" / \"a\\nb\""
+  },
+  {
+   "name": "selftest: rules.backspace at col 8 returns true, cursor col 4",
+   "ok": true,
+   "detail": "PASS ret true, col 4"
+  },
+  {
+   "name": "selftest: rules.backspace between () returns false, no change",
+   "ok": true,
+   "detail": "PASS ret false, \"()\""
+  },
+  {
+   "name": "selftest: Backspace handler: col 8 → col 4 (not 0)",
+   "ok": true,
+   "detail": "PASS col 4"
+  },
+  {
+   "name": "selftest: Backspace handler: col 6 → col 4",
+   "ok": true,
+   "detail": "PASS col 4"
+  },
+  {
+   "name": "selftest: Backspace handler: `(|)` removes both characters",
+   "ok": true,
+   "detail": "PASS \"()\" → \"\""
+  },
+  {
+   "name": "selftest: Backspace handler: `x = 1|` deletes one character",
+   "ok": true,
+   "detail": "PASS \"x = \""
+  },
+  {
+   "name": "selftest: Real key path: Backspace at col 8 → col 4 (no double delete)",
+   "ok": true,
+   "detail": "PASS line 1, col 4 \"    \""
+  },
+  {
+   "name": "selftest: Typing `(` gives `()` with the cursor between",
+   "ok": true,
+   "detail": "PASS \"()\" col 1"
+  },
+  {
+   "name": "selftest: Typing `)` steps over the auto-inserted closer",
+   "ok": true,
+   "detail": "PASS \"()\" col 2"
+  },
+  {
+   "name": "selftest: Auto-close + step-over for [] {} '' \"\"",
+   "ok": true,
+   "detail": "PASS true,true,true,true"
+  },
+  {
+   "name": "selftest: `(` auto-closes right after Enter (no tokenizer race)",
+   "ok": true,
+   "detail": "PASS \"    z()\""
+  },
+  {
+   "name": "selftest: Ctrl+/ toggles `# ` on all selected lines",
+   "ok": true,
+   "detail": "PASS \"# a = 1\\n# b = 2\\n# c = 3\" / \"a = 1\\nb = 2\\nc = 3\""
+  },
+  {
+   "name": "selftest: Typing `else:` over-indented auto-dedents to its `if` (should-have)",
+   "ok": true,
+   "detail": "PASS \"else:\""
+  },
+  {
+   "name": "selftest: def → for → if → return → `else:` at col 8 stays at col 8 (not for/else)",
+   "ok": true,
+   "detail": "PASS \"        else:\""
+  },
+  {
+   "name": "selftest: if → if → return → `elif c:` at col 4 stays at col 4",
+   "ok": true,
+   "detail": "PASS \"    elif c:\""
+  },
+  {
+   "name": "selftest: Enter after `if ch == '#':` / `s.split('#'):  # c` → +4",
+   "ok": true,
+   "detail": "PASS cols 8, 4"
+  },
+  {
+   "name": "selftest: Ctrl+Enter action runs onRun, Ctrl+' action runs onSubmit (once each)",
+   "ok": true,
+   "detail": "PASS run 1, submit 1"
+  },
+  {
+   "name": "selftest: Isolation (a): Ctrl+Enter in main editor calls onRun exactly once",
+   "ok": true,
+   "detail": "PASS trigger 1, key 1"
+  },
+  {
+   "name": "selftest: Isolation (b): Tab in viewer changes neither editor",
+   "ok": true,
+   "detail": "PASS viewer unchanged, main unchanged"
+  },
+  {
+   "name": "selftest: Isolation (c): Ctrl+Enter in viewer calls onRun at most once (workspace listener), never twice",
+   "ok": true,
+   "detail": "PASS onRun calls 1"
+  },
+  {
+   "name": "selftest: Viewer is read-only",
+   "ok": true,
+   "detail": "PASS "
+  },
+  {
+   "name": "No console errors / page errors",
+   "ok": true,
+   "detail": "[]"
+  }
+ ],
+ "console_errors": [],
+ "blocked_external_requests": [
+  "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css",
+  "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css"
+ ],
+ "passed": 88,
+ "failed": 0
+}

@@ -1,0 +1,25 @@
+{
+ "id": 1235,
+ "title": "Maximum Profit in Job Scheduling",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/maximum-profit-in-job-scheduling",
+ "topic": "Dynamic Programming",
+ "pattern": "Interval / partition DP",
+ "pattern_code": "DPINTERVAL",
+ "technique": "dp[i][j] over ranges: burst balloons, palindrome partition II, cut stick, job schedule",
+ "companies": {
+  "google": 12.5,
+  "amazon": 12.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "maximumProfitInJobScheduling",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

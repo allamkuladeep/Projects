@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "id": "dpbitmask-tsp-min-cost",
+ "title": "Travelling salesman tour (Held-Karp)",
+ "track": "patterns",
+ "group": "DPBITMASK",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPBITMASK"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "microsoft", "meta"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "dp[mask][j] = cheapest path that starts at city 0, visits exactly the cities in mask, and ends at j.",
+  "Extend with a city k not in mask: dp[mask | 1 << k][k] = min(..., dp[mask][j] + dist[j][k]). Close the tour with dist[j][0]."
+ ],
+ "complexity": {"time": "O(2^n * n^2)", "space": "O(2^n * n)"},
+ "kind": "function",
+ "entry": "tsp",
+ "params": ["dist"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"dist": [[0, 10, 15, 20], [10, 0, 35, 25], [15, 35, 0, 30], [20, 25, 30, 0]]}, "output": 80},
+  {"input": {"dist": [[0, 5], [7, 0]]}, "output": 12},
+  {"input": {"dist": [[0]]}, "output": 0}
+ ],
+ "min_size": 1,
+ "max_size": 12,
+ "variation": {
+  "title": "Shortest Hamiltonian path (any start, any end)",
+  "hints": ["Seed dp[1 << i][i] = 0 for every i, run the same transitions, and answer min over j of dp[full][j] with no return edge."],
+  "complexity": {"time": "O(2^n * n^2)", "space": "O(2^n * n)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "shortest_hamiltonian_path",
+  "params": ["dist"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"dist": [[0, 10, 15, 20], [10, 0, 35, 25], [15, 35, 0, 30], [20, 25, 30, 0]]}, "output": 50},
+   {"input": {"dist": [[0, 5], [7, 0]]}, "output": 5},
+   {"input": {"dist": [[0]]}, "output": 0}
+  ],
+  "min_size": 1,
+  "max_size": 12
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": 1559,
+ "title": "Detect Cycles in 2D Grid",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/detect-cycles-in-2d-grid",
+ "topic": "Graphs",
+ "pattern": "Grid / Graph DFS & Flood Fill",
+ "pattern_code": "GRAPHDFS",
+ "technique": "Visited set, 4-dir neighbors, count components, island sizes, clone graph",
+ "companies": {
+  "google": 12.5,
+  "amazon": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "detectCyclesIn2dGrid",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

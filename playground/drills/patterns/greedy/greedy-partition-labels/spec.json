@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "id": "greedy-partition-labels",
+ "title": "Partition labels",
+ "track": "patterns",
+ "group": "GREEDY",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": [
+  "GREEDY"
+ ],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "meta",
+  "google"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "First record the last index of every letter.",
+  "Scan with end = max(end, last[s[i]]). When i == end, nothing in the current part appears later: close it."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1) (26 letters)"
+ },
+ "kind": "function",
+ "entry": "partition_labels",
+ "params": [
+  "s"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "s": "ababcbacadefegdehijhklij"
+   },
+   "output": [
+    9,
+    7,
+    8
+   ]
+  },
+  {
+   "input": {
+    "s": "eccbbbbdec"
+   },
+   "output": [
+    10
+   ]
+  },
+  {
+   "input": {
+    "s": "a"
+   },
+   "output": [
+    1
+   ]
+  }
+ ],
+ "min_size": 1,
+ "max_size": 20000
+}

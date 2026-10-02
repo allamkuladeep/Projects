@@ -1,0 +1,23 @@
+{
+ "id": 1610,
+ "title": "Maximum Number of Visible Points",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/maximum-number-of-visible-points",
+ "topic": "Two Pointers & Sliding Window",
+ "pattern": "Sliding Window (variable size)",
+ "pattern_code": "SWVAR",
+ "technique": "Expand right, shrink left while invalid; longest/shortest substring with constraint",
+ "companies": {
+  "google": 12.5
+ },
+ "tier": 4,
+ "note": "Listed in LeetCode Discuss curated Google collection as asked.",
+ "entry": "maximumNumberOfVisiblePoints",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

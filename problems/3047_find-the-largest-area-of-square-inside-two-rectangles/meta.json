@@ -1,0 +1,25 @@
+{
+ "id": 3047,
+ "title": "Find the Largest Area of Square Inside Two Rectangles",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/find-the-largest-area-of-square-inside-two-rectangles",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Geometry / grid math",
+ "pattern_code": "GEOM",
+ "technique": "Slopes via gcd, rectangles, points, overlap area",
+ "companies": {
+  "google": 12.5,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "findTheLargestAreaOfSquareInsideTwoRectangles",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

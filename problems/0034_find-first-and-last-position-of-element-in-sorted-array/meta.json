@@ -1,0 +1,29 @@
+{
+ "id": 34,
+ "title": "Find First and Last Position of Element in Sorted Array",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array",
+ "topic": "Binary Search",
+ "pattern": "Classic Binary Search on index",
+ "pattern_code": "BINSEARCH",
+ "technique": "lo/hi invariants; first/last occurrence; rotated array pivot; peak",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 75.0,
+  "apple": 62.5,
+  "microsoft": 50.0
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "searchRange",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Two lower-bound searches: first index with value >= target, and first index with value >= target+1, minus one."
+ ],
+ "complexity": "O(log n)",
+ "wrapper": ""
+}

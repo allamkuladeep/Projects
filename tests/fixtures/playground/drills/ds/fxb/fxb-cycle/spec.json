@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "id": "fxb-cycle",
+ "title": "Cycle start node",
+ "track": "ds",
+ "group": "FXB",
+ "topic": "Fixture",
+ "pattern_ids": ["HASH"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["After slow meets fast, restart one pointer from head; they meet at the entry."],
+ "complexity": {"time": "O(n)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "cycle_start",
+ "params": ["head"],
+ "arg_types": {"head": "cycle_list"},
+ "return_type": "node_index",
+ "compare": "exact",
+ "samples": [
+  {"input": {"head": {"values": [3, 2, 0, -4], "pos": 1}}, "output": 1},
+  {"input": {"head": {"values": [1], "pos": -1}}, "output": -1}
+ ],
+ "min_size": 0,
+ "max_size": 20000,
+ "timeout_s": 5
+}

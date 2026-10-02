@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dplis-russian-dolls",
+ "title": "Russian doll envelopes",
+ "track": "patterns",
+ "group": "DPLIS",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPLIS"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Sort by width ascending; then the answer is an increasing subsequence on heights.",
+  "Among equal widths sort heights descending, so two envelopes of the same width can never both be picked."
+ ],
+ "complexity": {"time": "O(n log n)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "max_envelopes",
+ "params": ["envelopes"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"envelopes": [[5, 4], [6, 4], [6, 7], [2, 3]]}, "output": 3},
+  {"input": {"envelopes": [[1, 1], [1, 1], [1, 1]]}, "output": 1},
+  {"input": {"envelopes": []}, "output": 0}
+ ],
+ "min_size": 0,
+ "max_size": 5000
+}

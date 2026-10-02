@@ -1,0 +1,150 @@
+{
+ "schema": 1,
+ "id": "ds-sll-detect-cycle",
+ "title": "Detect a cycle in a singly linked list",
+ "track": "ds",
+ "group": "DS_SLL",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "LLCYCLE"
+ ],
+ "covers": [
+  "sll.detect_cycle"
+ ],
+ "order": 4,
+ "difficulty": "Easy",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "meta"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Floyd: slow moves one node, fast moves two. If there is a cycle, fast eventually laps slow and they point at the same node.",
+  "If fast (or fast.next) becomes None, the list ends, so there is no cycle. Compare nodes with `is`, not values."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "has_cycle",
+ "params": [
+  "head"
+ ],
+ "arg_types": {
+  "head": "cycle_list"
+ },
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "head": {
+     "values": [
+      3,
+      2,
+      0,
+      -4
+     ],
+     "pos": 1
+    }
+   },
+   "output": true
+  },
+  {
+   "input": {
+    "head": {
+     "values": [
+      1,
+      2
+     ],
+     "pos": -1
+    }
+   },
+   "output": false
+  },
+  {
+   "input": {
+    "head": {
+     "values": [
+      1
+     ],
+     "pos": 0
+    }
+   },
+   "output": true
+  }
+ ],
+ "min_size": 0,
+ "max_size": 5000,
+ "variation": {
+  "title": "Find where the cycle starts",
+  "hints": [
+   "Run Floyd until slow and fast meet (or fast runs off the end: no cycle).",
+   "Then move one pointer back to head and step both one node at a time; they meet at the cycle's first node."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "covers": [
+   "sll.cycle_start"
+  ],
+  "kind": "function",
+  "entry": "cycle_start",
+  "params": [
+   "head"
+  ],
+  "arg_types": {
+   "head": "cycle_list"
+  },
+  "return_type": "node_index",
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "head": {
+      "values": [
+       3,
+       2,
+       0,
+       -4
+      ],
+      "pos": 1
+     }
+    },
+    "output": 1
+   },
+   {
+    "input": {
+     "head": {
+      "values": [
+       1,
+       2
+      ],
+      "pos": 0
+     }
+    },
+    "output": 0
+   },
+   {
+    "input": {
+     "head": {
+      "values": [
+       1
+      ],
+      "pos": -1
+     }
+    },
+    "output": -1
+   }
+  ],
+  "min_size": 0,
+  "max_size": 5000
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dpstate-max-alternating-sum",
+ "title": "Maximum alternating subsequence sum",
+ "track": "patterns",
+ "group": "DPSTATE",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPSTATE"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Two states: best sum of a chosen subsequence whose length is odd (next pick is subtracted) or even (next pick is added).",
+  "even = max(even, odd - x); odd = max(odd, even + x), both from the previous values."
+ ],
+ "complexity": {"time": "O(n)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "max_alternating_sum",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [4, 2, 5, 3]}, "output": 7},
+  {"input": {"nums": [5, 6, 7, 8]}, "output": 8},
+  {"input": {"nums": [6, 2, 1, 2, 4, 5]}, "output": 10}
+ ],
+ "min_size": 1,
+ "max_size": 20000
+}

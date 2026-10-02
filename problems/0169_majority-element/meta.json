@@ -1,0 +1,26 @@
+{
+ "id": 169,
+ "title": "Majority Element",
+ "difficulty": "Easy",
+ "url": "https://leetcode.com/problems/majority-element",
+ "topic": "Arrays & Hashing",
+ "pattern": "Hash Map / Set lookup",
+ "pattern_code": "HASH",
+ "technique": "Trade O(n) space for O(1) lookups; count, group, dedupe, complement lookup",
+ "companies": {
+  "google": 62.5,
+  "amazon": 62.5,
+  "meta": 50.0,
+  "microsoft": 50.0
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "majorityElement",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

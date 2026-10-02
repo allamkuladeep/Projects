@@ -1,0 +1,25 @@
+{
+ "id": 25,
+ "title": "Reverse Nodes in k-Group",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/reverse-nodes-in-k-group",
+ "topic": "Linked List",
+ "pattern": "Linked List manipulation",
+ "pattern_code": "LLBASIC",
+ "technique": "Dummy head, prev/curr/next rewiring, reverse (whole/k-group/range), reorder",
+ "companies": {
+  "google": 37.5,
+  "amazon": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "reverseNodesInKGroup",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

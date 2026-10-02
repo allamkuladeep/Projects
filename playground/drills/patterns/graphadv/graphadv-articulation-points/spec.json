@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "graphadv-articulation-points",
+ "title": "Articulation points (cut vertices)",
+ "track": "patterns",
+ "group": "GRAPHADV",
+ "topic": "Graphs",
+ "pattern_ids": ["GRAPHADV"],
+ "covers": ["graph.articulation"],
+ "order": 5,
+ "difficulty": "Hard",
+ "companies": ["google", "amazon", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["Same disc/low DFS as bridges. A non-root u is a cut vertex if some child v has low[v] >= disc[u].", "The DFS root is a cut vertex only if it has two or more DFS children."],
+ "complexity": {"time": "O(V + E)", "space": "O(V + E)"},
+ "kind": "function",
+ "entry": "articulation_points",
+ "params": ["n", "edges"],
+ "compare": "unordered",
+ "samples": [
+  {"input": {"n": 5, "edges": [[0, 1], [1, 2], [2, 0], [1, 3], [3, 4]]}, "output": [1, 3]},
+  {"input": {"n": 3, "edges": [[0, 1], [1, 2], [2, 0]]}, "output": []},
+  {"input": {"n": 3, "edges": [[0, 1], [1, 2]]}, "output": [1]}
+ ],
+ "min_size": 1,
+ "max_size": 2000
+}

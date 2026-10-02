@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "id": "ds-sparse-build",
+ "title": "Build a range-minimum sparse table",
+ "track": "ds",
+ "group": "DS_SPARSE",
+ "topic": "Range Queries",
+ "pattern_ids": ["SEGTREE"],
+ "covers": ["sparse.build"],
+ "order": 1,
+ "difficulty": "Easy",
+ "companies": ["google", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Row 0 is nums itself. Row k holds the minimum of every window of length 2^k.",
+  "A window of length 2^k is two windows of length 2^(k-1): table[k][i] = min(table[k-1][i], table[k-1][i + 2^(k-1)]).",
+  "Row k has n - 2^k + 1 entries; stop once 2^k > n."
+ ],
+ "complexity": {"time": "O(n log n)", "space": "O(n log n)"},
+ "kind": "function",
+ "entry": "build_sparse_table",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [4, 6, 1, 5, 7, 3]}, "output": [[4, 6, 1, 5, 7, 3], [4, 1, 1, 5, 3], [1, 1, 1]],
+   "note": "Row 2 (windows of 4) has 6 - 4 + 1 = 3 entries; 2^3 = 8 > 6, so there is no row 3."},
+  {"input": {"nums": [9]}, "output": [[9]]},
+  {"input": {"nums": []}, "output": []}
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

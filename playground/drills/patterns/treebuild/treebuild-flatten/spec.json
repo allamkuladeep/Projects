@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "id": "treebuild-flatten",
+ "title": "Flatten a tree to a preorder linked list",
+ "track": "patterns",
+ "group": "TREEBUILD",
+ "topic": "Trees",
+ "pattern_ids": ["TREEBUILD"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["meta", "microsoft", "amazon"],
+ "levels": ["skeleton", "template"],
+ "hints": ["For a node with a left child: find the rightmost node of the left subtree; it is the preorder predecessor of node.right.", "Hang node.right under that predecessor, move the left subtree to the right, clear left, step right."],
+ "complexity": {"time": "O(n)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "flatten",
+ "params": ["root"],
+ "arg_types": {"root": "tree"},
+ "output_from": "arg:root",
+ "compare": "exact",
+ "samples": [
+  {"input": {"root": [1, 2, 5, 3, 4, null, 6]}, "output": [1, null, 2, null, 3, null, 4, null, 5, null, 6]},
+  {"input": {"root": [0]}, "output": [0]},
+  {"input": {"root": [1, 2]}, "output": [1, null, 2]}
+ ],
+ "min_size": 0,
+ "max_size": 3000
+}

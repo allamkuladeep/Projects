@@ -1,0 +1,26 @@
+{
+ "id": 410,
+ "title": "Split Array Largest Sum",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/split-array-largest-sum",
+ "topic": "Binary Search",
+ "pattern": "Binary Search on Answer space",
+ "pattern_code": "BSANSWER",
+ "technique": "Monotonic feasibility check f(x); minimize max / maximize min (Koko, ship packages)",
+ "companies": {
+  "google": 50.0,
+  "amazon": 50.0,
+  "meta": 37.5,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "splitArrayLargestSum",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

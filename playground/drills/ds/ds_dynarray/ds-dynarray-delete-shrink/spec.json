@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "id": "ds-dynarray-delete-shrink",
+ "title": "Dynamic array: delete at index and shrink",
+ "track": "ds",
+ "group": "DS_DYNARRAY",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "DESIGN"
+ ],
+ "covers": [
+  "dynarray.delete_at",
+  "dynarray.shrink"
+ ],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "apple",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "delete_at(i): remember data[i], shift data[i+1:size] one slot left, clear the last slot, decrement size.",
+  "After every successful removal: if capacity > 1 and size <= capacity // 4, halve the capacity. Shrinking at a quarter (not a half) avoids thrashing."
+ ],
+ "complexity": {
+  "time": "O(n) delete_at, O(1) amortised pop",
+  "space": "O(capacity)"
+ },
+ "kind": "class",
+ "entry": "DynArray",
+ "methods": [
+  "append",
+  "delete_at",
+  "pop",
+  "get",
+  "size",
+  "capacity"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "DynArray",
+     "append",
+     "append",
+     "append",
+     "append",
+     "append",
+     "capacity",
+     "delete_at",
+     "pop",
+     "delete_at",
+     "capacity",
+     "pop",
+     "capacity",
+     "get",
+     "get",
+     "size"
+    ],
+    "args": [
+     [],
+     [
+      10
+     ],
+     [
+      20
+     ],
+     [
+      30
+     ],
+     [
+      40
+     ],
+     [
+      50
+     ],
+     [],
+     [
+      1
+     ],
+     [],
+     [
+      5
+     ],
+     [],
+     [],
+     [],
+     [
+      0
+     ],
+     [
+      1
+     ],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    8,
+    20,
+    50,
+    null,
+    8,
+    40,
+    4,
+    10,
+    30,
+    2
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "DynArray",
+     "pop",
+     "delete_at",
+     "append",
+     "pop",
+     "capacity",
+     "size"
+    ],
+    "args": [
+     [],
+     [],
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    null,
+    null,
+    null,
+    1,
+    1,
+    0
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 1000
+}

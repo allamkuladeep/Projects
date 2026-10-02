@@ -1,0 +1,25 @@
+{
+ "id": 1382,
+ "title": "Balance a Binary Search Tree",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/balance-a-binary-search-tree",
+ "topic": "Trees",
+ "pattern": "Construct / serialize tree",
+ "pattern_code": "TREEBUILD",
+ "technique": "Build from traversals with index map; serialize with null markers; flatten",
+ "companies": {
+  "amazon": 37.5,
+  "meta": 37.5,
+  "microsoft": 25.0
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "balanceABinarySearchTree",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

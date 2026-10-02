@@ -1,0 +1,29 @@
+{
+ "id": 5,
+ "title": "Longest Palindromic Substring",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/longest-palindromic-substring",
+ "topic": "Dynamic Programming",
+ "pattern": "Palindrome DP / expand around center",
+ "pattern_code": "DPPALIN",
+ "technique": "Expand from each center or dp[i][j]; count palindromic substrings",
+ "companies": {
+  "google": 62.5,
+  "amazon": 75.0,
+  "meta": 75.0,
+  "apple": 50.0,
+  "microsoft": 75.0
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "longestPalindrome",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Expand around each center (2n-1 centers). O(n^2) time, O(1) space - fine for interviews; mention Manacher's as O(n)."
+ ],
+ "complexity": "O(n^2)",
+ "wrapper": ""
+}

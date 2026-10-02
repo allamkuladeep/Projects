@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "id": "rangeprefix-submatrix-sum-2d",
+ "title": "Submatrix sums with a 2-D prefix table",
+ "track": "patterns",
+ "group": "RANGEPREFIX",
+ "topic": "Arrays & Hashing",
+ "pattern_ids": ["RANGEPREFIX"],
+ "covers": ["range.prefix_2d"],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "meta", "amazon", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["P[i][j] = sum of matrix[:i][:j]; one extra row and column of zeros removes edge cases.", "Build: P[i+1][j+1] = matrix[i][j] + P[i][j+1] + P[i+1][j] - P[i][j].", "Query (r1, c1)..(r2, c2): P[r2+1][c2+1] - P[r1][c2+1] - P[r2+1][c1] + P[r1][c1]."],
+ "complexity": {"time": "O(mn + q)", "space": "O(mn)"},
+ "kind": "function",
+ "entry": "submatrix_sums",
+ "params": ["matrix", "queries"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"matrix": [[3, 0, 1, 4, 2], [5, 6, 3, 2, 1], [1, 2, 0, 1, 5], [4, 1, 0, 1, 7], [1, 0, 3, 0, 5]], "queries": [[2, 1, 4, 3], [1, 1, 2, 2], [1, 2, 2, 4]]}, "output": [8, 11, 12]},
+  {"input": {"matrix": [[5]], "queries": [[0, 0, 0, 0]]}, "output": [5]}
+ ],
+ "min_size": 1,
+ "max_size": 60
+}

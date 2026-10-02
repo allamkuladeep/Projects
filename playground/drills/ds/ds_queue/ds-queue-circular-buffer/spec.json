@@ -1,0 +1,246 @@
+{
+ "schema": 1,
+ "id": "ds-queue-circular-buffer",
+ "title": "Circular queue (fixed-size ring buffer)",
+ "track": "ds",
+ "group": "DS_QUEUE",
+ "topic": "Linear Structures",
+ "pattern_ids": [
+  "DESIGNQ"
+ ],
+ "covers": [
+  "queue.circular_buffer"
+ ],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Store head (index of the front) and count. The back slot is (head + count - 1) % k and the next free slot is (head + count) % k.",
+  "Dequeue just advances head = (head + 1) % k and decrements count; nothing is shifted."
+ ],
+ "complexity": {
+  "time": "O(1) per op",
+  "space": "O(k)"
+ },
+ "kind": "class",
+ "entry": "CircularQueue",
+ "methods": [
+  "en_queue",
+  "de_queue",
+  "front",
+  "rear",
+  "is_empty",
+  "is_full"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "ops": [
+     "CircularQueue",
+     "en_queue",
+     "en_queue",
+     "en_queue",
+     "en_queue",
+     "rear",
+     "is_full",
+     "de_queue",
+     "en_queue",
+     "rear"
+    ],
+    "args": [
+     [
+      3
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ],
+     [],
+     [],
+     [],
+     [
+      4
+     ],
+     []
+    ]
+   },
+   "output": [
+    null,
+    true,
+    true,
+    true,
+    false,
+    3,
+    true,
+    true,
+    true,
+    4
+   ]
+  },
+  {
+   "input": {
+    "ops": [
+     "CircularQueue",
+     "front",
+     "rear",
+     "de_queue",
+     "en_queue",
+     "front",
+     "rear",
+     "is_full"
+    ],
+    "args": [
+     [
+      1
+     ],
+     [],
+     [],
+     [],
+     [
+      5
+     ],
+     [],
+     [],
+     []
+    ]
+   },
+   "output": [
+    null,
+    -1,
+    -1,
+    false,
+    true,
+    5,
+    5,
+    true
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 1000,
+ "variation": {
+  "title": "Overwriting ring buffer",
+  "hints": [
+   "Same head + count layout. When the buffer is full, a write replaces the oldest slot buf[head] and advances head.",
+   "snapshot walks i = 0..count-1 over buf[(head + i) % k]."
+  ],
+  "complexity": {
+   "time": "O(1) per write/read, O(k) snapshot",
+   "space": "O(k)"
+  },
+  "covers": [
+   "queue.circular_buffer"
+  ],
+  "kind": "class",
+  "entry": "RingBuffer",
+  "methods": [
+   "write",
+   "read",
+   "size",
+   "snapshot"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "ops": [
+      "RingBuffer",
+      "write",
+      "write",
+      "write",
+      "snapshot",
+      "read",
+      "read",
+      "read",
+      "size"
+     ],
+     "args": [
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+     ]
+    },
+    "output": [
+     null,
+     null,
+     null,
+     1,
+     [
+      2,
+      3
+     ],
+     2,
+     3,
+     null,
+     0
+    ]
+   },
+   {
+    "input": {
+     "ops": [
+      "RingBuffer",
+      "read",
+      "write",
+      "snapshot",
+      "size"
+     ],
+     "args": [
+      [
+       3
+      ],
+      [],
+      [
+       7
+      ],
+      [],
+      []
+     ]
+    },
+    "output": [
+     null,
+     null,
+     null,
+     [
+      7
+     ],
+     1
+    ]
+   }
+  ],
+  "min_size": 0,
+  "max_size": 1000
+ }
+}

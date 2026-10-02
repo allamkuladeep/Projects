@@ -1,0 +1,25 @@
+{
+ "id": 1146,
+ "title": "Snapshot Array",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/snapshot-array",
+ "topic": "Design & Simulation",
+ "pattern": "Data-structure Design",
+ "pattern_code": "DESIGN",
+ "technique": "HashMap + doubly linked list (LRU/LFU), TreeMap/binary-search by time, O(1) random",
+ "companies": {
+  "apple": 75.0
+ },
+ "tier": 4,
+ "note": "Apple 6-mo 75%.",
+ "entry": "SnapshotArray",
+ "kind": "class",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Per index keep a list of (snap_id, value); bisect_right on snap ids for get. Don't copy the whole array on snap."
+ ],
+ "complexity": "O(log s) get",
+ "wrapper": ""
+}

@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "id": "llbasic-partition-list",
+ "title": "Partition a list around x (stable)",
+ "track": "patterns",
+ "group": "LLBASIC",
+ "topic": "Linked List",
+ "pattern_ids": [
+  "LLBASIC"
+ ],
+ "covers": [],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Build two chains with their own dummy heads: nodes < x and nodes >= x, appending in the original order.",
+  "At the end, link the 'less' tail to the 'greater-or-equal' head and terminate the second chain with None."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "partition",
+ "params": [
+  "head",
+  "x"
+ ],
+ "arg_types": {
+  "head": "list"
+ },
+ "return_type": "list",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "head": [
+     1,
+     4,
+     3,
+     2,
+     5,
+     2
+    ],
+    "x": 3
+   },
+   "output": [
+    1,
+    2,
+    2,
+    4,
+    3,
+    5
+   ]
+  },
+  {
+   "input": {
+    "head": [
+     2,
+     1
+    ],
+    "x": 2
+   },
+   "output": [
+    1,
+    2
+   ]
+  },
+  {
+   "input": {
+    "head": [],
+    "x": 0
+   },
+   "output": []
+  }
+ ],
+ "min_size": 0,
+ "max_size": 5000,
+ "variation": {
+  "title": "Odd-even list by position",
+  "hints": [
+   "Keep two running tails, odd and even, plus the head of the even chain.",
+   "Repeatedly link odd.next = even.next and even.next = odd.next.next, then attach the even chain after the last odd node."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "kind": "function",
+  "entry": "odd_even_list",
+  "params": [
+   "head"
+  ],
+  "arg_types": {
+   "head": "list"
+  },
+  "return_type": "list",
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "head": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "output": [
+     1,
+     3,
+     5,
+     2,
+     4
+    ]
+   },
+   {
+    "input": {
+     "head": [
+      2,
+      1,
+      3,
+      5,
+      6,
+      4,
+      7
+     ]
+    },
+    "output": [
+     2,
+     3,
+     6,
+     7,
+     1,
+     5,
+     4
+    ]
+   },
+   {
+    "input": {
+     "head": []
+    },
+    "output": []
+   }
+  ],
+  "min_size": 0,
+  "max_size": 5000,
+  "covers": []
+ }
+}

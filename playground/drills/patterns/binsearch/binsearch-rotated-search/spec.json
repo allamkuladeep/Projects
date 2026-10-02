@@ -1,0 +1,145 @@
+{
+ "schema": 1,
+ "id": "binsearch-rotated-search",
+ "title": "Search in a rotated sorted array",
+ "track": "patterns",
+ "group": "BINSEARCH",
+ "topic": "Binary Search",
+ "pattern_ids": [
+  "BINSEARCH"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "meta",
+  "amazon",
+  "microsoft",
+  "google",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "At every mid, one of the halves [lo, mid] or [mid, hi] is sorted: compare nums[lo] with nums[mid] to find out which.",
+  "If the target lies inside the sorted half's value range, search there; otherwise search the other half."
+ ],
+ "complexity": {
+  "time": "O(log n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "search_rotated",
+ "params": [
+  "nums",
+  "target"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     4,
+     5,
+     6,
+     7,
+     0,
+     1,
+     2
+    ],
+    "target": 0
+   },
+   "output": 4
+  },
+  {
+   "input": {
+    "nums": [
+     4,
+     5,
+     6,
+     7,
+     0,
+     1,
+     2
+    ],
+    "target": 3
+   },
+   "output": -1
+  },
+  {
+   "input": {
+    "nums": [
+     1
+    ],
+    "target": 1
+   },
+   "output": 0
+  },
+  {
+   "input": {
+    "nums": [],
+    "target": 5
+   },
+   "output": -1
+  }
+ ],
+ "min_size": 0,
+ "max_size": 10000,
+ "variation": {
+  "title": "Minimum of a rotated sorted array",
+  "hints": [
+   "Compare nums[mid] with nums[hi]: if nums[mid] > nums[hi] the rotation point (the minimum) is right of mid.",
+   "Otherwise the minimum is mid or to its left, so hi = mid. Stop when lo == hi."
+  ],
+  "complexity": {
+   "time": "O(log n)",
+   "space": "O(1)"
+  },
+  "kind": "function",
+  "entry": "find_min",
+  "params": [
+   "nums"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "nums": [
+      3,
+      4,
+      5,
+      1,
+      2
+     ]
+    },
+    "output": 1
+   },
+   {
+    "input": {
+     "nums": [
+      11,
+      13,
+      15,
+      17
+     ]
+    },
+    "output": 11
+   },
+   {
+    "input": {
+     "nums": [
+      2,
+      1
+     ]
+    },
+    "output": 1
+   }
+  ],
+  "min_size": 1,
+  "max_size": 10000,
+  "covers": []
+ }
+}

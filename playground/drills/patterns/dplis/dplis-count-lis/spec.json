@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "dplis-count-lis",
+ "title": "Number of longest increasing subsequences",
+ "track": "patterns",
+ "group": "DPLIS",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPLIS"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": [
+  "Keep two arrays: length[i] = LIS length ending at i, count[i] = how many such subsequences.",
+  "For j < i with nums[j] < nums[i]: a longer length resets count[i] to count[j]; an equal length adds count[j]."
+ ],
+ "complexity": {"time": "O(n^2)", "space": "O(n)"},
+ "kind": "function",
+ "entry": "count_lis",
+ "params": ["nums"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"nums": [1, 3, 5, 4, 7]}, "output": 2},
+  {"input": {"nums": [2, 2, 2, 2, 2]}, "output": 5},
+  {"input": {"nums": [3]}, "output": 1}
+ ],
+ "min_size": 1,
+ "max_size": 400
+}

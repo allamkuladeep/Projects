@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "id": "dpstate-stock-cooldown",
+ "title": "Stock trading with cooldown",
+ "track": "patterns",
+ "group": "DPSTATE",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DPSTATE"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "Three states at the end of day i: hold (own a share), sold (sold today), rest (no share, free to buy).",
+  "hold = max(hold, rest - p); sold = hold_prev + p; rest = max(rest, sold_prev). Answer: max(sold, rest)."
+ ],
+ "complexity": {"time": "O(n)", "space": "O(1)"},
+ "kind": "function",
+ "entry": "max_profit",
+ "params": ["prices"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"prices": [1, 2, 3, 0, 2]}, "output": 3},
+  {"input": {"prices": [1]}, "output": 0},
+  {"input": {"prices": [5, 4, 3]}, "output": 0}
+ ],
+ "min_size": 0,
+ "max_size": 20000,
+ "variation": {
+  "title": "Stock trading with a transaction fee",
+  "hints": ["Two states: cash (no share) and hold. Pay the fee when selling: cash = max(cash, hold + p - fee)."],
+  "complexity": {"time": "O(n)", "space": "O(1)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "max_profit_fee",
+  "params": ["prices", "fee"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"prices": [1, 3, 2, 8, 4, 9], "fee": 2}, "output": 8},
+   {"input": {"prices": [1, 3, 7, 5, 10, 3], "fee": 3}, "output": 6},
+   {"input": {"prices": [5], "fee": 1}, "output": 0}
+  ],
+  "min_size": 0,
+  "max_size": 20000
+ }
+}

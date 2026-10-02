@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "design-randomized-set",
+ "title": "Randomized set with O(1) insert, remove, get_random",
+ "track": "patterns",
+ "group": "DESIGN",
+ "topic": "Design & Simulation",
+ "pattern_ids": ["DESIGN"],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft", "apple"],
+ "levels": ["skeleton", "template"],
+ "hints": ["A list gives O(1) random access; a dict value -> index gives O(1) membership.", "Remove in O(1): move the last list value into the removed slot, update its index, then pop the list.", "get_random: self.vals[self.rng.randrange(len(self.vals))]."],
+ "complexity": {"time": "O(1) average per op", "space": "O(n)"},
+ "kind": "class",
+ "entry": "RandomizedSet",
+ "methods": ["insert", "remove", "get_random"],
+ "compare": "custom",
+ "rng_param": "rng",
+ "samples": [
+  {"input": {"ops": ["RandomizedSet", "insert", "remove", "insert", "get_random", "remove", "insert", "get_random"], "args": [[], [1], [2], [2], [], [1], [2], []]}, "output": [null, true, false, true, 2, true, false, 2], "note": "get_random may return any current member; here the set is {1, 2} and then {2}"},
+  {"input": {"ops": ["RandomizedSet", "insert", "insert", "remove", "remove", "insert", "get_random"], "args": [[], [5], [5], [5], [5], [5], []]}, "output": [null, true, false, true, false, true, 5]}
+ ],
+ "min_size": 1,
+ "max_size": 1000
+}

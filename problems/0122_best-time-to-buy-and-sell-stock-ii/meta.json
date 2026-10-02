@@ -1,0 +1,30 @@
+{
+ "id": 122,
+ "title": "Best Time to Buy and Sell Stock II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii",
+ "topic": "Arrays & Hashing",
+ "pattern": "Greedy",
+ "pattern_code": "GREEDY",
+ "technique": "Sort + local optimal choice; prove exchange argument; jump reach, gas, cookies, boats",
+ "companies": {
+  "google": 37.5,
+  "amazon": 50.0,
+  "meta": 25.0,
+  "apple": 62.5,
+  "microsoft": 25.0
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "maxProfit",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Every upward day-to-day move can be captured independently.",
+  "Sum max(0, prices[i]-prices[i-1])."
+ ],
+ "complexity": "O(n) time, O(1) space",
+ "wrapper": ""
+}

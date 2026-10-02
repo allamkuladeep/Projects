@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "id": "dp2str-edit-distance",
+ "title": "Edit distance",
+ "track": "patterns",
+ "group": "DP2STR",
+ "topic": "Dynamic Programming",
+ "pattern_ids": ["DP2STR"],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": ["google", "amazon", "meta", "microsoft", "apple"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": [
+  "d[i][j] = edits to turn a[:i] into b[:j]; d[i][0] = i and d[0][j] = j.",
+  "If a[i-1] == b[j-1] copy the diagonal; otherwise 1 + min(delete d[i-1][j], insert d[i][j-1], replace d[i-1][j-1]).",
+  "Only the previous row is needed."
+ ],
+ "complexity": {"time": "O(n * m)", "space": "O(m)"},
+ "kind": "function",
+ "entry": "min_distance",
+ "params": ["a", "b"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"a": "horse", "b": "ros"}, "output": 3},
+  {"input": {"a": "intention", "b": "execution"}, "output": 5},
+  {"input": {"a": "", "b": "abc"}, "output": 3}
+ ],
+ "min_size": 0,
+ "max_size": 200,
+ "variation": {
+  "title": "Longest common subsequence",
+  "hints": ["Same prefix table: equal chars extend the diagonal by 1, otherwise take max(up, left)."],
+  "complexity": {"time": "O(n * m)", "space": "O(m)"},
+  "covers": [],
+  "kind": "function",
+  "entry": "lcs_length",
+  "params": ["a", "b"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"a": "abcde", "b": "ace"}, "output": 3},
+   {"input": {"a": "abc", "b": "def"}, "output": 0},
+   {"input": {"a": "abc", "b": "abc"}, "output": 3}
+  ],
+  "min_size": 0,
+  "max_size": 200
+ }
+}

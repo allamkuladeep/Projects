@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "id": "bit-powers-of-two-lowbit",
+ "title": "Split a number into powers of two with x & -x",
+ "track": "patterns",
+ "group": "BIT",
+ "topic": "Bit Manipulation & Math",
+ "pattern_ids": ["BIT"],
+ "covers": ["bitm.lowbit"],
+ "order": 3,
+ "difficulty": "Easy",
+ "companies": ["google", "microsoft"],
+ "levels": ["skeleton", "template"],
+ "hints": ["In two's complement, x & -x keeps only the lowest set bit of x.", "Append that bit, remove it from x (x -= low or x &= x - 1), repeat until x is 0."],
+ "complexity": {"time": "O(popcount(x))", "space": "O(popcount(x))"},
+ "kind": "function",
+ "entry": "power_decomposition",
+ "params": ["x"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"x": 13}, "output": [1, 4, 8]},
+  {"input": {"x": 0}, "output": []},
+  {"input": {"x": 64}, "output": [64]}
+ ],
+ "min_size": 0,
+ "max_size": 60
+}

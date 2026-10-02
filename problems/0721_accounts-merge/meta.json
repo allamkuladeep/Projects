@@ -1,0 +1,28 @@
+{
+ "id": 721,
+ "title": "Accounts Merge",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/accounts-merge",
+ "topic": "Graphs",
+ "pattern": "Union-Find (DSU)",
+ "pattern_code": "UNIONFIND",
+ "technique": "Path compression + union by rank; accounts merge, provinces, redundant edges",
+ "companies": {
+  "google": 25.0,
+  "amazon": 37.5,
+  "meta": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 2,
+ "note": "",
+ "entry": "accountsMerge",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "unordered",
+ "hints": [
+  "Union-Find over account indices keyed by email (email -> first account index seen). Then group emails by root."
+ ],
+ "complexity": "O(N log N) for sorting emails",
+ "wrapper": ""
+}

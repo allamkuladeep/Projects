@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "id": "iter-zigzag-iterator",
+ "title": "Zigzag iterator over two lists",
+ "track": "patterns",
+ "group": "ITER",
+ "topic": "Design & Simulation",
+ "pattern_ids": ["ITER"],
+ "covers": [],
+ "order": 3,
+ "difficulty": "Medium",
+ "companies": ["google", "meta", "amazon"],
+ "levels": ["skeleton", "template", "variation"],
+ "hints": ["Keep a queue of (list, next index) for the lists that still have values.", "next: pop the front pair, take its value, and push (list, index + 1) back only if that list has more values."],
+ "complexity": {"time": "O(1) per op", "space": "O(1)"},
+ "kind": "class",
+ "entry": "ZigzagIterator",
+ "methods": ["next", "has_next"],
+ "compare": "exact",
+ "samples": [
+  {"input": {"ops": ["ZigzagIterator", "next", "next", "next", "next", "next", "next", "has_next"], "args": [[[1, 2], [3, 4, 5, 6]], [], [], [], [], [], [], []]}, "output": [null, 1, 3, 2, 4, 5, 6, false]},
+  {"input": {"ops": ["ZigzagIterator", "has_next", "next", "has_next", "next"], "args": [[[], [7]], [], [], [], []]}, "output": [null, true, 7, false, null]}
+ ],
+ "min_size": 1,
+ "max_size": 1000,
+ "variation": {
+  "title": "Cyclic iterator over k lists",
+  "hints": ["The same queue of (list, index) cursors works for any number of lists.", "Skip empty lists when building the queue."],
+  "complexity": {"time": "O(1) per op", "space": "O(k)"},
+  "covers": [],
+  "kind": "class",
+  "entry": "CyclicIterator",
+  "methods": ["next", "has_next"],
+  "compare": "exact",
+  "samples": [
+   {"input": {"ops": ["CyclicIterator", "next", "next", "next", "next", "next", "next", "next", "next", "next", "has_next"], "args": [[[[1, 2, 3], [4, 5, 6, 7], [8, 9]]], [], [], [], [], [], [], [], [], [], []]}, "output": [null, 1, 4, 8, 2, 5, 9, 3, 6, 7, false]},
+   {"input": {"ops": ["CyclicIterator", "has_next", "next", "next"], "args": [[[[], [1]]], [], [], []]}, "output": [null, true, 1, null]}
+  ],
+  "min_size": 1,
+  "max_size": 1000
+ }
+}

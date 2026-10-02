@@ -1,0 +1,138 @@
+{
+ "schema": 1,
+ "id": "monostack-next-greater",
+ "title": "Next greater element to the right",
+ "track": "patterns",
+ "group": "MONOSTACK",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "MONOSTACK"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "google",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Keep a stack of indices whose next greater value is still unknown; their values are non-increasing from bottom to top.",
+  "When x arrives, pop every index whose value is < x: x is its answer. Then push x's index."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "next_greater",
+ "params": [
+  "nums"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     2,
+     1,
+     2,
+     4,
+     3
+    ]
+   },
+   "output": [
+    4,
+    2,
+    4,
+    -1,
+    -1
+   ]
+  },
+  {
+   "input": {
+    "nums": []
+   },
+   "output": []
+  },
+  {
+   "input": {
+    "nums": [
+     5,
+     5
+    ]
+   },
+   "output": [
+    -1,
+    -1
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 10000,
+ "variation": {
+  "title": "Next greater element in a circular array",
+  "hints": [
+   "Walk the array twice (i from 0 to 2n - 1, value nums[i % n]) so every element can see the ones before it.",
+   "Only push indices during the first pass; the second pass just resolves what is still waiting."
+  ],
+  "complexity": {
+   "time": "O(n)",
+   "space": "O(n)"
+  },
+  "kind": "function",
+  "entry": "next_greater_circular",
+  "params": [
+   "nums"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "nums": [
+      1,
+      2,
+      1
+     ]
+    },
+    "output": [
+     2,
+     -1,
+     2
+    ]
+   },
+   {
+    "input": {
+     "nums": [
+      3,
+      8,
+      4,
+      1,
+      2
+     ]
+    },
+    "output": [
+     8,
+     -1,
+     8,
+     2,
+     3
+    ]
+   },
+   {
+    "input": {
+     "nums": []
+    },
+    "output": []
+   }
+  ],
+  "min_size": 0,
+  "max_size": 10000,
+  "covers": []
+ }
+}

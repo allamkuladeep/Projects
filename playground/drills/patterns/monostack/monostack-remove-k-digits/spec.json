@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "id": "monostack-remove-k-digits",
+ "title": "Remove k digits for the smallest number",
+ "track": "patterns",
+ "group": "MONOSTACK",
+ "topic": "Stack & Queue",
+ "pattern_ids": [
+  "MONOSTACK",
+  "GREEDY"
+ ],
+ "covers": [],
+ "order": 4,
+ "difficulty": "Medium",
+ "companies": [
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "A digit followed by a smaller digit should go: removing it lowers an earlier, more significant position.",
+  "Keep a non-decreasing stack; pop while the top is bigger than the current digit and removals remain.",
+  "Leftover removals come off the end. Strip leading zeros; an empty result is \"0\"."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(n)"
+ },
+ "kind": "function",
+ "entry": "remove_k_digits",
+ "params": [
+  "num",
+  "k"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "num": "1432219",
+    "k": 3
+   },
+   "output": "1219"
+  },
+  {
+   "input": {
+    "num": "10200",
+    "k": 1
+   },
+   "output": "200"
+  },
+  {
+   "input": {
+    "num": "10",
+    "k": 2
+   },
+   "output": "0"
+  },
+  {
+   "input": {
+    "num": "112",
+    "k": 1
+   },
+   "output": "11"
+  }
+ ],
+ "min_size": 1,
+ "max_size": 10000
+}

@@ -1,0 +1,183 @@
+{
+ "schema": 1,
+ "id": "heap-kth-largest",
+ "title": "Kth largest element with a size-k min-heap",
+ "track": "patterns",
+ "group": "HEAP",
+ "topic": "Heap / Priority Queue",
+ "pattern_ids": [
+  "HEAP"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "amazon",
+  "google",
+  "meta",
+  "microsoft",
+  "apple"
+ ],
+ "levels": [
+  "skeleton",
+  "template",
+  "variation"
+ ],
+ "hints": [
+  "Keep only the k largest values seen so far in a min-heap; its root heap[0] is the kth largest.",
+  "When the heap already holds k values, a new value only matters if it beats heap[0]: use heapq.heapreplace."
+ ],
+ "complexity": {
+  "time": "O(n log k)",
+  "space": "O(k)"
+ },
+ "kind": "function",
+ "entry": "kth_largest",
+ "params": [
+  "nums",
+  "k"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     3,
+     2,
+     1,
+     5,
+     6,
+     4
+    ],
+    "k": 2
+   },
+   "output": 5
+  },
+  {
+   "input": {
+    "nums": [
+     3,
+     2,
+     3,
+     1,
+     2,
+     4,
+     5,
+     5,
+     6
+    ],
+    "k": 4
+   },
+   "output": 4
+  },
+  {
+   "input": {
+    "nums": [
+     7
+    ],
+    "k": 1
+   },
+   "output": 7
+  }
+ ],
+ "min_size": 1,
+ "max_size": 20000,
+ "variation": {
+  "title": "Kth largest in a stream",
+  "hints": [
+   "Same size-k min-heap, kept alive between calls: add() pushes or replaces, then reads heap[0]."
+  ],
+  "complexity": {
+   "time": "O(log k) per add",
+   "space": "O(k)"
+  },
+  "covers": [],
+  "kind": "class",
+  "entry": "KthLargest",
+  "methods": [
+   "add"
+  ],
+  "compare": "exact",
+  "samples": [
+   {
+    "input": {
+     "ops": [
+      "KthLargest",
+      "add",
+      "add",
+      "add",
+      "add",
+      "add"
+     ],
+     "args": [
+      [
+       3,
+       [
+        4,
+        5,
+        8,
+        2
+       ]
+      ],
+      [
+       3
+      ],
+      [
+       5
+      ],
+      [
+       10
+      ],
+      [
+       9
+      ],
+      [
+       4
+      ]
+     ]
+    },
+    "output": [
+     null,
+     4,
+     5,
+     5,
+     8,
+     8
+    ]
+   },
+   {
+    "input": {
+     "ops": [
+      "KthLargest",
+      "add",
+      "add",
+      "add"
+     ],
+     "args": [
+      [
+       2,
+       []
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "output": [
+     null,
+     null,
+     1,
+     1
+    ]
+   }
+  ],
+  "min_size": 0,
+  "max_size": 2000
+ }
+}

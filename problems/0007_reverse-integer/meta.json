@@ -1,0 +1,29 @@
+{
+ "id": 7,
+ "title": "Reverse Integer",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/reverse-integer",
+ "topic": "Bit Manipulation & Math",
+ "pattern": "Math / Number handling",
+ "pattern_code": "MATH",
+ "technique": "Digit reversal with overflow check, pow by squaring, sqrt, roman, atoi, division",
+ "companies": {
+  "google": 62.5,
+  "amazon": 50.0,
+  "meta": 50.0,
+  "apple": 62.5,
+  "microsoft": 62.5
+ },
+ "tier": 1,
+ "note": "",
+ "entry": "reverse",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Pop digits with divmod on abs(x); before appending check rev > (INT_MAX - digit)//10."
+ ],
+ "complexity": "O(log x)",
+ "wrapper": ""
+}

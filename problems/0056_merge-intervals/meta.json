@@ -1,0 +1,30 @@
+{
+ "id": 56,
+ "title": "Merge Intervals",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/merge-intervals",
+ "topic": "Arrays & Hashing",
+ "pattern": "Intervals / Sweep Line",
+ "pattern_code": "INTERVAL",
+ "technique": "Sort by start; merge/insert; min-heap of ends or +1/-1 diff-array for max overlap",
+ "companies": {
+  "google": 62.5,
+  "amazon": 75.0,
+  "meta": 75.0,
+  "apple": 87.5,
+  "microsoft": 62.5
+ },
+ "tier": 1,
+ "note": "Amazon SDE2 OA, Feb 2026: \"variation of Merge Intervals\". Apple 6-mo tag 87.5%.",
+ "entry": "merge",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [
+  "Sort by start. Walk once; if the current start <= last merged end, extend the end.",
+  "Follow-up: what if intervals arrive as a stream? (-> interval tree / sorted container)"
+ ],
+ "complexity": "O(n log n) time, O(n) space",
+ "wrapper": ""
+}

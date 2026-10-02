@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "id": "llbasic-reorder-list",
+ "title": "Reorder list L0 Ln L1 Ln-1 ...",
+ "track": "patterns",
+ "group": "LLBASIC",
+ "topic": "Linked List",
+ "pattern_ids": [
+  "LLBASIC",
+  "LLCYCLE"
+ ],
+ "covers": [],
+ "order": 2,
+ "difficulty": "Medium",
+ "companies": [
+  "meta",
+  "amazon",
+  "microsoft",
+  "google"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Three steps: find the middle with slow/fast pointers, reverse the second half, then weave the two halves.",
+  "Cut the list after the middle (slow.next = None) so the first half ends cleanly.",
+  "Weave: save both next pointers, link first -> second -> first.next, then advance both."
+ ],
+ "complexity": {
+  "time": "O(n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "reorder_list",
+ "params": [
+  "head"
+ ],
+ "arg_types": {
+  "head": "list"
+ },
+ "output_from": "arg:head",
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "output": [
+    1,
+    4,
+    2,
+    3
+   ]
+  },
+  {
+   "input": {
+    "head": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "output": [
+    1,
+    5,
+    2,
+    4,
+    3
+   ]
+  },
+  {
+   "input": {
+    "head": [
+     7
+    ]
+   },
+   "output": [
+    7
+   ]
+  },
+  {
+   "input": {
+    "head": []
+   },
+   "output": []
+  }
+ ],
+ "min_size": 0,
+ "max_size": 5000
+}

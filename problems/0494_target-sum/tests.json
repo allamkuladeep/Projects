@@ -1,0 +1,51 @@
+[
+ {
+  "input": {
+   "nums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "target": 3
+  },
+  "output": 5
+ },
+ {
+  "input": {
+   "nums": [
+    1
+   ],
+   "target": 1
+  },
+  "output": 1
+ },
+ {
+  "input": {
+   "nums": [
+    1
+   ],
+   "target": 2
+  },
+  "output": 0
+ },
+ {
+  "input": {
+   "nums": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "target": 1
+  },
+  "output": 256,
+  "hidden": true
+ }
+]

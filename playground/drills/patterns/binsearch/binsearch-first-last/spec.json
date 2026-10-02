@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "id": "binsearch-first-last",
+ "title": "First and last position of a target",
+ "track": "patterns",
+ "group": "BINSEARCH",
+ "topic": "Binary Search",
+ "pattern_ids": [
+  "BINSEARCH"
+ ],
+ "covers": [],
+ "order": 1,
+ "difficulty": "Medium",
+ "companies": [
+  "meta",
+  "google",
+  "amazon",
+  "microsoft"
+ ],
+ "levels": [
+  "skeleton",
+  "template"
+ ],
+ "hints": [
+  "Write one lower_bound(x): the first index with nums[i] >= x, using the half-open window [lo, hi) and 'while lo < hi'.",
+  "first = lower_bound(target); last = lower_bound(target + 1) - 1. If first == len(nums) or nums[first] != target the answer is [-1, -1]."
+ ],
+ "complexity": {
+  "time": "O(log n)",
+  "space": "O(1)"
+ },
+ "kind": "function",
+ "entry": "search_range",
+ "params": [
+  "nums",
+  "target"
+ ],
+ "compare": "exact",
+ "samples": [
+  {
+   "input": {
+    "nums": [
+     5,
+     7,
+     7,
+     8,
+     8,
+     10
+    ],
+    "target": 8
+   },
+   "output": [
+    3,
+    4
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     5,
+     7,
+     7,
+     8,
+     8,
+     10
+    ],
+    "target": 6
+   },
+   "output": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "input": {
+    "nums": [],
+    "target": 0
+   },
+   "output": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "input": {
+    "nums": [
+     2,
+     2
+    ],
+    "target": 2
+   },
+   "output": [
+    0,
+    1
+   ]
+  }
+ ],
+ "min_size": 0,
+ "max_size": 10000
+}

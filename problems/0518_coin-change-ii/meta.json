@@ -1,0 +1,25 @@
+{
+ "id": 518,
+ "title": "Coin Change II",
+ "difficulty": "Medium",
+ "url": "https://leetcode.com/problems/coin-change-ii",
+ "topic": "Dynamic Programming",
+ "pattern": "Knapsack / Unbounded (coin change, subset sum)",
+ "pattern_code": "DPKNAP",
+ "technique": "dp over amount/capacity; 0/1 iterate reverse, unbounded forward",
+ "companies": {
+  "google": 37.5,
+  "amazon": 25.0,
+  "meta": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "coinChangeIi",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}

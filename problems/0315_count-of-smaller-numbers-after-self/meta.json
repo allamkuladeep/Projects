@@ -1,0 +1,25 @@
+{
+ "id": 315,
+ "title": "Count of Smaller Numbers After Self",
+ "difficulty": "Hard",
+ "url": "https://leetcode.com/problems/count-of-smaller-numbers-after-self",
+ "topic": "Advanced",
+ "pattern": "Segment Tree / Fenwick (BIT)",
+ "pattern_code": "SEGTREE",
+ "technique": "Range sum/min with point updates; count smaller after self via BIT or merge sort",
+ "companies": {
+  "google": 25.0,
+  "amazon": 25.0,
+  "microsoft": 37.5
+ },
+ "tier": 3,
+ "note": "",
+ "entry": "countOfSmallerNumbersAfterSelf",
+ "kind": "function",
+ "arg_types": {},
+ "return_type": null,
+ "compare": "exact",
+ "hints": [],
+ "complexity": "",
+ "wrapper": ""
+}
